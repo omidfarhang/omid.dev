@@ -147,6 +147,15 @@ languages:
         - HTML
         - RSS
         - Sitemap
+      # Language outputs replace root defaults for unspecified kinds —
+      # keep section RSS; drop per-tag/category feeds.
+      section:
+        - HTML
+        - RSS
+      taxonomy:
+        - HTML
+      term:
+        - HTML
   # Persian
   fa:
     title: امید فرهنگ
@@ -211,6 +220,13 @@ languages:
       home:
         - HTML
         - RSS
+      section:
+        - HTML
+        - RSS
+      taxonomy:
+        - HTML
+      term:
+        - HTML
   # German
   de:
     title: Omid Farhang
@@ -275,6 +291,13 @@ languages:
       home:
         - HTML
         - RSS
+      section:
+        - HTML
+        - RSS
+      taxonomy:
+        - HTML
+      term:
+        - HTML
 
 params:
   playground:
@@ -523,6 +546,11 @@ outputs:
   section:
     - HTML
     - RSS
+  # No per-tag/category RSS — thin feed URLs (~1k) with no subscriber value
+  taxonomy:
+    - HTML
+  term:
+    - HTML
 
 outputFormats:
   Sitemap:
