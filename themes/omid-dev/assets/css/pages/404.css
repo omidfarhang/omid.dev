@@ -149,11 +149,16 @@
     text-decoration: none;
     font-weight: var(--font-medium);
     font-size: var(--text-ui-md, var(--text-sm));
-    transition: color var(--duration-fast) var(--ease-out);
+    transition: color var(--duration-fast) var(--ease-out),
+        text-decoration-color var(--duration-fast) var(--ease-out);
 }
 
 .not-found-category:hover {
     color: var(--primary);
+    text-decoration: underline;
+    text-decoration-color: var(--cat-color, var(--highlight));
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
 }
 
 .not-found-category-dot {

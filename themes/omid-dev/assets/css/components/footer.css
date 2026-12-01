@@ -132,12 +132,32 @@ body:not(.dark) .footer {
 }
 
 .footer-status span {
+    flex: 0 0 9px;
     width: 9px;
     height: 9px;
+    aspect-ratio: 1;
     margin-top: 0.42em;
     border-radius: 50%;
     background: var(--status-success);
     box-shadow: 0 0 0 4px rgba(var(--status-success-rgb), 0.18);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .footer-status span {
+        animation: footer-status-pulse 2.4s var(--ease-out) infinite;
+    }
+}
+
+@keyframes footer-status-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(var(--status-success-rgb), 0.35);
+    }
+    70% {
+        box-shadow: 0 0 0 8px rgba(var(--status-success-rgb), 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(var(--status-success-rgb), 0);
+    }
 }
 
 .footer-actions .btn {
