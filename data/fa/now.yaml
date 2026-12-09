@@ -1,6 +1,6 @@
-last_updated: 2026-06-12
+last_updated: 2026-12-10
 location: تهران، ایران
-status: "لید فرانت‌اند در جیبیت؛ نگهداری کد همراه برای omid.dev و همچنان کاوش در سلامت و موضوعات فنی گسترده‌تر."
+status: "لید فرانت‌اند در جیبیت؛ ساخت status-omid-dev و کد همراه برای omid.dev و همچنان کاوش در سلامت و موضوعات فنی گسترده‌تر."
 focuses:
   - title: "کار"
     icon: "fa-solid fa-people-group"
@@ -12,6 +12,11 @@ focuses:
     summary: "ساخت نمونه‌های قابل اجرا و دموهای زنده برای نوشته‌های فنی در omid.dev."
     content: |
       در حال نگهداری **[example-projects](https://github.com/omidfarhang/example-projects)** هستم — کد قابل اجرایی که پشت مقالات مناسب در omid.dev قرار دارد. دموهای مرورگری روی **[playground.omid.dev](https://playground.omid.dev/)** منتشر می‌شوند تا خواننده بتواند ایده را قبل از کلون کردن مخزن امتحان کند.
+  - title: "پایش وضعیت"
+    icon: "fa-solid fa-signal"
+    summary: "ساخت status-omid-dev؛ استک شخصی پایش آپ‌تایم و شبکه."
+    content: |
+      در حال ساخت **[status-omid-dev](https://github.com/omidfarhang/status-omid-dev)** هستم؛ یک استک self-hosted برای پایش آپ‌تایم و شبکه که نسخه اجرایی‌اش روی **[status.omid.dev](https://status.omid.dev)** در دسترس است. یک کنترل‌پلین Go با داشبورد React تعبیه‌شده، چک‌های HTTP، TCP، ICMP، DNS و SSL را به ایجنت‌های سبک می‌سپارد؛ ایجنت‌ها هنگام قطعی کارشان را ادامه می‌دهند و نتایج را بعد از اتصال دوباره ارسال می‌کنند. این پروژه حالا به یک محصول واقعی تبدیل شده است: incidentها، صفحه‌های وضعیت عمومی و هشدارهای چندکاناله شامل تلگرام، Slack و PagerDuty.
   - title: "کاوش"
     icon: "fa-solid fa-compass"
     summary: "نگاه فراتر از یک اکوسیستم: معماری، استراتژی، مهارت‌های نرم و ابزارهای نوظهور."

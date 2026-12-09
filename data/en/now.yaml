@@ -1,6 +1,6 @@
-last_updated: 2026-06-12
+last_updated: 2026-12-10
 location: Tehran, Iran
-status: "Frontend Lead at Jibit, publishing companion code for omid.dev, and still exploring health and broader tech topics."
+status: "Frontend Lead at Jibit, building status-omid-dev and companion code for omid.dev, and still exploring health and broader tech topics."
 focuses:
   - title: "Working"
     icon: "fa-solid fa-people-group"
@@ -12,6 +12,11 @@ focuses:
     summary: "Building runnable companions and live demos for technical posts on omid.dev."
     content: |
       I'm maintaining **[example-projects](https://github.com/omidfarhang/example-projects)** — runnable code that backs suitable articles on omid.dev. Browser-friendly demos ship to **[playground.omid.dev](https://playground.omid.dev/)** so readers can try the idea before cloning the repo. The goal is to close the gap between explanation and code you can actually explore.
+  - title: "Self-hosted status"
+    icon: "fa-solid fa-signal"
+    summary: "Building status-omid-dev, my own uptime and network monitoring stack."
+    content: |
+      I'm building **[status-omid-dev](https://github.com/omidfarhang/status-omid-dev)**, a self-hosted uptime and network monitoring stack, and running it at **[status.omid.dev](https://status.omid.dev)**. A Go control plane with an embedded React dashboard manages HTTP, TCP, ICMP, DNS, and SSL checks assigned to lightweight agents; the agents keep working through disconnects and replay results when they reconnect. It has grown into a real product with incidents, public status pages, and multi-channel alerts including Telegram, Slack, and PagerDuty.
   - title: "Exploring"
     icon: "fa-solid fa-compass"
     summary: "Looking beyond a single ecosystem: architecture, strategy, soft skills, and emerging tools."
