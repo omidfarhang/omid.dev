@@ -292,6 +292,8 @@ function emptySuggestionsHtml() {
 }
 
 function executeSearch(term) {
+    clearTimeout(searchTimeout);
+    const generation = ++searchGeneration;
     const query = term.trim();
     activeQuery = query;
 
@@ -300,13 +302,14 @@ function executeSearch(term) {
         groupedResults = null;
         resultsAvailable = false;
         currentPage = 1;
+        current_elem = null;
+        hideLoading();
         syncUrl('');
         showIdle();
         return;
     }
 
     hideIdle();
-    const generation = ++searchGeneration;
     showLoading(labels.loading || 'Loading search index…');
 
     searchIndex(query)
@@ -346,14 +349,8 @@ function bindEmptyActions() {
 }
 
 function reset() {
-    resultsAvailable = false;
-    allResults = [];
-    groupedResults = null;
-    currentPage = 1;
-    activeQuery = '';
     sInput.value = '';
-    syncUrl('');
-    showIdle();
+    executeSearch('');
     sInput.focus();
 }
 
@@ -641,19 +638,13 @@ window.onload = function () {
     updateQueryChip(query || '');
     bindHints();
 
-    if (!query) showIdle();
-
-    loadPagefind()
-        .then(() => {
-            const currentQuery = sInput.value || query;
-            if (currentQuery) executeSearch(currentQuery);
-        })
-        .catch((error) => {
-            console.error(error);
-            if (query || sInput.value.trim()) {
-                showResults(`<p class="search-message search-message--error">${escapeHtml(labels.unavailable || 'Search is unavailable. Build the site and run Pagefind indexing first.')}</p>`);
-            }
-        });
+    const currentQuery = sInput.value.trim();
+    if (currentQuery) {
+        executeSearch(currentQuery);
+    } else {
+        showIdle();
+        loadPagefind().catch((error) => console.error(error));
+    }
 
     scopeInputs.forEach((input) => {
         input.addEventListener('change', () => {
@@ -675,16 +666,21 @@ window.onload = function () {
     }
 };
 
-sInput.onkeyup = function () {
-    if (searchTimeout) clearTimeout(searchTimeout);
+sInput.addEventListener('input', function () {
     const value = this.value.trim();
-    if (pagefindReady && value) {
+    if (!value) {
+        executeSearch('');
+        return;
+    }
+    clearTimeout(searchTimeout);
+    ++searchGeneration;
+    if (pagefindReady) {
         pagefindApi.preload(value, searchOptionsForScope(currentScope));
     }
     searchTimeout = setTimeout(() => {
         executeSearch(value);
     }, 300);
-};
+});
 
 sInput.addEventListener('search', function () {
     if (!this.value) reset();
