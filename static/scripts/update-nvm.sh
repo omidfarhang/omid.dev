@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Bump when publishing changes to this script (used for self-update checks).
-SCRIPT_VERSION="1.4.1"
+SCRIPT_VERSION="1.4.2"
 SCRIPT_URL="${UPDATE_NVM_SCRIPT_URL:-https://omid.dev/scripts/update-nvm.sh}"
 
 # Preserve argv for re-exec after an accepted self-update.
@@ -698,8 +698,8 @@ upgrade_npm() {
 refresh_npm_stack() {
   local label="$1"
 
-  upgrade_npm "$label"
-  update_global_packages "$label"
+  upgrade_npm "$label" || return $?
+  update_global_packages "$label" || return $?
   enable_corepack "$label"
 }
 
@@ -735,7 +735,7 @@ prune_old_patches() {
     [[ "$(version_major "$ver")" != "$major" ]] && continue
 
     log_action "Pruning old patch $ver…"
-    run nvm uninstall "$ver"
+    run nvm uninstall "$ver" || return $?
   done < <(list_installed_versions)
 }
 
@@ -827,7 +827,7 @@ restore_active_version() {
   if [[ "$ORIGINAL_NVM" == "none" || "$ORIGINAL_NVM" == "system" ]]; then
     if nvm alias default >/dev/null 2>&1; then
       log_action "Restoring nvm default…"
-      run_silent nvm use default
+      run_silent nvm use default || return $?
     fi
     return 0
   fi
@@ -877,12 +877,12 @@ process_one_version() {
     fi
 
     log_info "Node $installed left in place; refreshing npm stack…"
-    run_silent nvm use "$version"
-    refresh_npm_stack "$installed"
-    PACKAGES_REFRESHED+=("$installed")
+    run_silent nvm use "$version" || return $?
+    refresh_npm_stack "$installed" || return $?
     if [[ "$PRUNE" -eq 1 ]]; then
-      prune_old_patches "$version"
+      prune_old_patches "$version" || return $?
     fi
+    PACKAGES_REFRESHED+=("$installed")
     log_ok "npm stack refreshed for $installed"
     _STEP_OUTCOME="refreshed"
     _STEP_OUTCOME_DETAIL="$installed"
@@ -890,48 +890,50 @@ process_one_version() {
   fi
 
   if [[ -n "$remote" && -n "$installed" && "$installed" == "$remote" && "$FORCE" -eq 0 ]]; then
+    run_silent nvm use "$version" || return $?
+    if [[ "$SKIP_NPM" -eq 0 ]]; then
+      log_info "Node already current ($installed); refreshing npm / globals…"
+      refresh_npm_stack "$installed" || return $?
+    fi
+    if [[ "$PRUNE" -eq 1 ]]; then
+      prune_old_patches "$version" || return $?
+    fi
     CURRENT_VERSIONS+=("$installed")
-    run_silent nvm use "$version"
     if [[ "$SKIP_NPM" -eq 1 ]]; then
       log_skip "Node already current ($installed); npm refresh skipped (--skip-npm)"
       _STEP_OUTCOME="skipped"
       _STEP_OUTCOME_DETAIL="$installed"
     else
-      log_info "Node already current ($installed); refreshing npm / globals…"
-      refresh_npm_stack "$installed"
       PACKAGES_REFRESHED+=("$installed")
       log_ok "npm stack refreshed (Node left at $installed)"
       _STEP_OUTCOME="refreshed"
       _STEP_OUTCOME_DETAIL="$installed"
     fi
-    if [[ "$PRUNE" -eq 1 ]]; then
-      prune_old_patches "$version"
-    fi
     return 0
   fi
 
   if [[ -n "$installed" ]]; then
-    run_silent nvm use "$version"
-    update_global_packages "before Node update"
+    run_silent nvm use "$version" || return $?
+    update_global_packages "before Node update" || return $?
   else
     log_info "Fresh install"
   fi
 
   log_action "Installing latest Node.js $version…"
   build_nvm_install_args "$version"
-  run nvm "${NVM_INSTALL_ARGS[@]}"
+  run nvm "${NVM_INSTALL_ARGS[@]}" || return $?
 
-  update_global_packages "after Node update"
+  update_global_packages "after Node update" || return $?
   if [[ "$DRY_RUN" -eq 0 ]]; then
-    enable_corepack "$(node -v)"
+    enable_corepack "$(node -v)" || return $?
   elif [[ -n "$remote" ]]; then
-    enable_corepack "$remote"
+    enable_corepack "$remote" || return $?
   else
-    enable_corepack "$version"
+    enable_corepack "$version" || return $?
   fi
 
   if [[ "$PRUNE" -eq 1 ]]; then
-    prune_old_patches "$version"
+    prune_old_patches "$version" || return $?
   fi
 
   if [[ "$DRY_RUN" -eq 0 ]]; then
@@ -1036,7 +1038,11 @@ done
 
 finish_status_line
 trap - EXIT INT TERM HUP
-restore_active_version
+restore_failed=0
+if ! restore_active_version; then
+  log_fail "Could not restore the active Node.js version."
+  restore_failed=1
+fi
 
 if [[ "$QUIET" -eq 1 ]]; then
   summary=""
@@ -1092,14 +1098,14 @@ else
   else
     log_info "Dry run complete; no changes were made."
   fi
-  if ((${#FAILED_VERSIONS[@]} > 0)); then
+  if ((${#FAILED_VERSIONS[@]} > 0 || restore_failed)); then
     log_fail "Finished with errors."
   else
     log_ok "Done."
   fi
 fi
 
-if ((${#FAILED_VERSIONS[@]} > 0)); then
+if ((${#FAILED_VERSIONS[@]} > 0 || restore_failed)); then
   exit 1
 fi
 
