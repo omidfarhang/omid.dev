@@ -40,6 +40,16 @@
       .replaceAll('"', "&quot;");
   }
 
+  function httpUrl(value) {
+    if (typeof value !== "string") return "";
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" || url.protocol === "http:" ? url.href : "";
+    } catch {
+      return "";
+    }
+  }
+
   function mentionType(entry) {
     const type = entry["wm-property"] || entry.type || "mention";
     if (type === "like-of") return "like";
@@ -73,6 +83,8 @@
       }
 
       candidates.forEach(function (raw) {
+        raw = httpUrl(raw);
+        if (!raw) return;
         Object.keys(PLATFORM_PATTERNS).forEach(function (platform) {
           const match = raw.match(PLATFORM_PATTERNS[platform]);
           if (match && (!earliest[platform] || received < earliest[platform])) {
@@ -81,7 +93,7 @@
           }
         });
 
-        const bridgyMastodon = parseBridgyMastodon(raw);
+        const bridgyMastodon = httpUrl(parseBridgyMastodon(raw));
         if (bridgyMastodon && (!earliest.mastodon || received < earliest.mastodon)) {
           found.mastodon = bridgyMastodon;
           earliest.mastodon = received;
@@ -157,17 +169,17 @@
     const seen = new Set();
     const authors = [];
     for (const entry of entries) {
-      const url = entry.author && entry.author.url;
+      const url = httpUrl(entry.author?.url);
       if (!url || seen.has(url)) continue;
       seen.add(url);
-      authors.push(entry.author);
+      authors.push({ ...entry.author, url });
       if (authors.length >= 12) break;
     }
     facepileEl.innerHTML = authors
       .map((author) => {
-        const photo = author.photo || author.avatar;
+        const photo = httpUrl(author.photo) || httpUrl(author.avatar);
         const name = escapeHtml(author.name || author.url || "Guest");
-        const href = escapeHtml(author.url || "#");
+        const href = escapeHtml(author.url);
         if (photo) {
           return `<a href="${href}" rel="noopener noreferrer" target="_blank"><img src="${escapeHtml(photo)}" alt="${name}" loading="lazy" width="42" height="42"></a>`;
         }
@@ -192,9 +204,9 @@
       .map((entry) => {
         const author = entry.author || {};
         const name = escapeHtml(author.name || author.url || "Guest");
-        const href = escapeHtml(author.url || entry.url || "#");
-        const mentionUrl = entry.url ? escapeHtml(entry.url) : "";
-        const photo = author.photo || author.avatar;
+        const mentionUrl = escapeHtml(httpUrl(entry.url));
+        const href = escapeHtml(httpUrl(author.url)) || mentionUrl;
+        const photo = httpUrl(author.photo) || httpUrl(author.avatar);
         const published = entry.published || entry["wm-received"];
         const dateLabel = published ? escapeHtml(new Date(published).toLocaleString()) : "";
         const text = escapeHtml((entry.content && (entry.content.text || entry.content.html)) || entry.summary || "");
@@ -207,9 +219,10 @@
             : `<time datetime="${escapeHtml(published)}">${dateLabel}</time>`
           : "";
 
+        const authorMarkup = `${avatar}<span>${name}</span>`;
         return `<article class="webmention-item">
           <header class="webmention-author">
-            <a href="${href}" rel="noopener noreferrer" target="_blank">${avatar}<span>${name}</span></a>
+            ${href ? `<a href="${href}" rel="noopener noreferrer" target="_blank">${authorMarkup}</a>` : authorMarkup}
             ${dateMarkup}
           </header>
           ${text ? `<div class="webmention-content"><p>${text}</p></div>` : ""}
