@@ -5,7 +5,7 @@ layout: single
 author_profile: true
 url: 2013/05/23/symantec-planning-to-discontinue-pc-tools-security-products/
 shortlink: https://g.omid.dev/24BlKDu
-image: /images/2013/05/Symantec_120.png
+image: /images/2013/05/symantec-logo.png
 tags:
   - Discontinue
   - pc tools
@@ -14,7 +14,7 @@ tags:
 categories:
   - TechBlog
 ---
-[![Symantec_120](/images/2013/05/Symantec_120.png)](/images/2013/05/Symantec_120.png)
+[![Symantec logo](/images/2013/05/symantec-logo.png)](/images/2013/05/symantec-logo.png)
 
 Symantec has stopped selling the security-related products in its [PC Tools portfolio](http://www.pctools.com/), according to an [announcement](http://www.pctools.com/norton-offer/pctEOL/) on the company's web site. Customers using the affected programs – Spyware Doctor, Spyware Doctor with AntiVirus, and Internet Security – can continue to use them until their subscription runs out.
 
