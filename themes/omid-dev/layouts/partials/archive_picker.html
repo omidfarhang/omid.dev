@@ -13,7 +13,7 @@
     {{- range $items -}}
     {{- $count := .count -}}
     {{- $postLabel := cond (eq $count 1) (i18n "archive_post" | default "post") (i18n "archive_posts" | default "posts") -}}
-    <a class="card card--interactive archive-card" href="{{ .href }}">
+    <a class="archive-card" href="{{ .href }}">
       <span class="archive-card-value">{{ .value }}</span>
       <span class="archive-card-meta">{{ $count }} {{ $postLabel }}</span>
     </a>

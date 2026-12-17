@@ -302,17 +302,6 @@
     margin-top: var(--space-5);
 }
 
-/* Discovery indexes (paths / series) — open band, not article shell */
-.discovery-index-page .page-hero--contained {
-    margin-bottom: 0;
-}
-
-.discovery-index-body {
-    margin-top: var(--space-8);
-    padding-top: var(--space-8);
-    border-top: 1px solid var(--border);
-}
-
 .discovery-index-group {
     margin-bottom: var(--space-10);
 }
@@ -321,7 +310,7 @@
     margin-bottom: var(--space-6);
 }
 
-/* Series index — richer tiles (match reading-path cards), keep groups */
+/* Series index */
 .series-index-page .discovery-index-group .series-grid--horizontal {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
 }
@@ -332,6 +321,10 @@
 
 .series-index-page .discovery-index-group .hub-section__header {
     margin-bottom: var(--space-4);
+}
+
+.series-index-page .hub-section__header .profile-page-heading {
+    margin: 0;
 }
 
 .discovery-index-footer {
@@ -445,12 +438,81 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.directory-page {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.directory-page .posts-list-content {
+    min-inline-size: 0;
+    max-inline-size: none;
+    margin: 0;
+}
+
+.directory-page .posts-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+    gap: var(--space-6);
+}
+
+.directory-page .profile-page-body :is(.blog-category-card, .series-card--horizontal, .post-entry--list) {
+    border: 0;
+    border-block-start: 1px solid var(--border);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+}
+
+.directory-page .profile-page-body :is(.blog-category-card, .series-card--horizontal, .post-entry--list):hover {
+    border-block-start-color: var(--tertiary);
+}
+
+.directory-page .profile-page-body :is(.blog-category-card, .series-card--horizontal) {
+    padding-inline: 0;
+}
+
+.directory-page .post-entry--list .post-entry-inner {
+    padding-inline: var(--space-2);
+}
+
+.directory-page .pagination-rich {
+    border: 0;
+    border-block-start: 1px solid var(--border);
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.directory-page .posts-section-nav {
+    padding: 0 0 var(--space-5);
+    border-block-end: 1px solid var(--border);
+}
+
+.directory-page .posts-section-nav-label {
+    padding-inline-start: 0;
+}
+
+.category-directory-header[data-category] .profile-page-title::before {
+    content: "";
+    display: inline-block;
+    inline-size: 0.24em;
+    block-size: 0.24em;
+    margin-inline-end: 0.35em;
+    border-radius: 50%;
+    background: var(--cat-color);
+    vertical-align: 0.19em;
+}
+
+.directory-page .section-hub-sidebar {
+    min-inline-size: 0;
+    border-inline-start: 1px solid var(--border);
+}
+
 @media screen and (max-width: 768px) {
     .blog-category-grid {
         grid-template-columns: 1fr;
     }
 
-    .posts-list-content .posts-grid {
+    .posts-list-content .posts-grid,
+    .directory-page .posts-grid {
         grid-template-columns: 1fr;
     }
 

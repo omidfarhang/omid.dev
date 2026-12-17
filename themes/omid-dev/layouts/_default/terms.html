@@ -12,24 +12,10 @@
   {{- end -}}
 {{- end -}}
 
-<div class="posts-list-content terms-index-page discovery-index-page">
-  <header class="page-hero--contained panel--hero-gradient page-hero--section">
-    <nav class="breadcrumbs" aria-label="breadcrumbs">
-      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-          <a itemprop="item" href="{{ "" | absLangURL }}">
-            <span itemprop="name"><i class="fa-solid fa-house" aria-hidden="true"></i> {{ i18n "home" }}</span>
-          </a>
-          <meta itemprop="position" content="1" />
-        </li>
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item-current">
-          <span itemprop="name" aria-current="page">{{ .Title }}</span>
-          <meta itemprop="position" content="2" />
-        </li>
-      </ol>
-    </nav>
-    <div class="page-hero-inner">
-      <h1 class="post-title">
+<div class="profile-page directory-page terms-index-page">
+  <header class="profile-page-header">
+    <div>
+      <h1 class="profile-page-title">
         {{ .Title }}
         {{- with .OutputFormats.Get "rss" }}
         <a class="page-hero-rss" href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
@@ -43,12 +29,12 @@
         {{- end }}
       </h1>
       {{- with $lead }}
-      <p class="page-hero-lead">{{ . }}</p>
+      <p class="profile-page-lead">{{ . }}</p>
       {{- end }}
     </div>
   </header>
 
-  <div class="discovery-index-body">
+  <div class="profile-page-body">
     {{- if and $isCategories $terms }}
       {{- $catOrder := slice "techblog" "electronics" "health" "cozy-corner" -}}
       {{- $byKey := dict -}}
@@ -116,32 +102,35 @@
       </section>
 
     {{- else if and $isTags $terms }}
-      {{- partial "tech_topics_grid.html" (dict
-        "showFeatured" false
-        "compact" false
-        "list" true
-        "showCoreStack" true
-        "showAllTagsLink" false
-        "coreStackTags" site.Params.homeFeaturedTechTagsTechnical
-        "professionalTags" site.Params.homeTechTagsProfessional
-        "technicalTags" site.Params.homeTechTagsTechnical
-      ) }}
-
       <section class="terms-browse" aria-labelledby="terms-all-tags-title">
         <div class="hub-section__header">
           <h2 id="terms-all-tags-title" class="section-title section-title--page">{{ i18n "terms_all_tags" }}</h2>
         </div>
 
-        <div class="terms-controls panel panel--tinted">
+        <div class="terms-controls">
           <div class="terms-search-wrapper">
             <label class="screen-reader-text" for="terms-search">{{ i18n "terms_filter_label" }}</label>
-            <input type="search" id="terms-search" class="input input--pill" placeholder="{{ i18n "terms_filter_placeholder" }}" autocomplete="off">
+            <input type="search" id="terms-search" class="input" placeholder="{{ i18n "terms_filter_placeholder" }}" autocomplete="off">
           </div>
           <div class="terms-sort-wrapper" role="group" aria-label="{{ i18n "terms_sort_label" }}">
             <button type="button" id="sort-alphabetical" class="active" aria-pressed="true" title="{{ i18n "terms_sort_alpha_title" }}">{{ i18n "terms_sort_alpha" }}</button>
             <button type="button" id="sort-count" aria-pressed="false" title="{{ i18n "terms_sort_count_title" }}">{{ i18n "terms_sort_count" }}</button>
           </div>
         </div>
+
+        <details class="terms-curated">
+          <summary>{{ i18n "tech_topics" }}</summary>
+          {{- partial "tech_topics_grid.html" (dict
+            "showFeatured" false
+            "compact" false
+            "list" true
+            "showCoreStack" true
+            "showAllTagsLink" false
+            "coreStackTags" site.Params.homeFeaturedTechTagsTechnical
+            "professionalTags" site.Params.homeTechTagsProfessional
+            "technicalTags" site.Params.homeTechTagsTechnical
+          ) }}
+        </details>
 
         {{- $letters := slice -}}
         {{- range $terms -}}

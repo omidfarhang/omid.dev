@@ -11,15 +11,18 @@
 
 {{- $paginator := .Paginator }}
 {{- $contentInHero := false }}
+{{- $sectionSlug := partial "post_category.html" . }}
 
-<div class="posts-list-content">
+<div class="profile-page directory-page">
 {{- if not .IsHome | and .Title }}
-<header class="page-hero--contained panel--hero-gradient{{ if not $isPostsRoot }} page-hero--section{{ end }}">
-  {{- if not $isPostsRoot }}
+<header class="profile-page-header{{ if not $isPostsRoot }} category-directory-header{{ end }}"{{ with $sectionSlug }} data-category="{{ . }}"{{ end }}>
+  {{- if $isPostsRoot }}
+  <p class="section-eyebrow">{{ site.Title }}</p>
+  {{- else }}
   {{- partial "breadcrumbs.html" . }}
   {{- end }}
-  <div class="page-hero-inner">
-    <h1 class="post-title">
+  <div>
+    <h1 class="profile-page-title">
       {{ .Title }}
       {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}
       {{- with .OutputFormats.Get "rss" }}
@@ -45,12 +48,13 @@
     {{- $lead = i18n "blog_intro" }}
     {{- end }}
     {{- if $lead }}
-    <p class="page-hero-lead">{{ $lead }}</p>
+    <p class="profile-page-lead">{{ $lead }}</p>
     {{- end }}
   </div>
 </header>
 {{- end }}
 
+<div class="profile-page-body posts-list-content">
 {{- if and .Content (not $contentInHero) }}
 <div class="post-content posts-intro-content">
   {{- if not (.Param "disableAnchoredHeadings") }}
@@ -60,7 +64,7 @@
 {{- end }}
 
 {{- if and $postsSection (not $isPostsRoot) }}
-<nav class="posts-section-nav panel panel--tinted" aria-label="{{ i18n "browse_categories" }}">
+<nav class="posts-section-nav" aria-label="{{ i18n "browse_categories" }}">
   <span class="posts-section-nav-label">{{ i18n "also_see" }}:</span>
   <a href="{{ $postsSection.Permalink }}" class="chip chip--pill">{{ i18n "all" }}</a>
   {{- range $postsSection.Sections }}
@@ -109,7 +113,7 @@
     </div>
   </section>
   {{- else }}
-  <nav class="posts-section-nav panel panel--tinted" aria-label="{{ i18n "browse_categories" }}">
+  <nav class="posts-section-nav" aria-label="{{ i18n "browse_categories" }}">
     <span class="posts-section-nav-label">{{ i18n "browse_categories" }}:</span>
     {{- range $postsSection.Sections }}
     <a href="{{ .Permalink }}" class="chip chip--pill"{{ with partial "post_category.html" . }} data-category="{{ . }}"{{ end }}>{{ .Title }}</a>
@@ -151,7 +155,6 @@
   </nav>
   {{- end }}
 {{- else }}
-  {{- $sectionSlug := partial "post_category.html" . }}
   {{- partial "get_all_series.html" (dict "Page" . "section" $sectionSlug) -}}
   {{- $sectionSeries := .Scratch.Get "allSeriesList" | default slice -}}
   {{- $hasSeries := gt (len $sectionSeries) 0 -}}
@@ -167,7 +170,7 @@
       <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
       <a href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
     </div>
-    {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog")) }}
+    {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") "rows" true) }}
   </section>
   {{- end }}
 
@@ -177,7 +180,7 @@
       {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" $listTitle) }}
       {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
     </div>
-    <aside class="panel panel--tinted panel--sidebar topics-sidebar section-hub-sidebar" aria-label="{{ i18n "active_series_title" }}">
+    <aside class="topics-sidebar section-hub-sidebar" aria-label="{{ i18n "active_series_title" }}">
       {{- if $hasSeries }}
       <div class="section-hub-sidebar__block section-hub-sidebar__series">
         {{- $seriesArgs := dict "series" $sectionSeries "list" true -}}
@@ -211,6 +214,7 @@
 {{- end }}
 
 </div>{{/* end posts-list-content */}}
+</div>
 
 {{- end }}{{/* end if not profileMode */}}
 

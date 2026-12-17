@@ -20,16 +20,18 @@
   {{- end -}}
 {{- end -}}
 
-<div class="page-content">
-  <header class="page-header">
-    <h1>{{ .Title }}</h1>
-    {{- if .Description -}}
-    <div class="post-description">{{ .Description }}</div>
-    {{- end -}}
+<div class="profile-page directory-page archive-directory">
+  <header class="profile-page-header">
+    {{- partial "archive_breadcrumbs.html" . -}}
+    <h1 class="profile-page-title">{{ .Title }}</h1>
+    {{- with .Description }}
+    <p class="profile-page-lead">{{ . }}</p>
+    {{- end }}
   </header>
 
-  {{- partial "archive_breadcrumbs.html" . -}}
-  {{- partial "archive_picker.html" (dict "title" (i18n "archive_years" | default "Years") "items" $items) -}}
+  <div class="profile-page-body posts-list-content">
+    {{- partial "archive_picker.html" (dict "title" (i18n "archive_years" | default "Years") "items" $items) -}}
+  </div>
 </div>
 
 {{- /* Legacy ?year=&month= deep links → static paths */ -}}

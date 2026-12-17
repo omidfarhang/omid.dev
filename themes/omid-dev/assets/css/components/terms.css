@@ -1,14 +1,4 @@
-/* Taxonomy indexes — /tags/, /categories/
-   Composes: discovery-index (posts.css), page-hero, panel, chip, blog-category-card
-*/
-
-.terms-index-page .page-hero--contained {
-    margin-bottom: 0;
-}
-
-.terms-browse {
-    margin-top: var(--space-10);
-}
+/* Taxonomy indexes — /tags/, /categories/ */
 
 .terms-categories {
     margin-bottom: 0;
@@ -21,7 +11,17 @@
     justify-content: space-between;
     gap: var(--space-4);
     margin: 0 0 var(--space-6);
-    padding: var(--space-4);
+}
+
+.terms-curated {
+    margin-block-end: var(--space-6);
+    padding-block: var(--space-3);
+    border-block: 1px solid var(--border);
+}
+
+.terms-curated summary {
+    font-weight: var(--font-semibold);
+    cursor: pointer;
 }
 
 .terms-search-wrapper {
@@ -157,7 +157,15 @@
 
 .terms-tags li {
     margin: 0;
+    min-inline-size: 0;
+    max-inline-size: 100%;
     font-weight: var(--font-medium);
+}
+
+.terms-tags .chip--terms {
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 .terms-tags li[hidden] {

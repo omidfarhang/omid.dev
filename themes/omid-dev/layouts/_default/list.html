@@ -8,12 +8,12 @@
 {{- $isTerm := or (eq .Kind "term") .Data.Term }}
 {{- $contentInHero := false }}
 
-<div class="posts-list-content">
+<div class="{{ if $isTerm }}profile-page directory-page{{ else }}posts-list-content{{ end }}">
 {{- if not .IsHome | and .Title }}
-<header class="page-hero--contained panel--hero-gradient page-hero--section">
+<header class="{{ if $isTerm }}profile-page-header{{ else }}page-hero--contained panel--hero-gradient page-hero--section{{ end }}">
   {{- partial "breadcrumbs.html" . }}
-  <div class="page-hero-inner">
-    <h1 class="post-title">
+  <div{{ if not $isTerm }} class="page-hero-inner"{{ end }}>
+    <h1 class="{{ if $isTerm }}profile-page-title{{ else }}post-title{{ end }}">
       {{ .Title }}
       {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}
       {{- with .OutputFormats.Get "rss" }}
@@ -39,10 +39,14 @@
       {{- end }}
     {{- end }}
     {{- if $lead }}
-    <p class="page-hero-lead">{{ $lead }}</p>
+    <p class="{{ if $isTerm }}profile-page-lead{{ else }}page-hero-lead{{ end }}">{{ $lead }}</p>
     {{- end }}
   </div>
 </header>
+{{- end }}
+
+{{- if $isTerm }}
+<div class="profile-page-body posts-list-content">
 {{- end }}
 
 {{- if and .Content (not $contentInHero) }}
@@ -55,7 +59,7 @@
 
 {{- $categoryHub := partial "category_section_hub.html" . -}}
 {{- if and $categoryHub (eq $paginator.PageNumber 1) }}
-<aside class="panel panel--tinted terms-hub-notice" aria-label="{{ i18n "terms_category_hub_label" }}">
+<aside class="terms-hub-notice" aria-label="{{ i18n "terms_category_hub_label" }}">
   <p>{{ i18n "terms_category_hub_notice" (dict "Title" $categoryHub.Title "Permalink" $categoryHub.RelPermalink) | safeHTML }}</p>
 </aside>
 {{- end }}
@@ -68,7 +72,10 @@
 
 {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
 
-</div>{{/* end posts-list-content */}}
+{{- if $isTerm }}
+</div>
+{{- end }}
+</div>
 {{- end }}{{/* end profileMode */}}
 
 {{- end }}{{- /* end main */ -}}

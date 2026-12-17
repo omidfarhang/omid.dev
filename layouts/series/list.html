@@ -12,31 +12,16 @@
 {{- /* Preferred category order for non-path groups */ -}}
 {{- $catOrder := slice "techblog" "electronics" "health" "cozy-corner" -}}
 
-<div class="posts-list-content series-index-page discovery-index-page">
-  <header class="page-hero--contained panel--hero-gradient page-hero--section">
-    <nav class="breadcrumbs" aria-label="breadcrumbs">
-      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-          <a itemprop="item" href="{{ "" | absLangURL }}">
-            <span itemprop="name"><i class="fa-solid fa-house" aria-hidden="true"></i> {{ i18n "home" }}</span>
-          </a>
-          <meta itemprop="position" content="1" />
-        </li>
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item-current">
-          <span itemprop="name" aria-current="page">{{ .Title }}</span>
-          <meta itemprop="position" content="2" />
-        </li>
-      </ol>
-    </nav>
-    <div class="page-hero-inner">
-      <h1 class="post-title">{{ .Title }}</h1>
-      {{- with .Description }}
-      <p class="page-hero-lead">{{ . }}</p>
-      {{- end }}
-    </div>
+<div class="profile-page directory-page series-index-page">
+  <header class="profile-page-header">
+    <p class="section-eyebrow">{{ site.Title }}</p>
+    <h1 class="profile-page-title">{{ .Title }}</h1>
+    {{- with .Description }}
+    <p class="profile-page-lead">{{ . }}</p>
+    {{- end }}
   </header>
 
-  <div class="discovery-index-body">
+  <div class="profile-page-body">
     {{- /* TechBlog series curated by reading path */ -}}
     {{- range $pathGroups }}
       {{- $groupSeries := slice -}}
@@ -55,7 +40,7 @@
       {{- end -}}
       <section class="discovery-index-group" aria-labelledby="series-group-{{ .id }}">
         <div class="hub-section__header">
-          <h2 id="series-group-{{ .id }}" class="section-title section-title--page">{{ $groupTitle }}</h2>
+          <h2 id="series-group-{{ .id }}" class="profile-page-heading">{{ $groupTitle }}</h2>
           {{- with $path }}
           <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="hub-section__link">{{ i18n "reading_path_view" }}{{ if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
           {{- end }}
@@ -86,7 +71,7 @@
         {{- with $sectionPage }}{{ $catTitle = .Title }}{{ end -}}
         <section class="discovery-index-group" aria-labelledby="series-cat-{{ $cat }}">
           <div class="hub-section__header">
-            <h2 id="series-cat-{{ $cat }}" class="section-title section-title--page">{{ $catTitle }}</h2>
+            <h2 id="series-cat-{{ $cat }}" class="profile-page-heading">{{ $catTitle }}</h2>
             {{- with $sectionPage }}
             <a href="{{ .RelPermalink }}" class="hub-section__link">{{ i18n "blog_category_explore" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
             {{- end }}
@@ -103,7 +88,7 @@
         {{- with $sectionPage }}{{ $catTitle = .Title }}{{ end -}}
         <section class="discovery-index-group" aria-labelledby="series-cat-{{ $cat }}">
           <div class="hub-section__header">
-            <h2 id="series-cat-{{ $cat }}" class="section-title section-title--page">{{ $catTitle }}</h2>
+            <h2 id="series-cat-{{ $cat }}" class="profile-page-heading">{{ $catTitle }}</h2>
             {{- with $sectionPage }}
             <a href="{{ .RelPermalink }}" class="hub-section__link">{{ i18n "blog_category_explore" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
             {{- end }}
@@ -114,8 +99,8 @@
     {{- end }}
 
     <footer class="discovery-index-footer">
-      <a href="{{ "/reading-paths/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
-      <a href="{{ "/posts/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_posts" }}</a>
+      <a href="{{ "/reading-paths/" | relLangURL }}" class="btn btn--secondary">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+      <a href="{{ "/posts/" | relLangURL }}" class="btn btn--secondary">{{ i18n "view_all_posts" }}</a>
     </footer>
   </div>
 </div>
