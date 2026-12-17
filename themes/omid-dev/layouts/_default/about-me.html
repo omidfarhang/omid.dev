@@ -1,110 +1,67 @@
 {{- define "main" }}
-{{- $resume := (index hugo.Data .Site.Language.Lang).resume -}}
+{{- $resume := index hugo.Data .Language.Lang "resume" }}
+{{- $pdfSuffix := index (dict "de" "-De" "fa" "-Fa") .Language.Lang | default "" }}
 {{ partial "pagefind_meta.html" . }}
-<article class="post-single about-page page-shell">
-  <header class="post-header about-hero page-hero">
-    {{ partial "breadcrumbs.html" . }}
-    <div class="about-hero-inner layout-split layout-split--hero-wide page-hero-inner">
-      <div class="about-hero-copy page-hero-copy">
-        <h1 class="post-title">{{ .Title }}</h1>
-        {{- with $resume.summary }}
-        <p class="about-summary page-hero-lead">{{ . }}</p>
-        {{- end }}
-      </div>
 
-      <div class="about-profile-card panel panel--hero page-hero-card">
-        <div class="profile-photo-wrapper">
-          <img src="{{ "images/bio-photo.jpg" | relURL }}" alt="{{ $resume.name }}" class="profile-photo">
-        </div>
-        <div class="profile-copy">
-          <h2>{{ $resume.name }}</h2>
-          <p class="profile-title">{{ $resume.title }}</p>
-          <div class="social-icons social-icons--circle">
-            {{ if $resume.contact.linkedin }}
-            <a class="social-icon-link" data-brand="linkedin" href="{{ $resume.contact.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
-              <i class="fab fa-linkedin"></i>
-            </a>
-            {{ end }}
-            {{ if $resume.contact.github }}
-            <a class="social-icon-link" data-brand="github" href="{{ $resume.contact.github }}" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
-              <i class="fab fa-github"></i>
-            </a>
-            {{ end }}
-            {{ if $resume.contact.xing }}
-            <a class="social-icon-link" data-brand="xing" href="{{ $resume.contact.xing }}" target="_blank" rel="noopener noreferrer" title="Xing" aria-label="Xing">
-              <i class="fab fa-xing"></i>
-            </a>
-            {{ end }}
-            {{ if $resume.contact.email }}
-            <a class="social-icon-link" href="mailto:{{ $resume.contact.email }}" title="Email" aria-label="Email">
-              <i class="fas fa-envelope"></i>
-            </a>
-            {{ end }}
-          </div>
-        </div>
-        {{- with $resume.skills }}
-        <div class="about-profile-highlights" aria-label="{{ T "skills" | default "Skills" }}">
-          {{- range first 3 . }}
-          <span>{{ .category }}</span>
-          {{- end }}
-        </div>
-        {{- end }}
-      </div>
+<article class="profile-page" aria-labelledby="about-title" data-pagefind-body>
+  <header class="profile-page-header about-header">
+    <div>
+      <p class="section-eyebrow">{{ .Title }}</p>
+      <h1 class="profile-page-title" id="about-title">{{ $resume.name }}</h1>
+      <p class="profile-page-role">{{ $resume.title }}</p>
+      <p class="about-lead">{{ .Description }}</p>
+      {{- with site.GetPage "contact-me" }}
+      <a class="btn btn--secondary" href="{{ .RelPermalink }}">{{ T "get_in_touch" }} <span class="about-arrow" aria-hidden="true">→</span></a>
+      {{- end }}
     </div>
+    <img class="about-portrait" src="{{ "images/bio-photo-150x150.jpg" | relURL }}" alt="" width="150" height="150">
   </header>
 
-  <div class="post-content about-page-content" data-pagefind-body>
-    <div class="layout-split layout-split--sidebar-360 about-me-container">
-      <article class="about-me-content panel panel--section panel--section-primary panel--section-gradient">
-        {{ .Content }}
-      </article>
-
-      <aside class="stack stack--md">
-        <section class="panel panel--section resume-cta">
-          <h2 class="section-title section-title--rule">{{ T "resume" | default "Resume" }}</h2>
-          <p class="section-lead">{{ T "resume_cta_desc" | default "View my full professional history or download the PDF version for offline reading." }}</p>
-          <div class="btn-group btn-group--column">
-            <a href="{{ "resume" | relLangURL }}" class="btn btn--primary">
-              <i class="fas fa-file-alt"></i> {{ T "view_resume" | default "View Resume" }}
-            </a>
-            {{- $pdfName := "OmidFarhang-Resume.pdf" -}}
-            {{- if eq .Site.Language.Lang "de" -}}
-              {{- $pdfName = "OmidFarhang-Resume-De.pdf" -}}
-            {{- else if eq .Site.Language.Lang "fa" -}}
-              {{- $pdfName = "OmidFarhang-Resume-Fa.pdf" -}}
-            {{- end -}}
-            <a href="{{ printf "resume/%s" $pdfName | relURL }}" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
-              <i class="fas fa-download"></i> {{ T "download_pdf" | default "Download PDF" }}
-            </a>
-            <a href="{{ "resume/print" | relLangURL }}" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
-              <i class="fas fa-file-pdf"></i> {{ T "print_pdf" | default "PDF Version" }}
-            </a>
-          </div>
-        </section>
-
-        {{- with $resume.skills }}
-        <section class="panel panel--section about-skills-card">
-          <h2 class="section-title section-title--rule">{{ T "skills" | default "Skills" }}</h2>
-          <div class="about-skill-groups">
-            {{- range first 3 . }}
-            <div class="about-skill-group">
-              <h3>{{ .category }}</h3>
-              <div class="chip-group about-skill-tags">
-                {{- range first 5 .items }}
-                <span class="chip chip--pill">{{ . }}</span>
-                {{- end }}
-              </div>
-            </div>
-            {{- end }}
-          </div>
-        </section>
-        {{- end }}
-      </aside>
+  <div class="profile-page-body profile-page-columns">
+    <div class="post-content about-prose">
+      {{ .Content }}
     </div>
+
+    <aside class="profile-page-aside about-sidebar" data-pagefind-ignore>
+      <section aria-labelledby="about-resume">
+        <h2 class="section-eyebrow" id="about-resume">{{ T "resume" }}</h2>
+        <ul class="about-links" role="list">
+          {{- with site.GetPage "resume" }}
+          <li><a href="{{ .RelPermalink }}">{{ T "view_resume" }} <span class="about-arrow" aria-hidden="true">→</span></a></li>
+          {{- end }}
+          <li><a href="{{ printf "resume/OmidFarhang-Resume%s.pdf" $pdfSuffix | relURL }}" download>{{ T "download_pdf" }} <i class="fas fa-download" aria-hidden="true"></i></a></li>
+          <li><a href="{{ "resume/print/" | relLangURL }}">{{ T "print_pdf" }} <span class="about-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </section>
+
+      <nav aria-labelledby="about-explore">
+        <h2 class="section-eyebrow" id="about-explore">{{ T "footer_explore" }}</h2>
+        <ul class="about-links" role="list">
+          {{- range slice "posts" "playground" "now" }}
+          {{- with site.GetPage . }}
+          <li><a href="{{ .RelPermalink }}">{{ .Title }} <span class="about-arrow" aria-hidden="true">→</span></a></li>
+          {{- end }}
+          {{- end }}
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="about-social">
+        <h2 class="section-eyebrow" id="about-social">{{ T "social_media" }}</h2>
+        <ul class="about-links" role="list">
+          {{- range slice (dict "label" "GitHub" "url" $resume.contact.github) (dict "label" "LinkedIn" "url" $resume.contact.linkedin) (dict "label" "Xing" "url" $resume.contact.xing) }}
+          {{- if .url }}
+          <li><a href="{{ .url }}"><bdi>{{ .label }}</bdi> <span aria-hidden="true">↗</span></a></li>
+          {{- end }}
+          {{- end }}
+          {{- with $resume.contact.email }}
+          <li><a href="mailto:{{ . }}"><bdi>{{ . }}</bdi> <i class="fas fa-envelope" aria-hidden="true"></i></a></li>
+          {{- end }}
+        </ul>
+      </nav>
+    </aside>
   </div>
 </article>
 
-{{- /* Recommendations Section */ -}}
-{{- partial "recommendations.html" . }}
+{{ partial "recommendations.html" . }}
 {{- end }}
 

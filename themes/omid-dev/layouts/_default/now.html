@@ -2,69 +2,39 @@
 {{- $now := index hugo.Data .Language.Lang "now" }}
 
 {{ partial "pagefind_meta.html" . }}
-<article class="post-single now-page page-shell" data-pagefind-body>
-  <header class="post-header now-hero page-hero">
-    {{ partial "breadcrumbs.html" . }}
-    <div class="now-hero-inner layout-split layout-split--hero-wide page-hero-inner">
-      <div class="now-hero-copy page-hero-copy">
-        <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
-        {{- with .Summary }}
-        <p class="now-hero-lead page-hero-lead">{{ . }}</p>
-        {{- end }}
-        {{- if .Content }}
-        <div class="now-hero-note page-hero-note post-content">
-          {{- if not (.Param "disableAnchoredHeadings") }}
-          {{- partial "anchored_headings.html" .Content -}}
-          {{- else }}{{ .Content }}{{ end }}
-        </div>
-        {{- end }}
-      </div>
-      <div class="now-hero-card panel panel--hero page-hero-card">
-        <p class="now-status-text">{{ $now.status | markdownify }}</p>
-        <div class="chip-group page-metadata">
-          <span class="chip chip--pill">
-            <i class="fa-solid fa-clock-rotate-left"></i>
-            {{ i18n "last_updated" }}: {{ $now.last_updated }}
-          </span>
-          {{- if $now.location }}
-          <span class="chip chip--pill">
-            <i class="fa-solid fa-location-dot"></i>
-            {{ $now.location }}
-          </span>
-          {{- end }}
-        </div>
-      </div>
+<article class="profile-page" aria-labelledby="now-title" data-pagefind-body>
+  <header class="profile-page-header now-header">
+    <div>
+      <p class="section-eyebrow">{{ site.Title }}</p>
+      <h1 class="profile-page-title" id="now-title">{{ .Title }}</h1>
+      <p class="profile-page-lead">{{ .Summary }}</p>
+    </div>
+    <div class="now-status">
+      <p class="now-status-text">{{ $now.status | markdownify }}</p>
+      {{ partial "profile_page_meta.html" (dict "date" $now.last_updated "location" $now.location) }}
     </div>
   </header>
 
-  <div class="page-shell now-page-content">
-    <div class="now-focus-list" aria-label="{{ i18n "now_page_eyebrow" }}">
+  <div class="profile-page-body now-page-content">
+    <div class="now-focus-list">
       {{- range $now.focuses }}
-      <section class="now-focus-panel timeline timeline--track timeline--track-top">
-        <div class="timeline__item timeline__item--dot timeline__item--dot-filled">
-          <h2 class="section-title section-title--icon">
-            {{- if .icon }}<i class="{{ .icon }}" aria-hidden="true"></i>{{ end }}
-            <span>{{ .title }}</span>
-          </h2>
-          <div class="now-section-content post-content">
-            {{ .content | markdownify }}
-          </div>
+      <section class="now-focus">
+        <h2 class="profile-page-heading">
+          {{- with .icon }}<i class="{{ . }}" aria-hidden="true"></i>{{ end }}
+          {{ .title }}
+        </h2>
+        <div class="post-content">
+          {{ .content | markdownify }}
         </div>
       </section>
       {{- end }}
     </div>
 
-    <footer class="now-panel now-footer-panel">
-      <p class="now-inspiration">
-        {{ if eq .Lang "fa" }}
-        ایده این صفحه از <a href="https://nownownow.com/about" target="_blank" rel="noopener">پروژه nownownow</a> گرفته شده است.
-        {{ else if eq .Lang "de" }}
-        Inspiriert durch das <a href="https://nownownow.com/about" target="_blank" rel="noopener">nownownow-Projekt</a>.
-        {{ else }}
-        Inspired by the <a href="https://nownownow.com/about" target="_blank" rel="noopener">nownownow project</a>.
-        {{ end }}
-      </p>
+    {{- with .Content }}
+    <footer class="now-footer post-content">
+      {{ . }}
     </footer>
+    {{- end }}
   </div>
 </article>
 

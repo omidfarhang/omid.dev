@@ -1,35 +1,12 @@
-/* Resume — one document shell (like about/contact), editorial hairlines inside.
-   Hero is a page-hero band, not a nested contained card.
-*/
-
-.resume-page.page-shell {
-    overflow: visible;
-}
-
-.resume-hero.page-hero {
-    margin: 0;
-}
-
-/* Override default page-hero 2-col grid with a compact name | actions split */
-.resume-hero.page-hero .page-hero-inner {
+.resume-header {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    gap: var(--space-6) var(--space-8);
+    gap: var(--space-5) var(--profile-gap);
     align-items: end;
 }
 
-.resume-hero__copy {
-    min-width: 0;
-    max-width: none;
-}
-
-.resume-hero__copy .post-title {
-    margin-bottom: var(--space-2);
-}
-
-.resume-hero__copy .page-hero-lead {
-    margin-bottom: var(--space-4);
-    max-width: none;
+.resume-actions {
+    flex-wrap: wrap;
 }
 
 .resume-contact {
@@ -38,8 +15,7 @@
     align-items: center;
     gap: var(--space-1) 0;
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin-block-start: var(--space-3);
     color: var(--secondary);
     font-size: var(--text-sm);
     line-height: var(--leading-snug);
@@ -68,33 +44,21 @@
     color: var(--primary);
 }
 
-.resume-hero__actions {
-    align-items: stretch;
-    min-width: 11.5rem;
-}
-
-.resume-hero__actions .btn {
-    width: 100%;
-    justify-content: center;
-}
-
 .resume-page-content {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-10);
-    padding: var(--space-10);
+    display: grid;
+    gap: var(--profile-gap);
 }
 
 .resume-summary__text {
-    margin: 0;
+    max-inline-size: 76ch;
     color: var(--content);
-    font-size: var(--text-lead);
-    line-height: var(--leading-body);
+    font-size: var(--text-lg);
+    line-height: var(--leading-prose);
 }
 
 .resume-body {
-    align-items: start;
-    gap: var(--space-10);
+    padding-block-start: var(--profile-gap);
+    border-block-start: 1px solid var(--border);
 }
 
 .resume-jobs {
@@ -104,16 +68,16 @@
 
 .resume-job {
     padding-block: var(--space-8);
-    border-top: 1px solid var(--border);
+    border-block-start: 1px solid var(--border);
 }
 
 .resume-job:first-child {
-    padding-top: 0;
+    padding-block-start: 0;
     border-top: none;
 }
 
 .resume-job:last-child {
-    padding-bottom: 0;
+    padding-block-end: 0;
 }
 
 .resume-job__header {
@@ -266,11 +230,6 @@
     }
 }
 
-.resume-aside .section-title--underline {
-    font-size: var(--text-xl);
-    margin-bottom: var(--space-5);
-}
-
 .resume-skill-list {
     list-style: none;
     margin: 0;
@@ -286,12 +245,12 @@
 }
 
 .resume-skill-group:first-child {
-    padding-top: 0;
+    padding-block-start: 0;
     border-top: none;
 }
 
 .resume-skill-group:last-child {
-    padding-bottom: 0;
+    padding-block-end: 0;
 }
 
 .resume-skill-group__label {
@@ -325,12 +284,12 @@
 }
 
 .resume-cert:first-child {
-    padding-top: 0;
+    padding-block-start: 0;
     border-top: none;
 }
 
 .resume-cert:last-child {
-    padding-bottom: 0;
+    padding-block-end: 0;
 }
 
 .resume-cert__title {
@@ -358,32 +317,9 @@ body:lang(fa) .resume-job__period {
     text-transform: none;
 }
 
-body:lang(fa) .resume-summary__text {
-    text-align: justify;
-}
-
-@media (max-width: 960px) {
-    .resume-page-content {
-        padding: var(--space-7) var(--space-6);
-    }
-}
-
-@media (max-width: 768px) {
-    .resume-hero.page-hero .page-hero-inner {
-        grid-template-columns: 1fr;
-        align-items: start;
-    }
-
-    .resume-hero__actions {
-        width: 100%;
-        min-width: 0;
-        flex-direction: row;
-        flex-wrap: wrap;
-    }
-
-    .resume-hero__actions .btn {
-        flex: 1;
-        width: auto;
+@media (max-width: 760px) {
+    .resume-header {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .resume-job__header {
@@ -394,11 +330,5 @@ body:lang(fa) .resume-summary__text {
     .resume-job__period {
         white-space: normal;
         font-size: var(--text-compact);
-    }
-}
-
-@media (max-width: 700px) {
-    .resume-page-content {
-        padding: var(--space-6) var(--space-5);
     }
 }

@@ -5,24 +5,27 @@
   {{- $paths := index $groups $group | default slice -}}
   {{- $groups = merge $groups (dict $group ($paths | append .)) -}}
 {{- end -}}
-<div class="path-catalog">
-  <header class="path-catalog__intro">
-    <h1>{{ .Title }}</h1>
-    <p class="path-catalog__lead">{{ .Description }}</p>
+<article class="profile-page" aria-labelledby="path-catalog-title">
+  <header class="profile-page-header">
+    <p class="section-eyebrow">{{ site.Title }}</p>
+    <h1 class="profile-page-title" id="path-catalog-title">{{ .Title }}</h1>
+    <p class="profile-page-lead">{{ .Description }}</p>
   </header>
 
-  {{- range $group, $paths := $groups }}
-  <section class="path-catalog__group" aria-labelledby="path-catalog-{{ $group }}">
-    <h2 id="path-catalog-{{ $group }}" class="section-title section-title--page">{{ partial "reading_path_group_title.html" $group }}</h2>
-    {{- partial "reading_path_cards.html" (dict "pages" $paths) }}
-  </section>
-  {{- end }}
-
-  <footer class="path-catalog__footer">
-    <p>{{ .Params.pathCatalog.seriesHint }}</p>
-    {{- with site.GetPage "/series" }}
-    <a href="{{ .RelPermalink }}" class="chip chip--pill">{{ i18n "view_all_series" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+  <div class="profile-page-body path-catalog">
+    {{- range $group, $paths := $groups }}
+    <section aria-labelledby="path-catalog-{{ $group }}">
+      <h2 id="path-catalog-{{ $group }}" class="profile-page-heading">{{ partial "reading_path_group_title.html" $group }}</h2>
+      {{- partial "reading_path_cards.html" (dict "pages" $paths "rows" true) }}
+    </section>
     {{- end }}
-  </footer>
-</div>
+
+    <footer class="path-catalog__footer">
+      <p>{{ .Params.pathCatalog.seriesHint }}</p>
+      {{- with site.GetPage "/series" }}
+      <a href="{{ .RelPermalink }}" class="btn btn--secondary">{{ i18n "view_all_series" }} <span class="home-arrow" aria-hidden="true">→</span></a>
+      {{- end }}
+    </footer>
+  </div>
+</article>
 {{- end }}

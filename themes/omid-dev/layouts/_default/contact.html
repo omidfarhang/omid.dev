@@ -1,175 +1,130 @@
 {{- define "main" }}
-
+{{- $footer := site.Params.footer }}
 {{ partial "pagefind_meta.html" . }}
-<article class="post-single contact-page page-shell">
-  <header class="post-header contact-hero page-hero">
-    {{ partial "breadcrumbs.html" . }}
-    <div class="contact-hero-inner layout-split layout-split--hero-sidebar-340 page-hero-inner">
-      <div class="contact-hero-copy page-hero-copy">
-        <h1 class="post-title">
-          {{ .Title }}
-        </h1>
-        {{- if .Content }}
-        <div class="contact-intro page-hero-note">
-          {{ .Content }}
-        </div>
-        {{- end }}
-      </div>
-
-      <div class="contact-hero-card panel panel--hero page-hero-card" aria-label="{{ i18n "direct_contact" }}">
-        {{- if site.Params.footer.contactEmail }}
-        <a href="mailto:{{ site.Params.footer.contactEmail }}" class="btn btn--secondary btn--sm">
-          <i class="fa-solid fa-envelope"></i>
-          <span>{{ site.Params.footer.contactEmail }}</span>
-        </a>
-        {{- end }}
-        {{- if site.Params.footer.contactPhone }}
-        <a href="tel:{{ site.Params.footer.contactPhone }}" class="btn btn--secondary btn--sm">
-          <i class="fa-solid fa-phone"></i>
-          <span>{{ site.Params.footer.contactPhone }}</span>
-        </a>
-        {{- end }}
-        <div class="contact-hero-messaging" aria-label="{{ i18n "instant_messaging" }}">
-          <a href="https://t.me/omidfarhang" class="btn btn--secondary btn--sm" data-brand="telegram" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-telegram"></i>
-            <span>Telegram</span>
-          </a>
-          {{- if site.Params.footer.contactPhone }}
-          <a href="https://wa.me/{{ replace site.Params.footer.contactPhone "+" "" }}" class="btn btn--secondary btn--sm" data-brand="whatsapp" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-whatsapp"></i>
-            <span>WhatsApp</span>
-          </a>
-          <a href="https://signal.me/#p/{{ site.Params.footer.contactPhone }}" class="btn btn--secondary btn--sm" data-brand="signal" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-signal-messenger"></i>
-            <span>Signal</span>
-          </a>
-          {{- end }}
-        </div>
-      </div>
-    </div>
+<article class="profile-page" aria-labelledby="contact-title" data-pagefind-body>
+  <header class="profile-page-header contact-header">
+    <p class="section-eyebrow">{{ site.Title }}</p>
+    <h1 class="profile-page-title" id="contact-title">{{ .Title }}</h1>
+    <p class="contact-intro">{{ .Description }}</p>
+    <ul class="contact-links contact-direct-links" role="list">
+      {{- with $footer.contactEmail }}
+      <li><a href="mailto:{{ . }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i> <bdi>{{ . }}</bdi></a></li>
+      {{- end }}
+      {{- with $footer.contactPhone }}
+      <li><a href="tel:{{ . }}"><i class="fa-solid fa-phone" aria-hidden="true"></i> <bdi>{{ . }}</bdi></a></li>
+      {{- end }}
+    </ul>
   </header>
 
-  <div class="post-content contact-page-content" data-pagefind-body>
-    <div class="layout-split layout-split--sidebar-360 contact-layout">
-      <section class="panel panel--section panel--section-primary panel--section-gradient contact-form-section">
-        <h2 class="section-title section-title--rule">{{ i18n "send_message" }}</h2>
-        <form id="contact-form" class="contact-form">
-          <div class="form-group" style="display: none;">
-            <input name="honeypot" tabindex="-1" autocomplete="off" />
+  <div class="profile-page-body profile-page-columns">
+    <section aria-labelledby="contact-form-title">
+      <h2 class="profile-page-heading" id="contact-form-title">{{ i18n "send_message" }}</h2>
+      <div class="contact-form-note">{{ .Content }}</div>
+      <form id="contact-form" class="contact-form" data-pagefind-ignore>
+        <input type="text" name="honeypot" hidden tabindex="-1" autocomplete="off">
+        <div class="contact-form-details">
+          <div class="form-group">
+            <label class="label" for="contact-name">{{ i18n "name" }}</label>
+            <input id="contact-name" name="name" autocomplete="name" dir="auto" required class="input">
           </div>
           <div class="form-group">
-            <label class="label screen-reader-text" for="contact-name">{{ i18n "name" }}</label>
-            <input id="contact-name" name="name" required placeholder="{{ i18n "name" }}" class="input" />
+            <label class="label" for="contact-email">{{ i18n "email" }}</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" dir="ltr" required class="input">
           </div>
-          <div class="form-group">
-            <label class="label screen-reader-text" for="contact-email">{{ i18n "email" }}</label>
-            <input id="contact-email" name="email" type="email" required placeholder="{{ i18n "email" }}" class="input" />
-          </div>
-          <div class="form-group">
-            <label class="label screen-reader-text" for="contact-message">{{ i18n "message" }}</label>
-            <textarea id="contact-message" name="message" required placeholder="{{ i18n "message" }}" class="input input--textarea"></textarea>
-          </div>
-          {{- if site.Params.turnstile.siteKey }}
-          <div class="form-group">
-            <div class="cf-turnstile" data-sitekey="{{ site.Params.turnstile.siteKey }}" data-theme="auto"></div>
-          </div>
+        </div>
+        <div class="form-group">
+          <label class="label" for="contact-message">{{ i18n "message" }}</label>
+          <textarea id="contact-message" name="message" dir="auto" required class="input input--textarea"></textarea>
+        </div>
+        {{- if site.Params.turnstile.siteKey }}
+        <div class="cf-turnstile" data-sitekey="{{ site.Params.turnstile.siteKey }}" data-theme="auto" data-size="compact"></div>
+        {{- end }}
+        <button type="submit" class="btn btn--primary">
+          <span class="btn-inner">{{ i18n "send" }}</span>
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+        </button>
+        <div id="form-status" class="form-status" role="status"></div>
+      </form>
+    </section>
+
+    <aside class="profile-page-aside" data-pagefind-ignore>
+      <nav aria-labelledby="contact-messaging">
+        <h2 class="profile-page-heading" id="contact-messaging">{{ i18n "instant_messaging" }}</h2>
+        <ul class="contact-links" role="list">
+          <li><a href="https://t.me/omidfarhang"><i class="fa-brands fa-telegram" aria-hidden="true"></i> <bdi>Telegram</bdi></a></li>
+          {{- with $footer.contactPhone }}
+          <li><a href="https://wa.me/{{ replace . "+" "" }}"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <bdi>WhatsApp</bdi></a></li>
+          <li><a href="https://signal.me/#p/{{ . }}"><i class="fa-brands fa-signal-messenger" aria-hidden="true"></i> <bdi>Signal</bdi></a></li>
           {{- end }}
-          <button type="submit" class="btn btn--primary">
-            <span class="btn-inner">{{ i18n "send" }}</span>
-            <i class="fa-solid fa-paper-plane"></i>
-          </button>
-          <div id="form-status" class="form-status"></div>
-        </form>
+        </ul>
+      </nav>
+      <section class="contact-save" aria-labelledby="contact-save-title">
+        <h2 class="profile-page-heading" id="contact-save-title">{{ i18n "save_contact" }}</h2>
+        <p>{{ i18n "qr_scan_text" }}</p>
+        {{- $vcard := printf "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:%s\r\nTEL;TYPE=CELL:%s\r\nEMAIL:%s\r\nURL:%s\r\nEND:VCARD\r\n" site.Title $footer.contactPhone $footer.contactEmail site.BaseURL }}
+        <img class="contact-qr-code" src="{{ "images/qr-contact.png" | relURL }}" alt="{{ i18n "contact_qr_alt" }}" width="160" height="160">
+        <a href="data:text/vcard;charset=utf-8;base64,{{ $vcard | base64Encode }}" download="Omid_Farhang.vcf" class="btn btn--secondary">
+          <i class="fa-solid fa-download" aria-hidden="true"></i> {{ i18n "download_vcard" }}
+        </a>
       </section>
-
-      <aside class="stack stack--md">
-        <section class="panel panel--section contact-qr-section">
-          <h2 class="section-title section-title--rule">{{ i18n "save_contact" }}</h2>
-          <p class="section-lead">{{ i18n "qr_scan_text" }}</p>
-          <div class="contact-qr-code">
-            {{- $vcard := printf "BEGIN:VCARD\nVERSION:3.0\nFN:%s\nTEL;TYPE=CELL:%s\nEMAIL:%s\nURL:%s\nEND:VCARD" site.Title site.Params.footer.contactPhone site.Params.footer.contactEmail site.BaseURL }}
-            <img src="{{ "images/qr-contact.png" | relURL }}" alt="{{ i18n "contact_qr_alt" | default "Contact QR Code" }}" />
-          </div>
-          <div class="btn-group btn-group--column">
-            <a href="data:text/vcard;charset=utf-8,{{ $vcard | urlquery }}" download="Omid_Farhang.vcf" class="btn btn--primary">
-              <i class="fa-solid fa-download"></i> {{ i18n "download_vcard" }}
-            </a>
-          </div>
-        </section>
-      </aside>
-    </div>
-
-    {{- if site.Params.turnstile.siteKey }}
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" defer></script>
-    {{- end }}
-
-    <script>
-      function copyToClipboard(text, btn) {
-        navigator.clipboard.writeText(text).then(() => {
-          const icon = btn.querySelector('i');
-          const originalClass = icon.className;
-          icon.className = 'fa-solid fa-check';
-          btn.classList.add('copied');
-          setTimeout(() => {
-            icon.className = originalClass;
-            btn.classList.remove('copied');
-          }, 2000);
-        });
-      }
-
-      document.getElementById("contact-form").addEventListener("submit", async (e) => {
-        e.preventDefault();
-
-        const form = e.target;
-        const status = document.getElementById("form-status");
-        const button = form.querySelector('button');
-        const buttonText = button.querySelector('.btn-inner');
-        
-        const originalText = buttonText.textContent;
-        buttonText.textContent = '{{ i18n "sending" }}';
-        button.disabled = true;
-
-        const data = {
-          name: form.name.value,
-          email: form.email.value,
-          message: form.message.value,
-          honeypot: form.honeypot.value,
-          'cf-turnstile-response': form.querySelector('[name="cf-turnstile-response"]')?.value
-        };
-
-        try {
-          const res = await fetch("/api/contact", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(data),
-          });
-
-          if (res.ok) {
-            status.textContent = '{{ i18n "message_sent" }}';
-            status.className = 'form-status success';
-            form.reset();
-            if (typeof turnstile !== 'undefined') {
-              turnstile.reset();
-            }
-          } else {
-            const errorText = await res.text();
-            status.textContent = errorText || '{{ i18n "message_failed" }}';
-            status.className = 'form-status error';
-          }
-        } catch (err) {
-          status.textContent = '{{ i18n "message_error" }}';
-          status.className = 'form-status error';
-        } finally {
-          buttonText.textContent = originalText;
-          button.disabled = false;
-          setTimeout(() => {
-            status.textContent = '';
-            status.className = 'form-status';
-          }, 5000);
-        }
-      });
-    </script>
+    </aside>
   </div>
 </article>
 
+{{- if site.Params.turnstile.siteKey }}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" defer></script>
+{{- end }}
+<script>
+  document.getElementById("contact-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const form = e.target;
+    const status = document.getElementById("form-status");
+    const button = form.querySelector('button');
+    const buttonText = button.querySelector('.btn-inner');
+
+    const originalText = buttonText.textContent;
+    buttonText.textContent = '{{ i18n "sending" }}';
+    button.disabled = true;
+
+    const data = {
+      name: form.name.value,
+      email: form.email.value,
+      message: form.message.value,
+      honeypot: form.honeypot.value,
+      'cf-turnstile-response': form.querySelector('[name="cf-turnstile-response"]')?.value
+    };
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      if (res.ok) {
+        status.textContent = '{{ i18n "message_sent" }}';
+        status.className = 'form-status success';
+        form.reset();
+        if (typeof turnstile !== 'undefined') {
+          turnstile.reset();
+        }
+      } else {
+        const errorText = await res.text();
+        status.textContent = errorText || '{{ i18n "message_failed" }}';
+        status.className = 'form-status error';
+      }
+    } catch (err) {
+      status.textContent = '{{ i18n "message_error" }}';
+      status.className = 'form-status error';
+    } finally {
+      buttonText.textContent = originalText;
+      button.disabled = false;
+      setTimeout(() => {
+        status.textContent = '';
+        status.className = 'form-status';
+      }, 5000);
+    }
+  });
+</script>
 {{- end }}

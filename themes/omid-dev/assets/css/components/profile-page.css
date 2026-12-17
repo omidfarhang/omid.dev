@@ -1,0 +1,114 @@
+.profile-page {
+    --profile-gap: clamp(var(--space-6), 4vw, var(--space-11));
+    --profile-inset: clamp(var(--space-5), 4vw, var(--space-11));
+    --profile-hero-bg: var(--primary);
+    --profile-hero-ink: var(--theme);
+    display: grid;
+    gap: var(--space-6);
+    margin-block: var(--space-4) var(--space-12);
+}
+
+.dark .profile-page {
+    --profile-hero-bg: var(--entry);
+    --profile-hero-ink: var(--primary);
+}
+
+.profile-page-header,
+.profile-page-body {
+    padding: var(--profile-inset);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xl);
+    background: var(--theme);
+}
+
+.profile-page-header {
+    --theme: var(--profile-hero-bg);
+    --primary: var(--profile-hero-ink);
+    --secondary: color-mix(in srgb, var(--primary) 78%, var(--theme));
+    --content: var(--secondary);
+    --tertiary: color-mix(in srgb, var(--primary) 46%, var(--theme));
+    --border: color-mix(in srgb, var(--primary) 28%, var(--theme));
+    --accent: var(--primary);
+    --accent-light: color-mix(in srgb, var(--primary) 10%, var(--theme));
+    color: var(--primary);
+}
+
+.profile-page-header a:focus-visible {
+    outline: 2px solid var(--highlight-strong);
+    outline-offset: 3px;
+}
+
+.profile-page-title {
+    margin-block-end: var(--space-2);
+    font-size: clamp(var(--text-4xl), 5vw, var(--text-6xl));
+    font-weight: var(--font-extrabold);
+    line-height: var(--leading-tight);
+    text-wrap: balance;
+}
+
+.profile-page-title:lang(fa) {
+    letter-spacing: normal;
+}
+
+.profile-page-role {
+    color: var(--secondary);
+    font-size: var(--text-xl);
+    font-weight: var(--font-semibold);
+}
+
+.profile-page-lead {
+    max-inline-size: 62ch;
+    color: var(--content);
+    font-size: var(--text-lg);
+}
+
+.profile-page-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-5);
+    margin-block-start: var(--space-4);
+    color: var(--secondary);
+    font-size: var(--text-sm);
+    list-style: none;
+}
+
+.profile-page-meta li {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+}
+
+.profile-page-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--profile-gap);
+}
+
+.profile-page-aside {
+    display: grid;
+    gap: var(--space-7);
+    padding-inline-start: var(--space-6);
+    border-inline-start: 1px solid var(--border);
+}
+
+.profile-page-heading {
+    margin-block-end: var(--space-4);
+    color: var(--primary);
+    font-size: var(--text-3xl);
+    line-height: var(--leading-tight);
+    text-wrap: balance;
+}
+
+@media (max-width: 760px) {
+    .profile-page-columns {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .profile-page-aside {
+        padding-block-start: var(--space-6);
+        padding-inline-start: 0;
+        border-block-start: 1px solid var(--border);
+        border-inline-start: 0;
+    }
+}

@@ -1,0 +1,18 @@
+<ul class="uses-items" role="list">
+  {{- range . }}
+  <li class="uses-item">
+    <h4>
+      {{- if .link }}
+      <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">
+        <bdi>{{ .name }}</bdi> <span aria-hidden="true">↗</span>
+      </a>
+      {{- else }}
+      <bdi>{{ .name }}</bdi>
+      {{- end }}
+    </h4>
+    {{- with .description }}
+    <p>{{ . | markdownify }}</p>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
