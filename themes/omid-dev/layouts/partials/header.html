@@ -54,7 +54,6 @@
 {{- end }}
 
 {{- $currentPage := . -}}
-{{- $reading := and .IsPage (in (slice "posts" "notes") .Section) -}}
 {{- $arrow := cond (eq .Language.Direction "rtl") "←" "→" -}}
 {{- $pageUrl := strings.TrimSuffix "/" .RelPermalink -}}
 {{- $primary := slice -}}
@@ -159,16 +158,14 @@
             </button>
         </div>
     </div>
-    {{- if $reading }}
     <div id="scroll-progress" aria-hidden="true"></div>
-    {{- end }}
 
     <nav class="header-menu" id="header-menu" aria-label="{{ i18n "footer_explore" }}" hidden inert>
         <div class="header-menu-panel">
             <ul class="header-menu-primary">
                 {{- range $primary }}
                 {{- $href := .URL | relLangURL }}
-                <li><a href="{{ $href }}"{{ if eq (strings.TrimSuffix "/" $href) $pageUrl }} aria-current="page"{{ end }}>{{ .Name }} <span aria-hidden="true">{{ $arrow }}</span></a></li>
+                <li><a href="{{ $href }}"{{ if eq (strings.TrimSuffix "/" $href) $pageUrl }} aria-current="page"{{ end }}>{{ .Name }} <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span></a></li>
                 {{- end }}
             </ul>
 
@@ -179,12 +176,15 @@
                         {{- with $paths }}
                         <li>
                             <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>
-                                <strong>{{ i18n "reading_paths_title" }}</strong>
-                                {{- if eq .Lang $currentPage.Lang }}
-                                <small>{{ .Description }}</small>
-                                {{- else }}
-                                <small lang="{{ .Lang }}">{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</small>
-                                {{- end }}
+                                <span>
+                                    <strong>{{ i18n "reading_paths_title" }}</strong>
+                                    {{- if eq .Lang $currentPage.Lang }}
+                                    <small>{{ .Description }}</small>
+                                    {{- else }}
+                                    <small lang="{{ .Lang }}">{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</small>
+                                    {{- end }}
+                                </span>
+                                <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span>
                             </a>
                         </li>
                         {{- end }}
@@ -192,8 +192,11 @@
                         {{- with site.GetPage . }}
                         <li>
                             <a href="{{ .RelPermalink }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>
-                                <strong>{{ .Title }}</strong>
-                                <small>{{ .Description }}</small>
+                                <span>
+                                    <strong>{{ .Title }}</strong>
+                                    <small>{{ .Description }}</small>
+                                </span>
+                                <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span>
                             </a>
                         </li>
                         {{- end }}
@@ -206,7 +209,7 @@
                     <h2 class="header-menu-label">{{ i18n "categories" }}</h2>
                     <ul class="header-menu-links">
                         {{- range . }}
-                        <li><a class="header-menu-category" data-category="{{ partial "post_category.html" . }}" href="{{ .RelPermalink }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+                        <li><a class="header-menu-category" data-category="{{ partial "post_category.html" . }}" href="{{ .RelPermalink }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>{{ .Title }} <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span></a></li>
                         {{- end }}
                     </ul>
                 </section>
@@ -217,7 +220,7 @@
                     <h2 class="header-menu-label">{{ site.Params.author | default site.Title }}</h2>
                     <ul class="header-menu-links">
                         {{- range . }}
-                        <li><a href="{{ .href }}"{{ if eq (strings.TrimSuffix "/" .href) $pageUrl }} aria-current="page"{{ end }}>{{ .title }}</a></li>
+                        <li><a href="{{ .href }}"{{ if eq (strings.TrimSuffix "/" .href) $pageUrl }} aria-current="page"{{ end }}>{{ .title }} <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span></a></li>
                         {{- end }}
                     </ul>
                 </section>
@@ -278,16 +281,17 @@
                 closeDisclosure(true);
             }
         });
-        if (!progress) return;
-
-        function updateProgress() {
+        function updateScrollState() {
             const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const fraction = height > 0 ? Math.min(1, Math.max(0, window.scrollY / height)) : 0;
+            const offset = window.scrollY;
+            const fraction = height > 0 ? Math.min(1, Math.max(0, offset / height)) : 0;
+            header.classList.toggle('scrolled', offset > 4);
             progress.style.transform = 'scaleX(' + fraction + ')';
         }
 
-        window.addEventListener('scroll', updateProgress, { passive: true });
-        window.addEventListener('resize', updateProgress);
-        window.addEventListener('pageshow', updateProgress);
+        updateScrollState();
+        window.addEventListener('scroll', updateScrollState, { passive: true });
+        window.addEventListener('resize', updateScrollState);
+        window.addEventListener('pageshow', updateScrollState);
     })();
 </script>

@@ -58,8 +58,10 @@ Documented in `layouts/partials/head.html`. Load order matters.
 
 **Header**
 
-- Sticky `--page-bg` surface with a hairline and reading progress on individual posts and notes. Content aligns to the page shell.
+- Sticky `--page-bg` surface at the top; on scroll it becomes frosted glass with a subtle shadow and a shorter dash beside the wordmark. A 2px page progress line fills from inline start. Content aligns to the page shell throughout.
 - The bar pairs the wordmark with direct access to Posts, Notes, language, and search. Explore opens a shared directory for reading paths, Playground, Tools, writing categories, profile links, and theme settings.
+- Posts and Notes show a tinted background and a yellow rule on hover and keyboard focus. The rule grows from inline start and stays visible on the current link.
+- Explore links highlight the whole row on hover or keyboard focus, with arrows that move toward inline end. A yellow rule marks the current destination. Reduced motion disables the movement.
 - Language switcher: one globe button with the current code while space allows. The dropdown shows native language names and marks the current language. The footer keeps its labels. Both use `lang_switch` and prefer the current page’s translation, falling back to that language’s home.
 - Search: desktop control shows the label and `/` hint. `/` and `Ctrl/Cmd+K` open the Pagefind command palette. Full `/search/` remains available. Mobile uses an icon-only trigger.
 - Theme: segmented System / Light / Dark control. Arrow keys move within the group; `Alt+T` cycles the setting.
