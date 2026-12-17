@@ -37,24 +37,25 @@
   )
 -}}
 
+{{- $defaultSite := hugo.Sites.Default -}}
 <div class="reading-paths-grid topics-grid">
   {{- range $paths }}
-  {{- $steps := 0 -}}
-  {{- with site.GetPage .url -}}
-    {{- $steps = len (findRE `(?m)^\d+\.\s` .RawContent) -}}
-  {{- end -}}
-  <a href="{{ .url | relLangURL }}" class="card card--fill card--interactive card--topic card--accent card--horizontal reading-path-card">
+  {{- $card := . -}}
+  {{- with or (site.GetPage .url) ($defaultSite.GetPage .url) -}}
+  {{- $steps := len (findRE `(?m)^\d+\.\s` .RawContent) -}}
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="card card--fill card--interactive card--topic card--accent card--horizontal reading-path-card">
     <span class="icon-circle icon-circle--md">
-      <i class="{{ .icon }}" aria-hidden="true"></i>
+      <i class="{{ $card.icon }}" aria-hidden="true"></i>
     </span>
     <span class="card__body reading-path-card__body">
-      <h3>{{ .title }}</h3>
+      <h3>{{ $card.title }}</h3>
       {{- if gt $steps 0 }}
       <p class="reading-path-card__meta">{{ i18n "reading_path_step_count" (dict "Count" $steps) }}</p>
       {{- end }}
-      <p class="reading-path-card__desc">{{ .description }}</p>
-      <span class="card__cta">{{ i18n "reading_path_view" }} <span class="card__cta-arrow" aria-hidden="true"></span></span>
+      <p class="reading-path-card__desc">{{ $card.description }}</p>
+      <span class="card__cta">{{ i18n "reading_path_view" }}{{ if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }} <span class="card__cta-arrow" aria-hidden="true"></span></span>
     </span>
   </a>
+  {{- end }}
   {{- end }}
 </div>

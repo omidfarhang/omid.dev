@@ -701,9 +701,6 @@
 - id: series_index_start_reading
   translation: "شروع مطالعه"
 
-- id: reading_paths_title
-  translation: "از اینجا شروع کنید"
-
 - id: reading_paths_eyebrow
   translation: "مسیرهای مطالعه"
 
@@ -714,37 +711,37 @@
   translation: "پلتفرم Angular"
 
 - id: reading_path_angular_desc
-  translation: "Signals، فرم‌ها، الگوهای migration و ابزار پلتفرم برای توسعه‌دهندگان ارشد Angular."
+  translation: "از مدل‌سازی وضعیت با سیگنال‌ها شروع کنید و به فرم‌ها، مهاجرت و تصمیم‌هایی برسید که روی کل پلتفرم Angular اثر می‌گذارند."
 
 - id: reading_path_leadership_title
   translation: "رهبری مهندسی"
 
 - id: reading_path_leadership_desc
-  translation: "مهارت‌های ضروری، مهارت‌های نرم و مقالات درباره رهبری تیم و معماری."
+  translation: "از مهارت‌های مهندسان باتجربه تا ارتباط در تیم، مسئولیت‌های پنهان و تصمیم دربارهٔ اینکه چه چیزهایی ارزش نوسازی دارند."
 
 - id: reading_path_systems_title
   translation: "سیستم‌ها و Linux"
 
 - id: reading_path_systems_desc
-  translation: "دسکتاپ Linux، کانتینرها، شبکه و اتوماسیون shell برای لیدهای فرانت‌اند علاقه‌مند به infra."
+  translation: "از دسکتاپ لینوکس شروع کنید و سراغ شبکه، کانتینرها، خودکارسازی با شل و پایش سرویس‌ها بروید."
 
 - id: reading_path_quality_title
   translation: "کیفیت فرانت‌اند"
 
 - id: reading_path_quality_desc
-  translation: "استراتژی تست، مهندسی آشوب و مهارت دیباگ برای تیم‌هایی که کیفیت را مالک می‌شوند."
+  translation: "برای تست برنامه‌ریزی کنید و ببینید تیم‌ها چطور خرابی‌های احتمالی را پیدا و باگ‌های پیچیده را ریشه‌یابی می‌کنند."
 
 - id: reading_path_ai_title
   translation: "ابزارهای AI و داده"
 
 - id: reading_path_ai_desc
-  translation: "جریان‌های کاری Jupyter، LLMهای محلی و پروژه‌های داده تعاملی مثل Bio-Dynamics."
+  translation: "با نوت‌بوک‌های Jupyter شروع کنید و بعد سراغ مدل‌های زبانی محلی و پروژه‌های تعاملی داده در مرورگر بروید."
 
 - id: reading_path_architecture_title
   translation: "معماری فرانت‌اند"
 
 - id: reading_path_architecture_desc
-  translation: "میکرو فرانت‌اند، توسعه‌پذیری پلتفرم و الگوهای real-time در مقیاس."
+  translation: "ببینید میکروفرانت‌اندها چه زمانی ارزش پیچیدگی‌شان را دارند، چطور می‌شود پلتفرم را گسترش داد و برای پردازش بلادرنگ چه الگوهایی هست."
 
 - id: view_all_series
   translation: "همه مجموعه‌ها"

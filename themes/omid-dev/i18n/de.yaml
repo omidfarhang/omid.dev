@@ -710,9 +710,6 @@
 - id: series_index_start_reading
   translation: "Jetzt lesen"
 
-- id: reading_paths_title
-  translation: "Start hier"
-
 - id: reading_paths_eyebrow
   translation: "Lesepfade"
 
@@ -723,37 +720,37 @@
   translation: "Angular Platform"
 
 - id: reading_path_angular_desc
-  translation: "Signals, Forms, Migration und Platform-Tooling für Senior Angular-Entwickler."
+  translation: "Vom Zustandsmodell mit Signals über Formulare und Migrationen bis zu Entscheidungen für die gesamte Angular-Plattform."
 
 - id: reading_path_leadership_title
   translation: "Engineering Leadership"
 
 - id: reading_path_leadership_desc
-  translation: "Essential Skills, Soft Skills und Essays über Team- und Architektur-Führung."
+  translation: "Von den Fähigkeiten erfahrener Entwickler über Kommunikation und versteckte Zuständigkeiten bis zur Frage, was sich zu modernisieren lohnt."
 
 - id: reading_path_systems_title
   translation: "Systems & Linux"
 
 - id: reading_path_systems_desc
-  translation: "Linux Desktop, Container, Networking und Shell-Automation für infra-neugierige Frontend-Leads."
+  translation: "Vom Linux-Desktop zu Netzwerken, Containern, Shell-Automatisierung und dem Beobachten von Diensten im laufenden Betrieb."
 
 - id: reading_path_quality_title
   translation: "Frontend-Qualität"
 
 - id: reading_path_quality_desc
-  translation: "Teststrategie, Chaos Engineering und Debugging für Teams, die Qualität verantworten."
+  translation: "Entwirf eine Teststrategie und sieh, wie Teams mögliche Ausfälle aufdecken und schwierigen Fehlern auf die Spur kommen."
 
 - id: reading_path_ai_title
   translation: "KI & Datentools"
 
 - id: reading_path_ai_desc
-  translation: "Jupyter-Workflows, lokale LLMs und interaktive Datenprojekte wie Bio-Dynamics."
+  translation: "Experimentiere zuerst mit Jupyter-Notebooks und erkunde dann lokale Sprachmodelle und interaktive Datenprojekte im Browser."
 
 - id: reading_path_architecture_title
   translation: "Frontend-Architektur"
 
 - id: reading_path_architecture_desc
-  translation: "Micro Frontends, Plattform-Erweiterbarkeit und Echtzeit-Muster im großen Maßstab."
+  translation: "Finde heraus, wann sich Micro Frontends lohnen, wie sich Plattformen erweitern lassen und welche Ansätze für Echtzeitanwendungen taugen."
 
 - id: view_all_series
   translation: "Alle Serien"

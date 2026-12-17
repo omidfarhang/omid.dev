@@ -704,9 +704,6 @@
 - id: series_index_start_reading
   translation: "Start reading"
 
-- id: reading_paths_title
-  translation: "Start here"
-
 - id: reading_paths_eyebrow
   translation: "Reading paths"
 
@@ -717,37 +714,37 @@
   translation: "Angular Platform"
 
 - id: reading_path_angular_desc
-  translation: "Signals, forms, migration patterns, and platform tooling for senior Angular developers."
+  translation: "Start with how Signals model state, then work through forms, migrations, and decisions that affect a whole Angular platform."
 
 - id: reading_path_leadership_title
   translation: "Engineering Leadership"
 
 - id: reading_path_leadership_desc
-  translation: "Essential skills, soft skills, and essays on leading teams and architecture."
+  translation: "Go from senior engineering skills to team communication, hidden ownership, and decisions about what to modernize."
 
 - id: reading_path_systems_title
   translation: "Systems & Linux"
 
 - id: reading_path_systems_desc
-  translation: "Desktop Linux, containers, networking, and shell automation for infra-curious frontend leads."
+  translation: "Start with the Linux desktop, then build up to networking, containers, shell automation, and observing services in production."
 
 - id: reading_path_quality_title
   translation: "Frontend Quality"
 
 - id: reading_path_quality_desc
-  translation: "Testing strategy, chaos engineering, and debugging craft for teams that own quality."
+  translation: "Build a testing strategy, then see how teams uncover failure modes and track down difficult bugs."
 
 - id: reading_path_ai_title
   translation: "AI & Data Tools"
 
 - id: reading_path_ai_desc
-  translation: "Jupyter workflows, local LLMs, and interactive data projects like Bio-Dynamics."
+  translation: "Start by thinking in notebooks, then explore local language models and interactive data projects in the browser."
 
 - id: reading_path_architecture_title
   translation: "Frontend Architecture"
 
 - id: reading_path_architecture_desc
-  translation: "Micro frontends, platform extensibility, and real-time patterns at scale."
+  translation: "Decide when micro frontends are worth the trade-off, then look at ways to extend platforms and handle real-time workloads."
 
 - id: view_all_series
   translation: "View all series"

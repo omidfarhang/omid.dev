@@ -164,7 +164,7 @@
   {{- if and $isTechSection (eq $paginator.PageNumber 1) }}
   <section class="hub-section reading-paths-section" aria-labelledby="tech-reading-paths-title">
     <div class="hub-section__header">
-      <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_title" }}</h2>
+      <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
       <a href="{{ "/posts/techblog/paths/" | relLangURL }}" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
     </div>
     {{- partial "reading_path_cards.html" . }}

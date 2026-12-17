@@ -1,0 +1,122 @@
+{{- define "main" }}
+
+{{- partial "pagefind_meta.html" . }}
+{{- $guide := .Params.guide -}}
+{{- $arrow := cond (eq .Language.Direction "rtl") "←" "→" -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $picks := slice -}}
+{{- range first 50 $posts.ByDate.Reverse -}}
+  {{- if ne (partial "post_category.html" .) "cozy-corner" -}}
+    {{- $summary := (.Description | default .Summary) | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 180 -}}
+    {{- $picks = $picks | append (dict "title" .Title "summary" $summary "url" .RelPermalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- $notesSection := site.Params.notesSection | default "notes" -}}
+{{- $notes := first 2 (where site.RegularPages "Section" $notesSection).ByDate.Reverse -}}
+{{- $recent := $notes -}}
+{{- $recentLabel := i18n "recent_notes" -}}
+{{- if not $recent -}}
+  {{- $recent = first 2 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
+  {{- $recentLabel = i18n "recent_posts" -}}
+{{- end -}}
+{{- $choices := slice
+  (dict "page" "/posts/techblog/paths" "title" $guide.pathstitle "hint" $guide.pathshint "action" $guide.pathsaction "icon" "fa-book-open")
+  (dict "page" ($guide.notespage | default $notesSection) "title" $guide.notestitle "hint" $guide.noteshint "action" $guide.notesaction "icon" "fa-pen")
+  (dict "page" "/playground" "title" $guide.playgroundtitle "hint" $guide.playgroundhint "action" $guide.playgroundaction "icon" "fa-flask")
+-}}
+{{- $destinations := slice
+  (dict "page" "/posts" "hint" $guide.postshint)
+  (dict "page" "/series" "hint" $guide.serieshint)
+  (dict "page" "/tools" "hint" $guide.toolshint)
+  (dict "page" "/about-me" "hint" $guide.abouthint)
+  (dict "page" "/now" "hint" $guide.nowhint)
+-}}
+
+<div class="start-guide" data-pagefind-body>
+  <div class="start-guide__top{{ with $picks }} start-guide__top--with-pick{{ end }}">
+    <header class="start-guide__intro">
+      <p class="section-eyebrow"><bdi>omid.dev</bdi></p>
+      <h1>{{ .Title }}</h1>
+      <p class="start-guide__lead">{{ $guide.intro }}</p>
+    </header>
+    {{- with $picks }}
+    {{- $fallback := index . 0 }}
+    <article class="start-guide__pick" data-article-picks="{{ . | jsonify }}" data-pagefind-ignore>
+      <p class="section-eyebrow">{{ $guide.picklabel }}</p>
+      <h2>{{ $fallback.title }}</h2>
+      <p data-pick-summary{{ if not $fallback.summary }} hidden{{ end }}>{{ $fallback.summary }}</p>
+      <a class="start-guide__action" href="{{ $fallback.url }}">
+        {{- $guide.pickaction }} <span aria-hidden="true">{{ $arrow }}</span>
+      </a>
+    </article>
+    {{- end }}
+  </div>
+
+  <nav class="start-guide__routes" aria-labelledby="start-guide-routes">
+    <h2 id="start-guide-routes" class="section-title section-title--page">{{ $guide.routestitle }}</h2>
+    <ul class="start-guide__cards">
+      {{- range $choices }}
+      {{- $choice := . }}
+      {{- with site.GetPage .page }}
+      <li>
+        <a class="start-guide__card" href="{{ .RelPermalink }}">
+          <i class="fa-solid {{ $choice.icon }}" aria-hidden="true"></i>
+          <strong>{{ $choice.title }}</strong>
+          <span class="start-guide__hint">{{ $choice.hint }}</span>
+          <span class="start-guide__action">{{ $choice.action }} <span aria-hidden="true">{{ $arrow }}</span></span>
+        </a>
+      </li>
+      {{- end }}
+      {{- end }}
+    </ul>
+  </nav>
+
+  <div class="start-guide__shelf{{ with $recent }} start-guide__shelf--with-recent{{ end }}">
+    {{- with $recent }}
+    <section aria-labelledby="start-guide-recent">
+      <h2 id="start-guide-recent" class="section-title section-title--page">{{ $recentLabel }}</h2>
+      <ul class="start-guide__links">
+        {{- range . }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <span>
+              {{ partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "tag" "time") }}
+              <strong>{{ if $notes }}{{ partial "note_display_title.html" . }}{{ else }}{{ .Title }}{{ end }}</strong>
+            </span>
+            <span class="start-guide__arrow" aria-hidden="true">{{ $arrow }}</span>
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    <nav aria-labelledby="start-guide-browse">
+      <h2 id="start-guide-browse" class="section-title section-title--page">{{ $guide.browsetitle }}</h2>
+      <ul class="start-guide__links">
+        {{- range $destinations }}
+        {{- $hint := .hint }}
+        {{- with site.GetPage .page }}
+        <li>
+          <a href="{{ .RelPermalink }}">
+            <span><strong>{{ .Title }}</strong><span class="start-guide__hint">{{ $hint }}</span></span>
+            <span class="start-guide__arrow" aria-hidden="true">{{ $arrow }}</span>
+          </a>
+        </li>
+        {{- end }}
+        {{- end }}
+      </ul>
+    </nav>
+  </div>
+</div>
+
+{{- if gt (len $picks) 1 }}
+{{- $script := resources.Get "js/start-guide.js" | js.Build | resources.Minify }}
+{{- if not site.Params.assets.disableFingerprinting }}
+  {{- $script = $script | fingerprint }}
+  <script defer crossorigin="anonymous" src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{- else }}
+  <script defer crossorigin="anonymous" src="{{ $script.RelPermalink }}"></script>
+{{- end }}
+{{- end }}
+
+{{- end }}

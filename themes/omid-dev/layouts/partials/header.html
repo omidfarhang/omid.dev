@@ -53,7 +53,6 @@
 </script>
 {{- end }}
 
-{{- $currentPage := . -}}
 {{- $arrow := cond (eq .Language.Direction "rtl") "←" "→" -}}
 {{- $pageUrl := strings.TrimSuffix "/" .RelPermalink -}}
 {{- $primary := slice -}}
@@ -72,14 +71,6 @@
 {{- end }}
 {{- with index site.Menus.cta 0 }}
     {{- $profile = $profile | append (dict "title" .Name "href" (.URL | relLangURL)) }}
-{{- end }}
-{{- $paths := site.GetPage "/posts/techblog/paths" -}}
-{{- if not $paths }}
-    {{- range hugo.Sites }}
-        {{- if eq .Language.Lang "en" }}
-            {{- $paths = .GetPage "/posts/techblog/paths" }}
-        {{- end }}
-    {{- end }}
 {{- end }}
 
 <header class="header">
@@ -161,16 +152,12 @@
                 <section>
                     <h2 class="section-eyebrow">{{ i18n "footer_explore" }}</h2>
                     <ul class="header-menu-features">
-                        {{- with $paths }}
+                        {{- with site.GetPage "/start-here" }}
                         <li>
                             <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>
                                 <span>
-                                    <strong>{{ i18n "reading_paths_title" }}</strong>
-                                    {{- if eq .Lang $currentPage.Lang }}
+                                    <strong>{{ .Title }}</strong>
                                     <small>{{ .Description }}</small>
-                                    {{- else }}
-                                    <small lang="{{ .Lang }}">{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</small>
-                                    {{- end }}
                                 </span>
                                 <span class="header-menu-arrow" aria-hidden="true">{{ $arrow }}</span>
                             </a>
