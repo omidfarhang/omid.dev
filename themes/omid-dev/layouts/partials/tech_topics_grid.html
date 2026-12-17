@@ -118,8 +118,7 @@
     {{- end }}
     {{- end }}
     {{- $tagsIndex := site.GetPage "tags" }}
-    {{- $showAllTagsLink := $.showAllTagsLink | default true }}
-    {{- if and $isTechnicalGroup $showAllTagsLink $tagsIndex }}
+    {{- if and $isTechnicalGroup (not $.hideAllTagsLink) $tagsIndex }}
     <a href="{{ $tagsIndex.Permalink }}" class="card card--interactive card--topic{{ if $compact }} card--topic-compact{{ end }} card--dashed">
       <div class="icon-circle icon-circle--md icon-circle--ghost">
         <i class="fa-solid fa-table-cells"></i>

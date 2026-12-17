@@ -102,6 +102,8 @@
       </section>
 
     {{- else if and $isTags $terms }}
+      {{- partial "tech_topics_grid.html" (dict "list" true "showCoreStack" true "hideAllTagsLink" true) }}
+
       <section class="terms-browse" aria-labelledby="terms-all-tags-title">
         <div class="hub-section__header">
           <h2 id="terms-all-tags-title" class="section-title section-title--page">{{ i18n "terms_all_tags" }}</h2>
@@ -117,20 +119,6 @@
             <button type="button" id="sort-count" aria-pressed="false" title="{{ i18n "terms_sort_count_title" }}">{{ i18n "terms_sort_count" }}</button>
           </div>
         </div>
-
-        <details class="terms-curated">
-          <summary>{{ i18n "tech_topics" }}</summary>
-          {{- partial "tech_topics_grid.html" (dict
-            "showFeatured" false
-            "compact" false
-            "list" true
-            "showCoreStack" true
-            "showAllTagsLink" false
-            "coreStackTags" site.Params.homeFeaturedTechTagsTechnical
-            "professionalTags" site.Params.homeTechTagsProfessional
-            "technicalTags" site.Params.homeTechTagsTechnical
-          ) }}
-        </details>
 
         {{- $letters := slice -}}
         {{- range $terms -}}

@@ -4,6 +4,10 @@
     margin-bottom: 0;
 }
 
+.terms-index-page .tech-topics-section {
+    margin-block-end: var(--space-12);
+}
+
 .terms-controls {
     display: flex;
     flex-wrap: wrap;
@@ -11,17 +15,6 @@
     justify-content: space-between;
     gap: var(--space-4);
     margin: 0 0 var(--space-6);
-}
-
-.terms-curated {
-    margin-block-end: var(--space-6);
-    padding-block: var(--space-3);
-    border-block: 1px solid var(--border);
-}
-
-.terms-curated summary {
-    font-weight: var(--font-semibold);
-    cursor: pointer;
 }
 
 .terms-search-wrapper {
