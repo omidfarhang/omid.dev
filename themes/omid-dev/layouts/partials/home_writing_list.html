@@ -1,0 +1,16 @@
+{{- with . }}
+<ul class="home-writing-list" role="list">
+    {{- range . }}
+    {{- $isNote := eq .Section (site.Params.notesSection | default "notes") }}
+    <li>
+        <a href="{{ .RelPermalink }}">
+            {{- if or $isNote (not (.Param "hideMeta")) }}
+            {{- partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "tag" "time") }}
+            {{- end }}
+            <span class="home-writing-title">{{ if $isNote }}{{ partial "note_display_title.html" . }}{{ else }}{{ .Title }}{{ end }}</span>
+            <span class="home-arrow" aria-hidden="true">→</span>
+        </a>
+    </li>
+    {{- end }}
+</ul>
+{{- end }}

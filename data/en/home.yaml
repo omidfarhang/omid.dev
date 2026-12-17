@@ -1,5 +1,10 @@
 heroTagline: "I build frontend systems where *product, architecture, and developer experience* meet."
-heroLead: "Angular platforms, design systems, Nx monorepos, and the engineering systems that keep teams shipping with confidence."
+heroLead: "I write about frontend architecture, Linux, and what I learn from making things. Here you’ll find articles, short notes, and experiments you can try."
+heroReadLabel: "Read the blog"
+heroRoutes:
+  reading-paths: "Follow a topic across articles."
+  playground: "Run demos and experiments in your browser."
+  tools: "Find scripts you can install and use."
 principles:
   - "Architecture should reduce risk, not add ceremony."
   - "Platforms win when developers feel speed and clarity every day."
@@ -14,4 +19,3 @@ focusAreas:
 playground:
   title: "Try companion projects in your browser"
   lede: "Browse labs and article companions on the playground catalog — open a live demo, then read the post for the full walkthrough."
-contactCta: "Have a serious frontend architecture, Angular platform, migration, or engineering-systems problem worth discussing?"

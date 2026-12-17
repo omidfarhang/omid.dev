@@ -167,7 +167,7 @@
       <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
       <a href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
     </div>
-    {{- partial "reading_path_cards.html" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") }}
+    {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog")) }}
   </section>
   {{- end }}
 

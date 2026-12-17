@@ -3,7 +3,6 @@
 {{- $eyebrow := .eyebrow -}}
 {{- $href := .href -}}
 {{- $linkLabel := .linkLabel -}}
-{{- $rtl := .rtl -}}
 {{- $external := .external -}}
 
 <div class="home-section-heading">
@@ -14,7 +13,7 @@
     <div class="section-header-row">
         <h2{{ with $id }} id="{{ . }}"{{ end }} class="section-title section-title--underline">{{ $title }}</h2>
         <a class="section-header-link" href="{{ $href | safeURL }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
-            {{ if $rtl }}← {{ $linkLabel }}{{ else }}{{ $linkLabel }} →{{ end }}
+            {{ $linkLabel }} <span dir="ltr" class="home-arrow" aria-hidden="true">→</span>
         </a>
     </div>
     {{- else }}

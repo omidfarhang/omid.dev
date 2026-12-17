@@ -345,12 +345,11 @@ Do not put an uppercase tracked eyebrow on every section. Resume document upperc
 
 ### Home
 
-- Flat hero band (`--theme`) with a hairline bottom border.
-- Grid: profile visual | statement (yellow kicker rule, tagline `--text-display-home` with highlighted phrase, lead, primary + secondary CTA).
-- Sections: open bands directly on `--page-bg` — the section `.panel` wrappers lose fill, border, and radius and get a hairline top rule + `--space-11` top padding. Cards inside (now, series, reading paths, posts) are the only boxes.
-- Tech topics: Core Stack stays as featured cards; the long professional/technical groups render as a borderless link list (icon · name · count, hairline rows), not a wall of boxes. Same list variant on the TechBlog hub (`tech_topics_grid.html` with `"list" true`). List hover uses a soft `--quaternary` wash + `--link-mark` on the title.
-- CTA sections (playground, contact) are content + button, no inner card.
-- Headings: shared `home_section_heading` — title-led `section-title--underline` on every band, no section eyebrows.
+- A single ink hero pairs the headline and its actions with the portrait and introduction. Reading paths, Playground, and Tools are linked at the base of the hero. Below it, rounded panels follow the Start here design. The yellow highlight and headline respond to the existing pointer warp, with a static headline for reduced motion, touch, and browsers without WebGL2.
+- Posts and notes sit in separate `--theme` panels, alongside each other on wide screens. Subsequent sections use the same surface, border, and radius. Hairline rules separate links inside the panels.
+- Reading paths, categories, and most tech topics use link rows within their homepage panels. Core Stack uses compact tiles with icons above their labels. The reading path catalog and TechBlog hub keep their own layouts.
+- Playground and Tools are plain link rows with a short description. Contact links live in the shared footer.
+- Homepage section headings use the shared `home_section_heading` partial and omit its underline for a cleaner reading rhythm.
 
 ### Post cards
 

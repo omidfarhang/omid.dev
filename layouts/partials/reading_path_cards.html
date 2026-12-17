@@ -1,5 +1,6 @@
-{{- with . }}
-<div class="reading-paths-grid topics-grid">
+{{- $rows := .rows }}
+{{- with .pages }}
+<div class="{{ if $rows }}home-directory{{ else }}reading-paths-grid topics-grid{{ end }}">
   {{- range . }}
   {{- $card := .Params.pathCard | default dict -}}
   {{- $title := .Title -}}
@@ -7,18 +8,25 @@
   {{- with $card.titleKey }}{{ $title = i18n . | default $title }}{{ end -}}
   {{- with $card.descriptionKey }}{{ $description = i18n . | default $description }}{{ end -}}
   {{- $steps := len (findRE `(?m)^\d+\.\s` .RawContent) -}}
-  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="card card--fill card--interactive card--topic card--accent card--horizontal reading-path-card">
-    <span class="icon-circle icon-circle--md">
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="{{ if $rows }}home-directory-link{{ else }}card card--fill card--interactive card--topic card--accent card--horizontal reading-path-card{{ end }}">
+    <span{{ if not $rows }} class="icon-circle icon-circle--md"{{ end }}>
       <i class="{{ $card.icon | default "fa-solid fa-book-open" }}" aria-hidden="true"></i>
     </span>
-    <span class="card__body reading-path-card__body">
+    <span class="{{ if $rows }}home-directory-text{{ else }}card__body reading-path-card__body{{ end }}">
       <h3{{ if not $card.titleKey }} lang="{{ .Lang }}" dir="auto"{{ end }}>{{ $title }}</h3>
       {{- if gt $steps 0 }}
       <p class="reading-path-card__meta">{{ i18n "reading_path_step_count" (dict "Count" $steps) }}</p>
       {{- end }}
       <p class="reading-path-card__desc"{{ if not $card.descriptionKey }} lang="{{ .Lang }}" dir="auto"{{ end }}>{{ $description }}</p>
+      {{- if $rows }}
+      {{- if ne .Lang site.Language.Lang }}
+      <span class="reading-path-card__meta" lang="{{ .Lang }}"><bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi></span>
+      {{- end }}
+      {{- else }}
       <span class="card__cta">{{ i18n "reading_path_view" }}{{ if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }} <span class="card__cta-arrow" aria-hidden="true"></span></span>
+      {{- end }}
     </span>
+    {{- if $rows }}<span class="home-arrow" aria-hidden="true">→</span>{{ end }}
   </a>
   {{- end }}
 </div>

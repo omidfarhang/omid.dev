@@ -119,8 +119,11 @@
 - id: home_more_posts
   translation: "Weitere Beiträge"
 
-- id: home_hero_eyebrow
-  translation: "Frontend-Systeme, die skalieren"
+- id: home_all_notes
+  translation: "Alle Notizen"
+
+- id: home_projects_title
+  translation: "Zum Ausprobieren"
 
 - id: home_about_eyebrow
   translation: "Über mich"

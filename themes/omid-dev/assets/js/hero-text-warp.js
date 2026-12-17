@@ -247,7 +247,7 @@ function cssVar(el, name, fallback = "") {
 function markerFill(el) {
   const highlight = parseCssColor(cssVar(el, "--highlight", "#ffe36e"));
   if (highlight.a >= 0.99) return toCssRgb(highlight);
-  const theme = parseCssColor(cssVar(el, "--theme", "#ffffff"));
+  const theme = parseCssColor(cssVar(el, "--text-warp-background", cssVar(el, "--theme", "#ffffff")));
   return toCssRgb({
     r: highlight.r * highlight.a + theme.r * (1 - highlight.a),
     g: highlight.g * highlight.a + theme.g * (1 - highlight.a),

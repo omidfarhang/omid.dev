@@ -119,8 +119,11 @@
 - id: home_more_posts
   translation: "More Writing"
 
-- id: home_hero_eyebrow
-  translation: "Frontend systems that scale"
+- id: home_all_notes
+  translation: "All notes"
+
+- id: home_projects_title
+  translation: "Things you can try"
 
 - id: home_about_eyebrow
   translation: "About"

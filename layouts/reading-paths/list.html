@@ -14,7 +14,7 @@
   {{- range $group, $paths := $groups }}
   <section class="path-catalog__group" aria-labelledby="path-catalog-{{ $group }}">
     <h2 id="path-catalog-{{ $group }}" class="section-title section-title--page">{{ partial "reading_path_group_title.html" $group }}</h2>
-    {{- partial "reading_path_cards.html" $paths }}
+    {{- partial "reading_path_cards.html" (dict "pages" $paths) }}
   </section>
   {{- end }}
 

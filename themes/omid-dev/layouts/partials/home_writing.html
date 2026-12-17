@@ -1,0 +1,35 @@
+{{- $posts := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $posts = first 4 (where $posts "Params.hiddenInHomeList" "!=" true).ByDate.Reverse }}
+{{- $notesSection := site.GetPage (site.Params.notesSection | default "notes") }}
+{{- $notes := first 3 $notesSection.RegularPages.ByDate.Reverse }}
+{{- if or $posts $notes }}
+<div class="home-section home-writing{{ if and $posts $notes }} home-writing--split{{ end }}">
+    {{- with $posts }}
+    <section aria-labelledby="home-posts-title">
+        {{- $archive := site.GetPage "posts" }}
+        {{- partial "home_section_heading.html" (dict "id" "home-posts-title" "title" (i18n "recent_posts") "href" $archive.RelPermalink "linkLabel" (i18n "view_all_posts")) }}
+        {{- with index . 0 }}
+        <article class="home-feature">
+            <p class="section-eyebrow">{{ i18n "latest_post" }}</p>
+            <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            {{- if not (.Param "hideSummary") }}
+            {{- with .Description | default (.Summary | plainify | htmlUnescape | truncate 220) }}
+            <p class="home-feature-summary">{{ . }}</p>
+            {{- end }}
+            {{- end }}
+            {{- if not (.Param "hideMeta") }}
+            {{- partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "tag" "time") }}
+            {{- end }}
+        </article>
+        {{- end }}
+        {{- partial "home_writing_list.html" (after 1 .) }}
+    </section>
+    {{- end }}
+    {{- with $notes }}
+    <section aria-labelledby="home-notes-title">
+        {{- partial "home_section_heading.html" (dict "id" "home-notes-title" "title" (i18n "recent_notes") "href" $notesSection.RelPermalink "linkLabel" (i18n "home_all_notes")) }}
+        {{- partial "home_writing_list.html" . }}
+    </section>
+    {{- end }}
+</div>
+{{- end }}

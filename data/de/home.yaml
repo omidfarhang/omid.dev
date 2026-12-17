@@ -1,5 +1,10 @@
 heroTagline: "Ich baue Frontend-Systeme, in denen *Produkt, Architektur und Developer Experience* zusammenkommen."
-heroLead: "Angular-Plattformen, Design Systems, Nx-Monorepos und Engineering-Systeme, die Teams zuverlässig liefern lassen."
+heroLead: "Ich schreibe über Frontend-Architektur, Linux und darüber, was ich beim Bauen lerne. Hier findest du Artikel, kurze Notizen und Experimente zum Ausprobieren."
+heroReadLabel: "Zum Blog"
+heroRoutes:
+  reading-paths: "Lies dich Artikel für Artikel in ein Thema ein."
+  playground: "Probiere Demos und Experimente im Browser aus."
+  tools: "Finde Skripte zum Installieren und Ausprobieren."
 principles:
   - "Architektur soll Risiko reduzieren, nicht Zeremonie hinzufügen."
   - "Plattformen gewinnen, wenn Entwickler täglich Tempo und Klarheit spüren."
@@ -14,4 +19,3 @@ focusAreas:
 playground:
   title: "Begleitprojekte direkt im Browser testen"
   lede: "Durchsuche den Playground-Katalog — oeffne eine Live-Demo, und lies danach den Artikel fuer den vollstaendigen Kontext."
-contactCta: "Gibt es ein ernsthaftes Problem in Frontend-Architektur, Angular-Plattformen, Migrationen oder Engineering-Systemen, das ein Gespraech wert ist?"

@@ -119,8 +119,11 @@
 - id: home_more_posts
   translation: "نوشته‌های بیشتر"
 
-- id: home_hero_eyebrow
-  translation: "سیستم‌های فرانت‌اند مقیاس‌پذیر"
+- id: home_all_notes
+  translation: "همهٔ یادداشت‌ها"
+
+- id: home_projects_title
+  translation: "برای امتحان کردن"
 
 - id: home_about_eyebrow
   translation: "درباره"
