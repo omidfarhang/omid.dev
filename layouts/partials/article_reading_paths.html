@@ -12,7 +12,7 @@
   {{- range . }}
     {{- $title := .Title -}}
     {{- with .Params.pathCard.titleKey }}{{ $title = i18n . | default $title }}{{ end }}
-  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="chip chip--pill chip--sm">
     <bdi{{ if not .Params.pathCard.titleKey }} lang="{{ .Lang }}"{{ end }}>{{ $title }}</bdi>
     {{- if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }}
   </a>

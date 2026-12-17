@@ -369,8 +369,6 @@ img.in-text {
 }
 
 .article-context {
-    display: grid;
-    gap: var(--space-3);
     margin-block-end: var(--space-5);
     padding-block-end: var(--space-3);
     border-block-end: 1px solid var(--border);
@@ -389,20 +387,17 @@ img.in-text {
     gap: var(--space-2);
     margin: 0;
     color: var(--secondary);
-    font-size: var(--text-ui);
+    font-size: var(--text-ui-sm);
 }
 
-.article-reading-paths a {
-    color: var(--primary);
-    font-weight: var(--font-semibold);
-    text-decoration: underline;
-    text-decoration-color: var(--accent-border-strong);
-    text-underline-offset: var(--space-1);
+.article-hero .post-description + .article-reading-paths {
+    margin-block-start: var(--space-4);
+}
+
+.article-reading-paths .chip {
+    max-inline-size: 100%;
+    white-space: normal;
     overflow-wrap: anywhere;
-}
-
-.article-reading-paths a:hover {
-    text-decoration-color: currentColor;
 }
 
 .article-meta.post-meta {

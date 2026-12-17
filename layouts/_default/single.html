@@ -22,6 +22,9 @@
           {{ .Description }}
         </p>
         {{- end }}
+        {{- if eq .Section "posts" }}
+          {{- partial "article_reading_paths.html" . }}
+        {{- end }}
         {{- if not (.Param "hideMeta") }}
         <div class="post-meta article-meta">
           {{- partial "post_meta.html" . -}}
@@ -36,10 +39,6 @@
   <div class="article-body">
     {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
     {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
-    {{- $paths := "" -}}
-    {{- if eq .Section "posts" -}}
-      {{- $paths = partial "article_reading_paths.html" . -}}
-    {{- end -}}
     {{- $series := "" -}}
     {{- if .Params.series.id -}}
       {{- $showIntro := true -}}
@@ -50,9 +49,8 @@
         {{- $series = partial "series_nav.html" (dict "Page" . "Placement" "intro") -}}
       {{- end -}}
     {{- end -}}
-    {{- if or (strings.TrimSpace $paths) (strings.TrimSpace $series) -}}
+    {{- if strings.TrimSpace $series -}}
     <div class="article-context">
-      {{- $paths -}}
       {{- $series -}}
     </div>
     {{- end -}}
