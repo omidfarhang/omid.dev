@@ -1,6 +1,6 @@
 heroTagline: "Ich baue Frontend-Systeme, in denen *Produkt, Architektur und Developer Experience* zusammenkommen."
 heroLead: "Ich schreibe über Frontend-Architektur, Linux und darüber, was ich beim Bauen lerne. Hier findest du Artikel, kurze Notizen und Experimente zum Ausprobieren."
-heroReadLabel: "Zum Blog"
+heroReadLabel: "Neueste Beiträge"
 heroRoutes:
   reading-paths: "Lies dich Artikel für Artikel in ein Thema ein."
   playground: "Probiere Demos und Experimente im Browser aus."

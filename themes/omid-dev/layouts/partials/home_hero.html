@@ -7,9 +7,7 @@
                 <h1 id="home-title" class="home-hero-tagline" data-text-warp-target><span>{{ $home.heroTagline | markdownify }}</span></h1>
             </div>
             <div class="home-hero-actions">
-                {{- with site.GetPage "posts" }}
-                <a class="home-hero-action home-hero-action--primary" href="{{ .RelPermalink }}">{{ $home.heroReadLabel }} <span class="home-arrow" aria-hidden="true">→</span></a>
-                {{- end }}
+                <a class="home-hero-action home-hero-action--primary" href="#from-the-desk">{{ $home.heroReadLabel }} <span aria-hidden="true">↓</span></a>
                 {{- with site.GetPage "start-here" }}
                 <a class="home-hero-action" href="{{ .RelPermalink }}">{{ .Title }}</a>
                 {{- end }}
@@ -54,18 +52,6 @@
             {{- end }}
         </div>
     </div>
-    <nav class="home-hero-routes" aria-label="{{ i18n "footer_explore" }}">
-        {{- range slice "reading-paths" "playground" "tools" }}
-        {{- $description := index $home.heroRoutes . }}
-        {{- with site.GetPage . }}
-        <a href="{{ .RelPermalink }}">
-            <span class="home-route-title">{{ .Title }}</span>
-            <span class="home-arrow" aria-hidden="true">→</span>
-            <span class="home-route-description">{{ $description }}</span>
-        </a>
-        {{- end }}
-        {{- end }}
-    </nav>
 </section>
 {{- $warp := resources.Get "js/hero-text-warp.js" | js.Build | resources.Minify -}}
 {{- if not site.Params.assets.disableFingerprinting -}}
