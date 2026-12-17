@@ -3,6 +3,8 @@
   Params (optional):
     class — extra class on the <nav> (e.g. "header-lang" / "footer-lang-switch")
     codes — if true, show EN/FA/DE instead of language Label emoji
+    names — if true, show each language's own name
+    id — optional ID for a hidden disclosure panel
     page — page context (defaults to .)
 */ -}}
 {{- $class := .class | default "lang-switch" -}}
@@ -14,11 +16,13 @@
   {{- $byLang = merge $byLang (dict .Lang .) -}}
 {{- end -}}
 {{- with site.Home.AllTranslations }}
-<nav class="{{ $class }}" aria-label="{{ i18n "translations" }}">
+<nav class="{{ $class }}" aria-label="{{ i18n "translations" }}"{{ with $.id }} id="{{ . }}" hidden{{ end }}>
     {{- range . -}}
     {{- $target := index $byLang .Lang | default . -}}
     {{- $label := .Lang | upper -}}
-    {{- if not $codes -}}
+    {{- if $.names -}}
+      {{- $label = .Language.Params.languageAltTitle | default (.Lang | title) -}}
+    {{- else if not $codes -}}
       {{- $label = .Language.Label | emojify | default (.Language.Params.languageAltTitle | default (.Lang | title)) -}}
     {{- end -}}
     <a href="{{ $target.Permalink }}" class="{{ if eq $lang .Lang }}active{{ end }}"

@@ -53,75 +53,42 @@
 </script>
 {{- end }}
 
-<script>
-    function toggleMenu() {
-        const nav = document.querySelector('.mobile-menu');
-        const menuToggle = document.querySelector('.menu-toggle');
-        const body = document.body;
-        
-        nav.classList.toggle('active');
-        menuToggle.classList.toggle('active');
-        body.classList.toggle('menu-open');
-
-        const expanded = menuToggle.classList.contains('active');
-        menuToggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-        menuToggle.setAttribute(
-            'aria-label',
-            expanded ? (menuToggle.dataset.labelClose || 'Close menu') : (menuToggle.dataset.labelOpen || 'Menu')
-        );
-    }
-
-    // Close menu when clicking on the background
-    document.addEventListener('DOMContentLoaded', () => {
-        const navMenu = document.querySelector('.mobile-menu');
-        if (navMenu) {
-            navMenu.addEventListener('click', (e) => {
-                if (e.target === navMenu && navMenu.classList.contains('active')) {
-                    toggleMenu();
-                }
-            });
-        }
-
-        // Mobile menu Escape only — search shortcuts live in search-palette.js
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') {
-                const nav = document.querySelector('.mobile-menu');
-                if (nav && nav.classList.contains('active')) {
-                    toggleMenu();
-                }
-            }
-        });
-    });
-
-    window.addEventListener('scroll', function() {
-        const header = document.querySelector('.header');
-        const scrollProgress = document.getElementById('scroll-progress');
-        
-        if (window.scrollY > 0) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-
-        // Scroll progress logic
-        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const scrolled = (winScroll / height) * 100;
-        if (scrollProgress) {
-            scrollProgress.style.width = scrolled + "%";
-        }
-    });
-</script>
-
 {{- $currentPage := . -}}
-{{- $cta := index site.Menus.cta 0 -}}
+{{- $reading := and .IsPage (in (slice "posts" "notes") .Section) -}}
+{{- $arrow := cond (eq .Language.Direction "rtl") "←" "→" -}}
+{{- $pageUrl := strings.TrimSuffix "/" .RelPermalink -}}
+{{- $primary := slice -}}
+{{- $profile := slice -}}
+{{- range site.Menus.main }}
+    {{- if in (slice "/posts" "/notes") (strings.TrimSuffix "/" .URL) }}
+        {{- $primary = $primary | append . }}
+    {{- else }}
+        {{- $profile = $profile | append (dict "title" .Name "href" (.URL | relLangURL)) }}
+    {{- end }}
+{{- end }}
+{{- range slice "now" "uses" "resume" }}
+    {{- with site.GetPage . }}
+        {{- $profile = $profile | append (dict "title" .Title "href" .RelPermalink) }}
+    {{- end }}
+{{- end }}
+{{- with index site.Menus.cta 0 }}
+    {{- $profile = $profile | append (dict "title" .Name "href" (.URL | relLangURL)) }}
+{{- end }}
+{{- $paths := site.GetPage "/posts/techblog/paths" -}}
+{{- if not $paths }}
+    {{- range hugo.Sites }}
+        {{- if eq .Language.Lang "en" }}
+            {{- $paths = .GetPage "/posts/techblog/paths" }}
+        {{- end }}
+    {{- end }}
+{{- end }}
 
 <header class="header">
     <div class="nav-container">
         <div class="logo">
         {{- $label_text := (site.Params.label.text | default site.Title) }}
         {{- if site.Title }}
-        <a href="{{ "" | absLangURL }}" accesskey="h" title="{{ $label_text }} (Alt + H)">
+        <a href="{{ site.Home.RelPermalink }}" accesskey="h" title="{{ $label_text }} (Alt + H)"{{ if .IsHome }} aria-current="page"{{ end }}>
             {{- if site.Params.label.icon }}
             {{- $img := resources.Get site.Params.label.icon }}
             {{- if $img }}
@@ -137,10 +104,10 @@
                         {{- $img = $img.Resize "x30" }}
                     {{- end }}
                 {{- end }}
-                <img src="{{ $img.Permalink }}" alt="" aria-label="logo"
+                <img src="{{ $img.Permalink }}" alt=""
                     height="{{- site.Params.label.iconHeight | default "30" -}}">
             {{- else }}
-            <img src="{{- site.Params.label.icon | absURL -}}" alt="" aria-label="logo"
+            <img src="{{- site.Params.label.icon | relURL -}}" alt=""
                 height="{{- site.Params.label.iconHeight | default "30" -}}">
             {{- end -}}
             {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
@@ -151,38 +118,29 @@
         {{- end }}
         </div>
 
-        <nav class="nav-menu desktop-menu" aria-label="{{ i18n "footer_explore" | default "Explore" }}">
+        <nav class="nav-menu desktop-menu" aria-label="{{ i18n "posts" }}">
             <ul id="menu">
-                {{- range site.Menus.main }}
-                {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
-                {{- $page_url := $currentPage.Permalink | absLangURL }}
-                {{- $is_search := eq (site.GetPage .KeyName).Layout `search` }}
-                <li>
-                    <a href="{{ .URL | absLangURL }}" title="{{ .Title | default .Name }} {{- cond $is_search (" (Alt + /)" | safeHTMLAttr) ("" | safeHTMLAttr ) }}"
-                    {{- cond $is_search (" accesskey=/" | safeHTMLAttr) ("" | safeHTMLAttr ) }}>
-                        <span {{- if eq $menu_item_url $page_url }} class="active" {{- end }}>
-                            {{- .Pre }}
-                            {{- .Name -}}
-                            {{ .Post -}}
-                        </span>
-                        {{- if (findRE "://" .URL) }}&nbsp;
-                        <svg fill="none" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round"
-                            stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24" height="12" width="12">
-                            <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path>
-                            <path d="M15 3h6v6"></path>
-                            <path d="M10 14L21 3"></path>
-                        </svg>
-                        {{- end }}
-                    </a>
-                </li>
+                {{- range $primary }}
+                {{- $href := .URL | relLangURL }}
+                <li><a href="{{ $href }}"{{ if eq (strings.TrimSuffix "/" $href) $pageUrl }} aria-current="page"{{ end }}>{{ .Pre }}{{ .Name }}{{ .Post }}</a></li>
                 {{- end }}
             </ul>
         </nav>
 
         <div class="logo-switches">
-            {{- partial "lang_switch.html" (dict "page" . "class" "header-lang" "codes" true) }}
+            {{- if gt (len hugo.Sites) 1 }}
+            <div class="header-language">
+                <button type="button" class="language-toggle" data-header-disclosure aria-expanded="false" aria-controls="header-language-menu" aria-label="{{ i18n "translations" }}: {{ .Language.Params.languageAltTitle | default (.Lang | upper) }}">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
+                    </svg>
+                    <span>{{ .Lang | upper }}</span>
+                </button>
+                {{- partial "lang_switch.html" (dict "page" . "class" "header-lang" "names" true "id" "header-language-menu") }}
+            </div>
+            {{- end }}
 
-            <a class="search-button" href="{{ "search" | absLangURL }}" data-search-open aria-haspopup="dialog" aria-controls="search-palette" aria-label="{{ i18n "search" | default "Search" }}" title="{{ i18n "search" | default "Search" }} ( / )">
+            <a class="search-button" href="{{ "search" | relLangURL }}" data-search-open aria-haspopup="dialog" aria-controls="search-palette" aria-label="{{ i18n "search" | default "Search" }}" title="{{ i18n "search" | default "Search" }} ( / )">
                 <svg class="search-button__icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <circle cx="11" cy="11" r="8"></circle>
                     <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -190,103 +148,146 @@
                 <span class="search-button__label">{{ i18n "search" | default "Search" }}</span>
                 <kbd class="search-button__kbd" aria-hidden="true">/</kbd>
             </a>
-            {{- if (not site.Params.disableThemeToggle) }}
-            {{- partial "theme_switch.html" (dict "class" "theme-switch--header") }}
-            {{- end }}
-
-            {{- with $cta }}
-            {{- $cta_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
-            {{- $page_url := $currentPage.Permalink | absLangURL }}
-            <a class="btn btn--primary btn--sm header-cta desktop-cta" href="{{ .URL | absLangURL }}"
-                {{- if eq $cta_url $page_url }} aria-current="page"{{- end }}>
-                {{- .Name -}}
-            </a>
-            {{- end }}
-
-            <button class="menu-toggle" onclick="toggleMenu()" aria-label="{{ i18n "menu" | default "Menu" }}" aria-expanded="false" aria-controls="mobile-menu" data-label-open="{{ i18n "menu" | default "Menu" }}" data-label-close="{{ i18n "close" | default "Close menu" }}">
-                <span></span>
-                <span></span>
-                <span></span>
+            <button type="button" class="menu-toggle" data-header-disclosure aria-expanded="false" aria-controls="header-menu">
+                {{ i18n "footer_explore" }}
+                <svg class="menu-toggle-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m6 9 6 6 6-6"/>
+                </svg>
+                <svg class="menu-toggle-close" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m6 6 12 12M18 6 6 18"/>
+                </svg>
             </button>
         </div>
     </div>
-    <div id="scroll-progress"></div>
+    {{- if $reading }}
+    <div id="scroll-progress" aria-hidden="true"></div>
+    {{- end }}
+
+    <nav class="header-menu" id="header-menu" aria-label="{{ i18n "footer_explore" }}" hidden inert>
+        <div class="header-menu-panel">
+            <ul class="header-menu-primary">
+                {{- range $primary }}
+                {{- $href := .URL | relLangURL }}
+                <li><a href="{{ $href }}"{{ if eq (strings.TrimSuffix "/" $href) $pageUrl }} aria-current="page"{{ end }}>{{ .Name }} <span aria-hidden="true">{{ $arrow }}</span></a></li>
+                {{- end }}
+            </ul>
+
+            <div class="header-menu-directory">
+                <section>
+                    <h2 class="section-eyebrow">{{ i18n "footer_explore" }}</h2>
+                    <ul class="header-menu-features">
+                        {{- with $paths }}
+                        <li>
+                            <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>
+                                <strong>{{ i18n "reading_paths_title" }}</strong>
+                                {{- if eq .Lang $currentPage.Lang }}
+                                <small>{{ .Description }}</small>
+                                {{- else }}
+                                <small lang="{{ .Lang }}">{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</small>
+                                {{- end }}
+                            </a>
+                        </li>
+                        {{- end }}
+                        {{- range slice "playground" "tools" }}
+                        {{- with site.GetPage . }}
+                        <li>
+                            <a href="{{ .RelPermalink }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>
+                                <strong>{{ .Title }}</strong>
+                                <small>{{ .Description }}</small>
+                            </a>
+                        </li>
+                        {{- end }}
+                        {{- end }}
+                    </ul>
+                </section>
+                {{- with site.GetPage "posts" }}
+                {{- with .Sections }}
+                <section>
+                    <h2 class="header-menu-label">{{ i18n "categories" }}</h2>
+                    <ul class="header-menu-links">
+                        {{- range . }}
+                        <li><a class="header-menu-category" data-category="{{ partial "post_category.html" . }}" href="{{ .RelPermalink }}"{{ if eq (strings.TrimSuffix "/" .RelPermalink) $pageUrl }} aria-current="page"{{ end }}>{{ .Title }}</a></li>
+                        {{- end }}
+                    </ul>
+                </section>
+                {{- end }}
+                {{- end }}
+                {{- with $profile }}
+                <section>
+                    <h2 class="header-menu-label">{{ site.Params.author | default site.Title }}</h2>
+                    <ul class="header-menu-links">
+                        {{- range . }}
+                        <li><a href="{{ .href }}"{{ if eq (strings.TrimSuffix "/" .href) $pageUrl }} aria-current="page"{{ end }}>{{ .title }}</a></li>
+                        {{- end }}
+                    </ul>
+                </section>
+                {{- end }}
+            </div>
+
+            {{- if not site.Params.disableThemeToggle }}
+            <div class="header-menu-settings">
+                <p class="header-menu-label">{{ i18n "theme_toggle" }}</p>
+                {{- partial "theme_switch.html" (dict) }}
+            </div>
+            {{- end }}
+        </div>
+    </nav>
 </header>
 
-<nav class="mobile-menu" id="mobile-menu" aria-label="{{ i18n "menu" | default "Menu" }}">
-    <div class="mobile-menu-panel">
-        <div class="mobile-menu-primary">
-            <ul id="mobile-menu-list">
-                {{- range site.Menus.main }}
-                {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
-                {{- $page_url := $currentPage.Permalink | absLangURL }}
-                <li>
-                    <a href="{{ .URL | absLangURL }}">
-                        <span {{- if eq $menu_item_url $page_url }} class="active" {{- end }}>
-                            {{- .Pre }}
-                            {{- .Name -}}
-                            {{ .Post -}}
-                        </span>
-                    </a>
-                </li>
-                {{- end }}
-                {{- with $cta }}
-                {{- $cta_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
-                {{- $page_url := $currentPage.Permalink | absLangURL }}
-                <li>
-                    <a href="{{ .URL | absLangURL }}">
-                        <span {{- if eq $cta_url $page_url }} class="active" {{- end }}>
-                            {{- .Name -}}
-                        </span>
-                    </a>
-                </li>
-                {{- end }}
-            </ul>
-        </div>
+<script>
+    (() => {
+        const header = document.querySelector('.header');
+        const progress = header.querySelector('#scroll-progress');
+        let activeDisclosure;
 
-        {{- $seenLinks := dict -}}
-        {{- range site.Menus.main -}}
-        {{- $seenLinks = merge $seenLinks (dict .URL true) -}}
-        {{- end -}}
-        {{- with $cta -}}
-        {{- $seenLinks = merge $seenLinks (dict .URL true) -}}
-        {{- end -}}
+        function closeDisclosure(restoreFocus = false) {
+            if (!activeDisclosure) return;
+            const { button, panel } = activeDisclosure;
+            const focusInPanel = panel.contains(document.activeElement);
+            activeDisclosure = undefined;
+            panel.hidden = true;
+            panel.inert = true;
+            button.setAttribute('aria-expanded', 'false');
+            if (restoreFocus || focusInPanel) button.focus();
+        }
 
-        {{- $moreItems := slice -}}
-        {{- with site.GetPage "now" -}}
-        {{- $moreItems = $moreItems | append (dict "Name" .Title "URL" .RelPermalink "external" false) -}}
-        {{- end -}}
-        {{- with site.GetPage "uses" -}}
-        {{- $moreItems = $moreItems | append (dict "Name" .Title "URL" .RelPermalink "external" false) -}}
-        {{- end -}}
-        {{- range site.Menus.quick_links -}}
-        {{- if not (index $seenLinks .URL) -}}
-        {{- $moreItems = $moreItems | append (dict "Name" .Name "URL" (.URL | absLangURL) "external" (strings.HasPrefix .URL "http")) -}}
-        {{- end -}}
-        {{- end -}}
+        header.querySelectorAll('[data-header-disclosure]').forEach((button) => {
+            const panel = document.getElementById(button.getAttribute('aria-controls'));
+            button.addEventListener('click', () => {
+                const open = panel.hidden;
+                closeDisclosure();
+                if (!open) return;
+                panel.hidden = false;
+                panel.inert = false;
+                button.setAttribute('aria-expanded', 'true');
+                activeDisclosure = { button, panel };
+            });
+        });
 
-        {{- if gt (len $moreItems) 0 }}
-        <div class="mobile-menu-more">
-            <p class="mobile-menu-label">{{ i18n "footer_more" | default "More" }}</p>
-            <ul>
-                {{- range $moreItems }}
-                <li>
-                    <a href="{{ .URL }}"{{ if .external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
-                </li>
-                {{- end }}
-            </ul>
-        </div>
-        {{- end }}
+        function dismissOutside(event) {
+            if (!activeDisclosure) return;
+            const { button, panel } = activeDisclosure;
+            if (!button.contains(event.target) && !panel.contains(event.target)) closeDisclosure();
+        }
 
-        {{- if (not site.Params.disableThemeToggle) }}
-        <div class="mobile-menu-theme">
-            <p class="mobile-menu-label">{{ i18n "theme_toggle" | default "Theme" }}</p>
-            {{- partial "theme_switch.html" (dict "class" "theme-switch--mobile") }}
-        </div>
-        {{- end }}
+        document.addEventListener('click', dismissOutside);
+        document.addEventListener('focusin', dismissOutside);
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && activeDisclosure) {
+                event.preventDefault();
+                closeDisclosure(true);
+            }
+        });
+        if (!progress) return;
 
-        <div class="mobile-menu-lang">
-            {{- partial "lang_switch.html" (dict "page" $currentPage "class" "header-lang header-lang--mobile" "codes" true) }}
-        </div>
-    </div>
-</nav>
+        function updateProgress() {
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const fraction = height > 0 ? Math.min(1, Math.max(0, window.scrollY / height)) : 0;
+            progress.style.transform = 'scaleX(' + fraction + ')';
+        }
+
+        window.addEventListener('scroll', updateProgress, { passive: true });
+        window.addEventListener('resize', updateProgress);
+        window.addEventListener('pageshow', updateProgress);
+    })();
+</script>

@@ -58,15 +58,12 @@ Documented in `layouts/partials/head.html`. Load order matters.
 
 **Header**
 
-- Sticky; transparent until `.scrolled` → frosted glass (`backdrop-filter`), soft shadow; scroll-progress hairline on the bottom edge.
-- Three zones inside `max-width: --nav-width`: brand (logo) · primary nav (Posts, Notes, About) · actions (`EN · FA · DE`, search chip, theme, Contact CTA).
-- Primary nav: medium weight; hover uses `--highlight` marker fill on the label; active gets weight bump + ink underline only (no hover-grow underline).
-- Contact lives in `menu.cta` as a compact `btn btn--primary btn--sm` on desktop — not a peer of the content links. Footer Contact column still owns outreach in the page foot.
-- Language switcher: compact uppercase codes in the header; footer keeps Label/emoji via the shared `lang_switch` partial. Links prefer the current page’s translation, falling back to that language’s home.
-- Search: desktop chip shows label + `/` hint; opens a Pagefind-backed command palette (`search_palette` dialog) instead of navigating away. `/` and `Ctrl/Cmd+K` open it site-wide; full `/search/` remains for scopes and richer UI. Mobile keeps an icon-only trigger.
-- Theme: segmented System / Light / Dark control (explicit choice, not a cycle). Arrow keys move within the group; `Alt+T` still cycles for power users.
-- Mobile (≤900px): bar is logo | search | theme | menu. Sheet is a start-aligned editorial list (primary links, hairline, More from `quick_links` + Now/Uses, language row) — not a centered splash of display type.
-- Logo: extrabold, slight hover scale; mark rotates slightly on hover.
+- Sticky `--page-bg` surface with a hairline and reading progress on individual posts and notes. Content aligns to the page shell.
+- The bar pairs the wordmark with direct access to Posts, Notes, language, and search. Explore opens a shared directory for reading paths, Playground, Tools, writing categories, profile links, and theme settings.
+- Language switcher: one globe button with the current code while space allows. The dropdown shows native language names and marks the current language. The footer keeps its labels. Both use `lang_switch` and prefer the current page’s translation, falling back to that language’s home.
+- Search: desktop control shows the label and `/` hint. `/` and `Ctrl/Cmd+K` open the Pagefind command palette. Full `/search/` remains available. Mobile uses an icon-only trigger.
+- Theme: segmented System / Light / Dark control. Arrow keys move within the group; `Alt+T` cycles the setting.
+- Mobile (≤900px): wordmark, language, search, and Explore. Posts and Notes move into the directory. Escape closes either panel and restores focus to its button. The Explore transition is disabled when reduced motion is enabled.
 
 **Footer**
 

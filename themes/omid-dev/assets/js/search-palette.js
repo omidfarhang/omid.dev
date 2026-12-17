@@ -223,13 +223,8 @@ function boot() {
         debounceTimer = setTimeout(() => runSearch(term), DEBOUNCE_MS);
     }
 
-    function closeMobileMenuIfOpen() {
-        if (!document.body.classList.contains('menu-open')) return;
-        if (typeof window.toggleMenu === 'function') window.toggleMenu();
-    }
-
     function openPalette({ seed = '' } = {}) {
-        closeMobileMenuIfOpen();
+        document.querySelector('[data-header-disclosure][aria-expanded="true"]')?.click();
         if (!dialog.open) dialog.showModal();
         if (input) {
             if (seed && !input.value) input.value = seed;
