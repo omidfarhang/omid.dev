@@ -59,13 +59,12 @@ Documented in `layouts/partials/head.html`. Load order matters.
 **Header**
 
 - Sticky `--page-bg` surface at the top; on scroll it becomes frosted glass with a subtle shadow and a shorter dash beside the wordmark. A 2px page progress line fills from inline start. Content aligns to the page shell throughout.
-- The bar pairs the wordmark with direct access to Posts, Notes, language, and search. Explore opens a shared directory for reading paths, Playground, Tools, writing categories, profile links, and theme settings.
+- The bar pairs the wordmark with direct access to Posts, Notes, and search. Explore opens a shared directory for reading paths, Playground, Tools, writing categories, profile links, and theme settings.
 - Posts and Notes show a tinted background and a yellow rule on hover and keyboard focus. The rule grows from inline start and stays visible on the current link.
 - Explore links highlight the whole row on hover or keyboard focus, with arrows that move toward inline end. A yellow rule marks the current destination. Reduced motion disables the movement.
-- Language switcher: one globe button with the current code while space allows. The dropdown shows native language names and marks the current language. The footer keeps its labels. Both use `lang_switch` and prefer the current page’s translation, falling back to that language’s home.
 - Search: desktop control shows the label and `/` hint. `/` and `Ctrl/Cmd+K` open the Pagefind command palette. Full `/search/` remains available. Mobile uses an icon-only trigger.
 - Theme: segmented System / Light / Dark control. Arrow keys move within the group; `Alt+T` cycles the setting.
-- Mobile (≤900px): wordmark, language, search, and Explore. Posts and Notes move into the directory. Escape closes either panel and restores focus to its button. The Explore transition is disabled when reduced motion is enabled.
+- Mobile (≤900px): wordmark, search, and Explore. Posts and Notes move into the directory. Escape closes Explore and restores focus to its button. The Explore transition is disabled when reduced motion is enabled.
 
 **Footer**
 
@@ -73,7 +72,8 @@ Documented in `layouts/partials/head.html`. Load order matters.
 - Light mode: inverted ink band (`#0c0c0c`). Implemented by re-scoping tokens on `body:not(.dark) .footer`, so every footer rule follows automatically — add new footer styles with tokens, not raw colors.
 - Dark mode: raised band on `--entry`, one step above `--page-bg`, with a hairline top border.
 - The sign-off pairs display-size author typography and a short bio with a direct email link, contact and résumé links, and monochrome social icons.
-- One hairline separates the sign-off from the directory (Explore, Categories, More). Small headings, spacing, and category dots organize plain text links. The language switcher and copyright share the bottom row.
+- One hairline separates the sign-off from the directory (Explore, Categories, More). Small headings, spacing, and category dots organize plain text links.
+- The bottom row pairs copyright with a language menu that shows only the current language until opened. The menu opens upward, uses native language names, and marks the current choice. Links prefer the current page’s translation, falling back to that language’s homepage.
 - Responsive: ≤900px the sign-off stacks; ≤480px the directory flows into two columns.
 
 **Breakpoints (primary)**

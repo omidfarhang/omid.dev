@@ -833,6 +833,9 @@
 - id: footer_more
   translation: "بیشتر"
 
+- id: footer_language
+  translation: "زبان"
+
 - id: note_links
   translation: "پیوندهای یادداشت"
 

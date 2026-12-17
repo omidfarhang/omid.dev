@@ -127,18 +127,6 @@
         </nav>
 
         <div class="logo-switches">
-            {{- if gt (len hugo.Sites) 1 }}
-            <div class="header-language">
-                <button type="button" class="language-toggle" data-header-disclosure aria-expanded="false" aria-controls="header-language-menu" aria-label="{{ i18n "translations" }}: {{ .Language.Params.languageAltTitle | default (.Lang | upper) }}">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
-                    </svg>
-                    <span>{{ .Lang | upper }}</span>
-                </button>
-                {{- partial "lang_switch.html" (dict "page" . "class" "header-lang" "names" true "id" "header-language-menu") }}
-            </div>
-            {{- end }}
-
             <a class="search-button" href="{{ "search" | relLangURL }}" data-search-open aria-haspopup="dialog" aria-controls="search-palette" aria-label="{{ i18n "search" | default "Search" }}" title="{{ i18n "search" | default "Search" }} ( / )">
                 <svg class="search-button__icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <circle cx="11" cy="11" r="8"></circle>

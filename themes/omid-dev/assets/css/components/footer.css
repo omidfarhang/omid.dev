@@ -113,8 +113,7 @@ body:not(.dark) .footer {
 }
 
 .footer-actions,
-.footer-social,
-.footer-lang-switch {
+.footer-social {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -210,17 +209,83 @@ body:not(.dark) .footer {
 }
 
 .footer-lang-switch {
+    position: relative;
+}
+
+.footer-language-toggle {
+    display: flex;
+    align-items: center;
     gap: var(--space-2);
+    min-block-size: var(--space-11);
+    padding-inline: var(--space-3);
+    border: 1px solid var(--tertiary);
+    border-radius: var(--radius);
+    color: var(--primary);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+    list-style: none;
+    cursor: pointer;
+}
+
+.footer-language-toggle::-webkit-details-marker {
+    display: none;
+}
+
+.footer-language-toggle:is(:hover, :focus-visible),
+.footer-lang-switch[open] .footer-language-toggle {
+    background: var(--accent-light);
+}
+
+.footer-language-toggle:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.footer-lang-switch[open] .footer-language-chevron {
+    transform: rotate(180deg);
+}
+
+.footer-language-menu {
+    position: absolute;
+    z-index: 1;
+    inset-block-end: calc(100% + var(--space-2));
+    inset-inline-start: 0;
+    min-inline-size: 100%;
+    inline-size: max-content;
+    max-block-size: 50vh;
+    overflow-y: auto;
+    padding: var(--space-2);
+    border: 1px solid var(--tertiary);
+    border-radius: var(--radius);
+    background: var(--theme);
+}
+
+.footer-language-options {
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .footer-lang-switch a {
-    padding: var(--space-1) var(--space-2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    min-block-size: var(--space-11);
+    padding-inline: var(--space-3);
+    border-radius: var(--radius);
     font-size: var(--text-sm);
 }
 
-.footer-lang-switch a.active {
+.footer-lang-switch a:is(:hover, :focus-visible) {
     color: var(--primary);
-    text-decoration: underline;
+    background: var(--accent-light);
+}
+
+.footer-lang-switch a[aria-current="true"] {
+    background: var(--quaternary);
+    color: var(--primary);
+    font-weight: var(--font-semibold);
 }
 
 .top-link {

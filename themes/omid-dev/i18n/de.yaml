@@ -842,6 +842,9 @@
 - id: footer_more
   translation: "Mehr"
 
+- id: footer_language
+  translation: "Sprache"
+
 - id: note_links
   translation: "Notiz-Links"
 

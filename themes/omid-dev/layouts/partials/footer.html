@@ -85,7 +85,7 @@
     </nav>
 
     <div class="footer-bottom">
-        {{- partial "lang_switch.html" (dict "page" . "class" "footer-lang-switch" "codes" false) }}
+        {{- partial "lang_switch.html" . }}
         {{- if not $footer.hideCopyright }}
         <div class="footer-copyright" dir="auto">
             {{- if site.Copyright }}
@@ -110,6 +110,22 @@
 {{- partial "extend_footer.html" . }}
 
 <script>
+    (() => {
+        const languagePicker = document.querySelector('.footer-lang-switch');
+        if (!languagePicker) return;
+
+        document.addEventListener('click', (event) => {
+            if (!languagePicker.contains(event.target)) languagePicker.open = false;
+        });
+
+        languagePicker.addEventListener('keydown', (event) => {
+            if (event.key !== 'Escape' || !languagePicker.open) return;
+            event.preventDefault();
+            languagePicker.open = false;
+            languagePicker.querySelector('summary').focus();
+        });
+    })();
+
     let menu = document.getElementById('menu')
     if (menu) {
         menu.scrollLeft = localStorage.getItem("menu-scroll-position");

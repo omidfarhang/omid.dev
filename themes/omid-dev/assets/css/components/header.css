@@ -89,7 +89,7 @@ body.dark .header {
     gap: var(--space-2);
 }
 
-#menu a, .menu-toggle, .language-toggle, .search-button {
+#menu a, .menu-toggle, .search-button {
     display: inline-flex;
     gap: var(--space-2);
     align-items: center;
@@ -129,62 +129,12 @@ body.dark .header {
     gap: var(--space-3);
 }
 
-.header-language {
-    position: relative;
-}
-
-.language-toggle {
-    padding: 0 var(--space-2);
-    border: 0;
-    border-radius: var(--radius);
-    background: 0 0;
-    cursor: pointer;
-}
-
-.header-lang {
-    position: absolute;
-    z-index: 1;
-    inset-block-start: calc(100% + var(--space-2));
-    inset-inline-end: 0;
-    min-inline-size: max-content;
-    padding: var(--space-1);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--theme);
-    box-shadow: var(--shadow-md);
-}
-
-.header-lang[hidden] {
-    display: none;
-}
-
-.header-lang a {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-5);
-    min-block-size: var(--space-10);
-    padding-inline: var(--space-3);
-    border-radius: var(--radius);
-    color: var(--content);
-    font-size: var(--text-ui);
-}
-
-.header-lang a.active {
-    color: var(--primary);
-    font-weight: var(--font-semibold);
-}
-
-.header-lang a:hover, .header-lang a.active {
-    background: var(--quaternary);
-}
-
 .search-button {
     padding-inline: var(--space-2);
     border-radius: var(--radius);
 }
 
-.search-button:hover, .menu-toggle:hover, .language-toggle:hover, .language-toggle[aria-expanded=true], .theme-switch__option:hover {
+.search-button:hover, .menu-toggle:hover, .theme-switch__option:hover {
     color: var(--primary);
     background: var(--quaternary);
 }
@@ -294,7 +244,7 @@ body.dark .header {
         transition: transform var(--duration-normal) var(--ease-out);
     }
 
-    #menu a, .header-menu a, .menu-toggle, .language-toggle, .search-button {
+    #menu a, .header-menu a, .menu-toggle, .search-button {
         transition: var(--transition-interactive);
     }
 
@@ -468,7 +418,7 @@ body.dark .header {
         block-size: var(--space-10);
     }
 
-    .menu-toggle, .language-toggle {
+    .menu-toggle {
         min-block-size: var(--space-10);
     }
 
@@ -505,10 +455,6 @@ body.dark .header {
 @media (max-width: 480px) {
     .logo a {
         font-size: var(--text-lg);
-    }
-
-    .language-toggle span {
-        display: none;
     }
 
     .menu-toggle {

@@ -1,37 +1,34 @@
-{{- /*
-  Language switcher.
-  Params (optional):
-    class — extra class on the <nav> (e.g. "header-lang" / "footer-lang-switch")
-    codes — if true, show EN/FA/DE instead of language Label emoji
-    names — if true, show each language's own name
-    id — optional ID for a hidden disclosure panel
-    page — page context (defaults to .)
-*/ -}}
-{{- $class := .class | default "lang-switch" -}}
-{{- $codes := .codes | default false -}}
-{{- $page := .page | default . -}}
-{{- $lang := $page.Lang -}}
+{{- $lang := .Lang -}}
 {{- $byLang := dict -}}
-{{- range $page.AllTranslations -}}
+{{- range .AllTranslations -}}
   {{- $byLang = merge $byLang (dict .Lang .) -}}
 {{- end -}}
-{{- with site.Home.AllTranslations }}
-<nav class="{{ $class }}" aria-label="{{ i18n "translations" }}"{{ with $.id }} id="{{ . }}" hidden{{ end }}>
-    {{- range . -}}
-    {{- $target := index $byLang .Lang | default . -}}
-    {{- $label := .Lang | upper -}}
-    {{- if $.names -}}
-      {{- $label = .Language.Params.languageAltTitle | default (.Lang | title) -}}
-    {{- else if not $codes -}}
-      {{- $label = .Language.Label | emojify | default (.Language.Params.languageAltTitle | default (.Lang | title)) -}}
-    {{- end -}}
-    <a href="{{ $target.Permalink }}" class="{{ if eq $lang .Lang }}active{{ end }}"
-        hreflang="{{ .Lang }}"
-        lang="{{ .Lang }}"
-        title="{{ .Language.Params.languageAltTitle | default (.Language.Label | emojify) | default (.Lang | title) }}"
-        {{ if eq $lang .Lang }}aria-current="true"{{ end }}>
-        {{- $label -}}
-    </a>
-    {{- end }}
-</nav>
+{{- $homes := site.Home.AllTranslations -}}
+{{- if gt (len $homes) 1 }}
+<details class="footer-lang-switch">
+    <summary class="footer-language-toggle">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>
+        </svg>
+        <span class="screen-reader-text">{{ i18n "footer_language" }}:</span>
+        <span lang="{{ .Lang }}">{{ .Language.Params.languageAltTitle | default (.Lang | title) }}</span>
+        <svg class="footer-language-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="m6 15 6-6 6 6"/>
+        </svg>
+    </summary>
+    <nav class="footer-language-menu" aria-label="{{ i18n "footer_language" }}">
+        <ul class="footer-language-options" role="list">
+            {{- range $homes }}
+            {{- $target := index $byLang .Lang | default . }}
+            {{- $current := eq $lang .Lang }}
+            <li>
+                <a href="{{ $target.Permalink }}" hreflang="{{ .Lang }}" lang="{{ .Lang }}"{{ if $current }} aria-current="true"{{ end }}>
+                    {{- .Language.Params.languageAltTitle | default (.Lang | title) -}}
+                    {{- if $current }} <span aria-hidden="true">✓</span>{{ end -}}
+                </a>
+            </li>
+            {{- end }}
+        </ul>
+    </nav>
+</details>
 {{- end -}}
