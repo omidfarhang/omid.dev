@@ -1,157 +1,100 @@
 {{- if not (.Param "hideFooter") }}
-{{- $footer := .Site.Params.footer -}}
-{{- $avatar := $footer.avatar | default (site.Params.profileMode.imageUrl) | default "/images/bio-photo-150x150.jpg" -}}
-{{- $mainSections := site.Params.mainSections | default (slice "posts") -}}
-{{- $notesSection := site.Params.notesSection | default "notes" -}}
-{{- $recentPosts := where site.RegularPages "Type" "in" $mainSections -}}
-{{- $recentNotes := where site.RegularPages "Section" $notesSection -}}
+{{- $footer := site.Params.footer -}}
+{{- $arrow := cond (eq .Language.Direction "rtl") "↖" "↗" -}}
+{{- $contactUrl := $footer.ctaPrimaryUrl | default "/contact-me" -}}
+{{- $resumeUrl := $footer.ctaSecondaryUrl | default "/resume" -}}
 <footer class="footer" aria-labelledby="footer-title">
-    <section class="footer-cta">
+    <div class="footer-signoff">
         <div class="footer-identity">
-            <img src="{{ $avatar }}" alt="{{ site.Params.author | default site.Title }}">
-            <div>
-                <span class="footer-eyebrow">{{ $footer.kicker | default (i18n "home_hero_eyebrow") }}</span>
-                <h2 id="footer-title">{{ $footer.title | default site.Title }}</h2>
-                <p>{{ $footer.bio }}</p>
-            </div>
-        </div>
-
-        <div class="footer-action-panel">
-            {{- with $footer.status }}
-            <p class="footer-status">
-                <span aria-hidden="true"></span>
-                {{ . }}
-            </p>
-            {{- end }}
-            <div class="footer-actions btn-group">
-                <a class="btn btn--primary" href="{{ ($footer.ctaPrimaryUrl | default "/contact-me") | absLangURL }}">
-                    {{ $footer.ctaPrimaryText | default (i18n "get_in_touch") }}
-                </a>
-                <a class="btn btn--secondary" href="{{ ($footer.ctaSecondaryUrl | default "/resume") | absLangURL }}">
-                    {{ $footer.ctaSecondaryText | default (i18n "view_resume") }}
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <div class="footer-grid">
-        <div class="footer-row footer-row--feed{{ if gt (len $recentNotes) 0 }} footer-row--feed-has-notes{{ end }}">
-            <section class="footer-column footer-recent-posts">
-                <h3>{{ i18n "recent_posts" | default "Recent Posts" }}</h3>
-                <ul>
-                    {{ range first 3 $recentPosts.ByDate.Reverse }}
-                    <li>
-                        <a href="{{ .Permalink }}">{{ .Title }}</a>
-                        {{- partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "class" "post-date") -}}
-                    </li>
-                    {{ end }}
-                </ul>
-                <p class="footer-column-more">
-                    <a href="{{ "posts" | absLangURL }}">{{ if eq .Language.Direction "rtl" }}← {{ i18n "posts" | default "Posts" }}{{ else }}{{ i18n "posts" | default "Posts" }} →{{ end }}</a>
-                </p>
-            </section>
-
-            {{- if gt (len $recentNotes) 0 }}
-            <section class="footer-column footer-recent-notes">
-                <h3>{{ i18n "recent_notes" | default "Recent Notes" }}</h3>
-                <ul>
-                    {{ range first 3 $recentNotes.ByDate.Reverse }}
-                    <li>
-                        <a href="{{ .Permalink }}">{{ .Content | plainify | truncate 120 "…" }}</a>
-                        <span class="post-date">
-                            {{- partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "short" "tag" "time" "class" "note-relative-time") -}}
-                        </span>
-                    </li>
-                    {{ end }}
-                </ul>
-                <p class="footer-column-more">
-                    <a href="{{ "notes" | absLangURL }}">{{ if eq .Language.Direction "rtl" }}← {{ i18n "notes" | default "Notes" }}{{ else }}{{ i18n "notes" | default "Notes" }} →{{ end }}</a>
-                </p>
-            </section>
+            <p class="section-eyebrow">{{ $footer.kicker | default (i18n "home_about_eyebrow") }}</p>
+            <h2 id="footer-title">{{ site.Params.author | default site.Title }}</h2>
+            {{- with $footer.bio }}
+            <p class="footer-bio">{{ . }}</p>
             {{- end }}
         </div>
 
-        <div class="footer-row footer-row--nav">
-            <section class="footer-column footer-topics">
-                <h3>{{ i18n "categories" | default "Categories" }}</h3>
-                <ul>
-                    {{- with .Site.Taxonomies.categories }}
-                    {{ range first 5 .ByCount }}
-                    {{- $section := site.GetPage (printf "posts/%s" (.Name | urlize)) }}
-                    {{- $label := or $section .Page -}}
-                    <li>
-                        <a href="{{ $label.Permalink }}">
-                            <span>{{ $label.Title }}</span>
-                            <small>{{ .Count }}</small>
-                        </a>
-                    </li>
-                    {{ end }}
-                    {{- end }}
-                </ul>
-            </section>
-
-            <section class="footer-column footer-explore">
-                <h3>{{ i18n "footer_explore" | default "Explore" }}</h3>
-                <ul>
-                    {{ range .Site.Menus.main }}
-                    <li><a href="{{ .URL | absLangURL }}">{{ .Name }}</a></li>
-                    {{ end }}
-                </ul>
-            </section>
-
-            <section class="footer-column footer-more">
-                <h3>{{ i18n "footer_more" | default "More" }}</h3>
-                <ul>
-                    {{- $seenLinks := dict -}}
-                    {{- range .Site.Menus.main -}}
-                    {{- $seenLinks = merge $seenLinks (dict .URL true) -}}
-                    {{- end -}}
-                    {{- with site.GetPage "now" -}}
-                    <li><a href="{{ .Permalink }}">{{ .Title }}</a></li>
-                    {{- end -}}
-                    {{- with site.GetPage "uses" -}}
-                    <li><a href="{{ .Permalink }}">{{ .Title }}</a></li>
-                    {{- end -}}
-                    {{- range .Site.Menus.quick_links -}}
-                    {{- if not (index $seenLinks .URL) -}}
-                    <li><a href="{{ .URL | absLangURL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a></li>
-                    {{- end -}}
-                    {{- end -}}
-                </ul>
-            </section>
-
-            <section class="footer-column footer-connect">
-                <h3>{{ i18n "contact" | default "Contact" }}</h3>
-                <a class="footer-email" href="mailto:{{ $footer.contactEmail }}">
-                    <i class="fas fa-envelope" aria-hidden="true"></i>
-                    {{ $footer.contactEmail }}
-                </a>
-                <div class="footer-social-wrapper">
-                    <span class="follow-me">{{ i18n "follow_me" | default "Follow Me" }}</span>
-                    <div class="social-icons social-icons--circle social-icons--footer">
-                        {{ range $footer.social }}
-                        <a class="social-icon-link" data-brand="{{ partial "brand_slug.html" .icon }}" href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .name | default .url }}">
-                            <i class="{{ .icon }}" aria-hidden="true"></i>
-                        </a>
-                        {{ end }}
-                    </div>
-                </div>
-            </section>
+        <div class="footer-connect">
+            {{- with $footer.contactEmail }}
+            <a class="footer-email" href="mailto:{{ . }}">
+                <bdi>{{ . }}</bdi><span aria-hidden="true">{{ $arrow }}</span>
+            </a>
+            {{- end }}
+            <div class="footer-actions">
+                <a href="{{ $contactUrl | relLangURL }}">{{ $footer.ctaPrimaryText | default (i18n "get_in_touch") }}</a>
+                <a href="{{ $resumeUrl | relLangURL }}">{{ $footer.ctaSecondaryText | default (i18n "view_resume") }}</a>
+            </div>
+            {{- with $footer.social }}
+            <ul class="footer-social" aria-label="{{ i18n "follow_me" }}">
+                {{- range . }}
+                <li>
+                    <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .name | default .url }}">
+                        <i class="{{ .icon }}" aria-hidden="true"></i>
+                    </a>
+                </li>
+                {{- end }}
+            </ul>
+            {{- end }}
         </div>
     </div>
 
-    <div class="footer-bottom">
-        <div class="footer-copyright">
-            {{- if not site.Params.footer.hideCopyright }}
-                {{- if site.Copyright }}
-                <span>{{ site.Copyright | markdownify }}</span>
-                {{- else }}
-                <span>&copy; {{ now.Year }} <a href="{{ "" | absLangURL }}">{{ site.Title }}</a></span>
+    <nav class="footer-directory" aria-label="{{ i18n "footer_explore" }}">
+        <section class="footer-column">
+            <h3>{{ i18n "footer_explore" }}</h3>
+            <ul>
+                {{- range site.Menus.main }}
+                <li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
                 {{- end }}
+                {{- with site.Home.OutputFormats.Get "rss" }}
+                <li><a href="{{ .RelPermalink }}">RSS</a></li>
+                {{- end }}
+            </ul>
+        </section>
+
+        {{- with site.GetPage "posts" }}
+        {{- with .Sections }}
+        <section class="footer-column">
+            <h3>{{ i18n "categories" }}</h3>
+            <ul>
+                {{- range . }}
+                <li><a class="footer-category" data-category="{{ partial "post_category.html" . }}" href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                {{- end }}
+            </ul>
+        </section>
+        {{- end }}
+        {{- end }}
+
+        <section class="footer-column">
+            <h3>{{ i18n "footer_more" }}</h3>
+            <ul>
+                {{- $seen := slice (strings.TrimSuffix "/" $resumeUrl) (strings.TrimSuffix "/" $contactUrl) }}
+                {{- range site.Menus.main }}
+                    {{- $seen = $seen | append (strings.TrimSuffix "/" .URL) }}
+                {{- end }}
+                {{- range site.Menus.quick_links }}
+                    {{- if not (in $seen (strings.TrimSuffix "/" .URL)) }}
+                <li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
+                    {{- end }}
+                {{- end }}
+                {{- range slice "now" "uses" }}
+                    {{- with site.GetPage . }}
+                <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+                    {{- end }}
+                {{- end }}
+            </ul>
+        </section>
+    </nav>
+
+    <div class="footer-bottom">
+        {{- partial "lang_switch.html" (dict "page" . "class" "footer-lang-switch" "codes" false) }}
+        {{- if not $footer.hideCopyright }}
+        <div class="footer-copyright" dir="auto">
+            {{- if site.Copyright }}
+            {{ site.Copyright | markdownify }}
+            {{- else }}
+            &copy; {{ now.Year }} <a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
             {{- end }}
         </div>
-
-        {{- partial "lang_switch.html" (dict "page" . "class" "footer-lang-switch" "codes" false) }}
+        {{- end }}
     </div>
 </footer>
 {{- end }}
