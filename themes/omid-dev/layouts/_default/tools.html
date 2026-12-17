@@ -4,27 +4,14 @@
 {{- $scriptCount := len $pages -}}
 {{- $repo := "https://github.com/omidfarhang/omid.dev" -}}
 
-<div class="posts-list-content tools-index-page">
-  <header class="page-hero--contained panel--hero-gradient page-hero--section tools-hero">
-    <nav class="breadcrumbs" aria-label="breadcrumbs">
-      <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-          <a itemprop="item" href="{{ "" | absLangURL }}">
-            <span itemprop="name"><i class="fa-solid fa-house" aria-hidden="true"></i> {{ i18n "home" }}</span>
-          </a>
-          <meta itemprop="position" content="1" />
-        </li>
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" class="breadcrumb-item-current">
-          <span itemprop="name" aria-current="page">{{ .Title }}</span>
-          <meta itemprop="position" content="2" />
-        </li>
-      </ol>
-    </nav>
-    <div class="page-hero-inner tools-hero__inner">
+<div class="profile-page directory-page">
+  <header class="profile-page-header" aria-labelledby="tools-title">
+    <p class="section-eyebrow">{{ site.Title }}</p>
+    <div class="tools-hero__inner">
       <div class="tools-hero__copy">
-        <h1 class="post-title">{{ .Title }}</h1>
+        <h1 class="profile-page-title" id="tools-title">{{ .Title }}</h1>
         {{- with .Description }}
-        <p class="page-hero-lead">{{ . }}</p>
+        <p class="profile-page-lead">{{ . }}</p>
         {{- end }}
         <p class="tools-hero__note">
           {{ i18n "tools_hero_note" | default "Scripts live in" }}
@@ -42,11 +29,11 @@
     </div>
   </header>
 
-  <div class="tools-catalog">
+  <div class="profile-page-body">
     {{- if $pages }}
     <section class="tools-section" id="scripts" aria-labelledby="tools-scripts-title">
       <header class="tools-section__header">
-        <h2 id="tools-scripts-title" class="section-title section-title--page">{{ i18n "tools_scripts" | default "Scripts" }}</h2>
+        <h2 id="tools-scripts-title" class="profile-page-heading">{{ i18n "tools_scripts" | default "Scripts" }}</h2>
         <p class="tools-section__lede">{{ i18n "tools_scripts_lede" | default "Open a tool for install steps, commands, options, and usage notes." }}</p>
       </header>
       <div class="tools-grid">
