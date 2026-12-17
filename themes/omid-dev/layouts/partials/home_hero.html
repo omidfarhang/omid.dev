@@ -7,7 +7,9 @@
                 <h1 id="home-title" class="home-hero-tagline" data-text-warp-target><span>{{ $home.heroTagline | markdownify }}</span></h1>
             </div>
             <div class="home-hero-actions">
-                <a class="home-hero-action home-hero-action--primary" href="#from-the-desk">{{ $home.heroReadLabel }} <span aria-hidden="true">↓</span></a>
+                {{- with site.GetPage "posts" }}
+                <a class="home-hero-action home-hero-action--primary" href="{{ .RelPermalink }}">{{ $home.heroReadLabel }} <span class="home-arrow" aria-hidden="true">→</span></a>
+                {{- end }}
                 {{- with site.GetPage "start-here" }}
                 <a class="home-hero-action" href="{{ .RelPermalink }}">{{ .Title }}</a>
                 {{- end }}
@@ -49,6 +51,9 @@
             </div>
             {{- with $home.heroLead }}
             <p class="home-hero-lead">{{ . }}</p>
+            {{- end }}
+            {{- with site.GetPage "about-me" }}
+            <a class="home-hero-action" href="{{ .RelPermalink }}">{{ .Title }} <span class="home-arrow" aria-hidden="true">→</span></a>
             {{- end }}
         </div>
     </div>

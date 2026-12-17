@@ -134,9 +134,6 @@
 - id: home_all_notes
   translation: "All notes"
 
-- id: home_from_the_desk
-  translation: "From the desk"
-
 - id: home_projects_title
   translation: "Things you can try"
 

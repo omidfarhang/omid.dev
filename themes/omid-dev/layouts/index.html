@@ -10,7 +10,6 @@
 
     {{- partial "home_writing.html" . }}
 
-    {{- with partial "reading_paths.html" . }}
     <section class="home-section home-reading-paths" aria-labelledby="home-reading-paths-title">
         {{- partial "home_section_heading.html" (dict
             "id" "home-reading-paths-title"
@@ -18,29 +17,33 @@
             "href" ("/reading-paths/" | relLangURL)
             "linkLabel" (i18n "view_all_reading_paths")
         ) }}
-        {{- partial "reading_path_cards.html" (dict "pages" . "rows" true) }}
-    </section>
-    {{- end }}
-
-    <section class="home-section" aria-labelledby="home-explore-title">
-        {{- partial "home_section_heading.html" (dict "id" "home-explore-title" "title" (i18n "footer_explore")) }}
-        <ul class="home-routes" role="list">
-            {{- range slice "playground" "tools" }}
-            {{- $description := index $home.heroRoutes . }}
-            {{- with site.GetPage . }}
-            <li>
-                <a class="home-route" href="{{ .RelPermalink }}">
-                    <span class="home-route-title">{{ .Title }}</span>
-                    <span class="home-arrow" aria-hidden="true">→</span>
-                    <span class="home-route-description">{{ $description }}</span>
-                </a>
-            </li>
-            {{- end }}
-            {{- end }}
-        </ul>
+        {{- partial "reading_path_cards.html" (dict "pages" (partial "reading_paths.html" .) "rows" true) }}
     </section>
 
-    {{- partial "tech_topics_grid.html" (dict "home" true "list" true "showCoreStack" true) }}
+    <section class="home-section" aria-labelledby="home-projects-title">
+        {{- partial "home_section_heading.html" (dict "id" "home-projects-title" "title" (i18n "home_projects_title")) }}
+        <div class="home-projects">
+            {{- range slice (site.GetPage "playground") (site.GetPage "tools") }}
+            {{- with . }}
+            <a class="home-project" href="{{ .RelPermalink }}">
+                <h3>{{ .Title }}</h3>
+                <span class="home-arrow" aria-hidden="true">→</span>
+                <p>{{ .Description }}</p>
+            </a>
+            {{- end }}
+            {{- end }}
+        </div>
+    </section>
+
+    {{- partial "tech_topics_grid.html" (dict
+        "showFeatured" false
+        "home" true
+        "list" true
+        "showCoreStack" true
+        "coreStackTags" site.Params.homeFeaturedTechTagsTechnical
+        "professionalTags" site.Params.homeTechTagsProfessional
+        "technicalTags" site.Params.homeTechTagsTechnical
+    ) }}
 
     {{- with site.GetPage "section" "posts" }}
     {{- $categories := .Sections }}
@@ -72,66 +75,69 @@
     {{- end }}
     {{- end }}
 
-    {{- with $now.focuses }}
-    <section class="home-section" aria-labelledby="home-now-title">
-        {{- $nowHeading := dict "id" "home-now-title" "title" (i18n "home_now_title") -}}
+    {{- if $now.focuses }}
+    <section class="home-section home-now">
+        {{- $nowHeading := dict "title" (i18n "home_now_title") -}}
         {{- with site.GetPage "now" }}
         {{- $nowHeading = merge $nowHeading (dict "href" .Permalink "linkLabel" (i18n "home_now_link")) -}}
         {{- end }}
         {{- partial "home_section_heading.html" $nowHeading }}
         <div class="now-cards">
-            {{- range first 4 . }}
+            {{- range first 4 $now.focuses }}
             <article class="home-now-item">
-                <h3><i class="{{ .icon | default "fa-solid fa-circle-dot" }}" aria-hidden="true"></i> {{ .title }}</h3>
-                <p>{{ .summary }}</p>
+                <i class="{{ .icon | default "fa-solid fa-circle-dot" }}" aria-hidden="true"></i>
+                <div class="now-card-body">
+                    <h3>{{ .title }}</h3>
+                    <p>{{ .summary }}</p>
+                </div>
             </article>
             {{- end }}
         </div>
     </section>
     {{- end }}
 
-    <section class="home-section" aria-labelledby="home-about-title">
+    <section class="home-section home-section--about">
         {{- $about := site.GetPage "about-me" }}
-        {{- partial "home_section_heading.html" (dict "id" "home-about-title" "title" (i18n "home_about_eyebrow") "href" $about.RelPermalink "linkLabel" $about.Title) }}
-        <div class="home-identity">
-            <div class="identity-about">
-                {{- if .Content }}
-                <div class="identity-copy post-content">
-                    {{- if not (.Param "disableAnchoredHeadings") }}
-                    {{- partial "anchored_headings.html" .Content -}}
-                    {{- else }}{{ .Content }}{{ end }}
-                </div>
-                {{- end }}
+        {{- partial "home_section_heading.html" (dict "title" (i18n "home_about_eyebrow") "href" $about.RelPermalink "linkLabel" $about.Title) }}
+        <div class="home-identity-panel">
+        <div class="identity-about">
+            {{- if .Content }}
+            <div class="identity-copy post-content">
+                {{- if not (.Param "disableAnchoredHeadings") }}
+                {{- partial "anchored_headings.html" .Content -}}
+                {{- else }}{{ .Content }}{{ end }}
+            </div>
+            {{- end }}
 
-                {{- if $home.principles }}
-                <div class="identity-principles">
-                    <h3 class="identity-principles-title">{{ i18n "home_principles_title" }}</h3>
-                    <ul class="principles-list">
-                        {{- range $home.principles }}
-                        <li>{{ . }}</li>
+            {{- if $home.principles }}
+            <div class="identity-principles">
+                <h3 class="identity-principles-title">{{ i18n "home_principles_title" }}</h3>
+                <ul class="principles-list">
+                    {{- range $home.principles }}
+                    <li>{{ . }}</li>
+                    {{- end }}
+                </ul>
+            </div>
+            {{- end }}
+        </div>
+
+        {{- if $home.focusAreas }}
+        <div class="identity-focus">
+            <h3 class="identity-principles-title">{{ i18n "how_i_can_help" }}</h3>
+            <div class="focus-grid">
+                {{- range $home.focusAreas }}
+                <div class="focus-card">
+                    <h4>{{ .category }}</h4>
+                    <ul class="home-focus-topics" role="list">
+                        {{- range .items }}
+                        <li><span class="home-focus-marker" aria-hidden="true">#</span><span>{{ . }}</span></li>
                         {{- end }}
                     </ul>
                 </div>
                 {{- end }}
             </div>
-
-            {{- if $home.focusAreas }}
-            <div class="identity-focus">
-                <h3 class="identity-principles-title">{{ i18n "how_i_can_help" }}</h3>
-                <div class="focus-grid">
-                    {{- range $home.focusAreas }}
-                    <div class="focus-card">
-                        <h4>{{ .category }}</h4>
-                        <ul class="home-focus-topics" role="list">
-                            {{- range .items }}
-                            <li><span class="home-focus-marker" aria-hidden="true">#</span><span>{{ . }}</span></li>
-                            {{- end }}
-                        </ul>
-                    </div>
-                    {{- end }}
-                </div>
-            </div>
-            {{- end }}
+        </div>
+        {{- end }}
         </div>
     </section>
 </div>

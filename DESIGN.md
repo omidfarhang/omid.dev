@@ -345,9 +345,10 @@ Do not put an uppercase tracked eyebrow on every section. Resume document upperc
 
 ### Home
 
-- The full-screen ink cover pairs the headline and its actions with the portrait and introduction. It fills the first viewport below the header and grows when its content needs more room. As the reader scrolls, the cover recedes and the sections rise into view. Reduced motion uses the same layout with no animation. The yellow highlight and headline keep the existing pointer warp on supported devices.
-- From the desk pairs a lead article and more recent posts with a short list of notes. Hairline rules and spacing separate the sections.
-- Reading paths, Playground and Tools, tech topics, interests, Now, and About each have room below the writing. Section headings rise into view as readers scroll. Contact links live in the shared footer.
+- The full-screen ink cover pairs the headline and its actions with the portrait and introduction. It fills the first viewport beneath the header and recedes as the reader scrolls. Reduced motion keeps the same layout without animation.
+- Posts and notes sit in separate `--theme` panels, alongside each other on wide screens. Subsequent sections use the same surface, border, and radius. Hairline rules separate links inside the panels.
+- Reading paths, categories, and most tech topics use link rows within their homepage panels. Core Stack uses compact tiles with icons above their labels. The reading path catalog and TechBlog hub keep their own layouts.
+- Playground and Tools are plain link rows with a short description. Contact links live in the shared footer.
 - Homepage section headings use the shared `home_section_heading` partial and omit its underline for a cleaner reading rhythm.
 
 ### Post cards

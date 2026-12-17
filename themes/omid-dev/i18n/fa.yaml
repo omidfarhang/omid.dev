@@ -134,9 +134,6 @@
 - id: home_all_notes
   translation: "همهٔ یادداشت‌ها"
 
-- id: home_from_the_desk
-  translation: "از میز کار"
-
 - id: home_projects_title
   translation: "برای امتحان کردن"
 
