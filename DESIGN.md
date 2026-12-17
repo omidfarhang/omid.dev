@@ -86,6 +86,7 @@ Documented in `layouts/partials/head.html`. Load order matters.
 
 - A boxed introduction and an inverted article pick lead into three cards for reading paths, short or personal writing, and the Playground. Recent writing and a directory of other destinations follow. The page stacks on mobile.
 - The sitewide reading paths catalog groups the shared cards by topic in a two-column grid that stacks on mobile. Cards identify links to paths in another language.
+- Individual reading paths sit on one bordered surface with a step count, a sticky chapter index on wide screens, and numbered reading lists separated by hairlines. On smaller screens, the chapter index sits above the reading order.
 
 ---
 

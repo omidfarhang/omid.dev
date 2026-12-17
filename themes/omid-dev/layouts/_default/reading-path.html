@@ -3,49 +3,57 @@
 {{ partial "pagefind_meta.html" . }}
 {{- $toc := .TableOfContents -}}
 {{- $hasToc := and $toc (ne $toc "") (ne $toc "<nav id=\"TableOfContents\"></nav>") -}}
+{{- $steps := len (findRE `(?m)^\d+\.\s` .RawContent) -}}
 
-<div class="posts-list-content reading-path-page">
-  <header class="page-hero--contained panel--hero-gradient page-hero--section">
+<article class="reading-path-page panel panel--xl">
+  <header class="reading-path-hero">
     {{- partial "breadcrumbs.html" . }}
-    <div class="page-hero-inner">
-      <h1 class="post-title">{{ .Title }}</h1>
-      {{- with .Params.pathGroup }}
-      <p class="section-eyebrow">{{ partial "reading_path_group_title.html" . }}</p>
-      {{- end }}
+    <div class="reading-path-hero__body">
+      <p class="section-eyebrow">
+        {{- i18n "reading_paths_eyebrow" -}}
+        {{- with .Params.pathGroup }} <span aria-hidden="true">/</span> {{ partial "reading_path_group_title.html" . }}{{ end }}
+      </p>
+      <h1>{{ .Title }}</h1>
       {{- with .Description }}
-      <p class="page-hero-lead">{{ . }}</p>
+      <p class="reading-path-hero__lead">{{ . }}</p>
+      {{- end }}
+      {{- if gt $steps 0 }}
+      <div class="reading-path-hero__actions">
+        <a class="btn btn--primary" href="#reading-order">
+          <span class="btn-inner">{{ i18n "series_index_start_reading" }} <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></span>
+        </a>
+        <span class="reading-path-hero__steps">{{ i18n "reading_path_step_count" (dict "Count" $steps) }}</span>
+      </div>
       {{- end }}
     </div>
   </header>
 
-  <article class="hub-page-body post-single page-shell">
+  <div class="reading-path-layout{{ if $hasToc }} reading-path-layout--indexed{{ end }}">
     {{- if $hasToc }}
-    <nav class="reading-path-chapters" aria-label="{{ i18n "reading_path_chapters" }}" data-toc>
-      <p class="reading-path-chapters__label">{{ i18n "reading_path_chapters" }}</p>
-      <div class="reading-path-chapters__nav">
-        {{ $toc | safeHTML }}
-      </div>
-    </nav>
+    <aside class="reading-path-chapters" aria-labelledby="reading-path-chapters" data-toc>
+      <h2 class="section-eyebrow" id="reading-path-chapters">{{ i18n "reading_path_chapters" }}</h2>
+      {{ $toc | safeHTML }}
+    </aside>
     {{- end }}
 
     {{- if .Content }}
-    <div class="reading-path-content post-content article-body" data-pagefind-body>
+    <div id="reading-order" class="reading-path-content post-content" tabindex="-1" data-pagefind-body>
       {{- if not (.Param "disableAnchoredHeadings") }}
       {{- partial "anchored_headings.html" .Content -}}
       {{- else }}{{ .Content }}{{ end }}
     </div>
     {{- end }}
+  </div>
 
-    <footer class="reading-path-footer">
-      <a href="{{ .CurrentSection.RelPermalink }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
-      {{- with .Params.pathGroup }}
-      {{- with site.GetPage (printf "/posts/%s" .) }}
-      <a href="{{ .RelPermalink }}" class="chip chip--pill">{{ i18n "blog_category_explore" }}: {{ .Title }}</a>
-      {{- end }}
-      {{- end }}
-    </footer>
-  </article>
-</div>
+  <footer class="reading-path-footer">
+    <a href="{{ .CurrentSection.RelPermalink }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+    {{- with .Params.pathGroup }}
+    {{- with site.GetPage (printf "/posts/%s" .) }}
+    <a href="{{ .RelPermalink }}" class="chip chip--pill">{{ i18n "blog_category_explore" }}: {{ .Title }}</a>
+    {{- end }}
+    {{- end }}
+  </footer>
+</article>
 
 {{- if $hasToc }}
 {{- $tocJs := resources.Get "js/toc-scrollspy.js" | js.Build | resources.Minify -}}

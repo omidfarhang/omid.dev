@@ -266,8 +266,7 @@
     opacity: 0.7;
 }
 
-/* Hub detail pages — reading paths, series index */
-.reading-path-page .page-hero--contained,
+/* Hub detail pages */
 .series-index-page .page-hero--contained {
     margin-bottom: var(--space-8);
 }
@@ -275,10 +274,6 @@
 .hub-page-body.post-single.page-shell {
     border-color: var(--accent-border-soft);
     border-radius: var(--radius-xl);
-}
-
-.reading-path-page .hub-page-body.post-single.page-shell {
-    box-shadow: none;
 }
 
 .hub-page-body > .article-body {
