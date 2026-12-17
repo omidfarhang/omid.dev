@@ -2,11 +2,16 @@
 title: "Systems & Linux"
 description: "A curated reading path for infra-curious frontend leads — Linux desktop, networking, containers, and shell automation."
 layout: reading-path
-url: /posts/techblog/paths/systems-and-linux/
+aliases:
+  - /posts/techblog/paths/systems-and-linux/
+weight: 30
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_systems_title
+  descriptionKey: reading_path_systems_desc
+  icon: fa-solid fa-terminal
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For frontend leads who want to understand the machines their apps run on — desktop Linux, networking, containers, and automation — without becoming full-time SREs.
@@ -67,5 +72,5 @@ Follow the [Observability](/2024/06/28/building-a-distributed-tracing-system-wit
 
 ## Related paths
 
-- **[Frontend Quality](/posts/techblog/paths/frontend-quality/)** — Full Chaos Engineering series and frontend testing strategy.
-- **[AI & Data Tools](/posts/techblog/paths/ai-data-tools/)** — Jupyter workflows, local LLMs, and the full split-AI reading path.
+- **[Frontend Quality](/reading-paths/frontend-quality/)** — Full Chaos Engineering series and frontend testing strategy.
+- **[AI & Data Tools](/reading-paths/ai-data-tools/)** — Jupyter workflows, local LLMs, and the full split-AI reading path.

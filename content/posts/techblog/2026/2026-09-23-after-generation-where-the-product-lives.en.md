@@ -151,4 +151,4 @@ This is a decision about what you will live with after the demo stops being the 
 
 Languages and frameworks are a [different essay](/2024/06/20/choosing-the-right-tech-stack-for-your-project-a-comprehensive-guide/). Owning more of the slice later — CI, a real host, backups as a habit — is already on the [fullstack map](/2024/05/17/essential-skills-for-a-successful-senior-fullstack-developer/), including the small-product platforms. When the hard part is whether anyone will find the thing, start from [distribution as a founder problem](/2026/01/03/technical-founder-execution-playbook/).
 
-The [Engineering Leadership path](/posts/techblog/paths/engineering-leadership/) is where this sits: beside the craft of owning generated code.
+The [Engineering Leadership path](/reading-paths/engineering-leadership/) is where this sits: beside the craft of owning generated code.

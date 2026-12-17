@@ -102,11 +102,11 @@
         {{- partial "home_section_heading.html" (dict
             "id" "home-reading-paths-title"
             "title" (i18n "reading_paths_eyebrow")
-            "href" ("/posts/techblog/paths/" | relLangURL)
+            "href" ("/reading-paths/" | relLangURL)
             "linkLabel" (i18n "view_all_reading_paths")
             "rtl" (eq .Language.Direction "rtl")
         ) }}
-        {{- partial "reading_path_cards.html" . }}
+        {{- partial "reading_path_cards.html" (partial "reading_paths.html" .) }}
     </section>
 
     <div class="panel panel--tinted panel--xl home-panel home-discovery-panel">

@@ -9,6 +9,9 @@
     {{- partial "breadcrumbs.html" . }}
     <div class="page-hero-inner">
       <h1 class="post-title">{{ .Title }}</h1>
+      {{- with .Params.pathGroup }}
+      <p class="section-eyebrow">{{ partial "reading_path_group_title.html" . }}</p>
+      {{- end }}
       {{- with .Description }}
       <p class="page-hero-lead">{{ . }}</p>
       {{- end }}
@@ -34,9 +37,11 @@
     {{- end }}
 
     <footer class="reading-path-footer">
-      <a href="{{ "/posts/techblog/paths/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
-      {{- with site.GetPage "posts/techblog" }}
-      <a href="{{ .Permalink }}" class="chip chip--pill">{{ i18n "back_to_techblog" }}</a>
+      <a href="{{ .CurrentSection.RelPermalink }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+      {{- with .Params.pathGroup }}
+      {{- with site.GetPage (printf "/posts/%s" .) }}
+      <a href="{{ .RelPermalink }}" class="chip chip--pill">{{ i18n "blog_category_explore" }}: {{ .Title }}</a>
+      {{- end }}
       {{- end }}
     </footer>
   </article>

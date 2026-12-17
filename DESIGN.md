@@ -85,7 +85,7 @@ Documented in `layouts/partials/head.html`. Load order matters.
 **Start here**
 
 - A boxed introduction and an inverted article pick lead into three cards for reading paths, short or personal writing, and the Playground. Recent writing and a directory of other destinations follow. The page stacks on mobile.
-- The separate TechBlog catalog uses the shared reading path cards in a two-column comparison grid that stacks on mobile. The catalog describes how to use the paths and identifies the links to English content.
+- The sitewide reading paths catalog groups the shared cards by topic in a two-column grid that stacks on mobile. Cards identify links to paths in another language.
 
 ---
 

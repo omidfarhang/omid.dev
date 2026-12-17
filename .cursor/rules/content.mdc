@@ -29,7 +29,7 @@ See `AGENTS.md` § Reading paths and series and `docs/curated-content-inventory.
 
 **Series** (in-post nav, `/series/` index): add `series` front matter with shared `id`, `title`, `order`, `label`, and `role` (`anchor` or `part`). One anchor per series per language.
 
-**Reading paths** (curated journeys): manually add numbered markdown links in `content/posts/techblog/paths/{path-slug}.en.md`. Link using the post `url` (e.g. `/2026/06/09/slug/`).
+**Reading paths** (curated journeys): manually add numbered markdown links in `content/reading-paths/{path-slug}.en.md`. Link using the post `url` (e.g. `/2026/06/09/slug/`).
 
 When adding an evergreen post, check both:
 1. Does it belong in a series? → front matter + `seeAlso`

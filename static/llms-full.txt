@@ -18,7 +18,7 @@ Omid Farhang (omid.dev) is a Frontend Architect and Engineering Lead with 10+ ye
 | Playground catalog | https://omid.dev/playground/ | Companion demos catalog (live builds at playground.omid.dev) |
 | TechBlog hub | https://omid.dev/posts/techblog/ | Reading paths, series highlights, chronological archive |
 | Series index | https://omid.dev/series/ | All ordered post series (overview + deep dives) |
-| Reading paths | https://omid.dev/posts/techblog/paths/ | Curated lists: Angular Platform, Engineering Leadership, Systems & Linux, Frontend Quality, AI & Data Tools, Frontend Architecture |
+| Reading paths | https://omid.dev/reading-paths/ | Curated lists: Angular Platform, Engineering Leadership, Systems & Linux, Frontend Quality, AI & Data Tools, Frontend Architecture |
 | Categories | https://omid.dev/categories/ | Taxonomy |
 | Tags | https://omid.dev/tags/ | Taxonomy |
 | About | https://omid.dev/about-me/ | Bio and background |

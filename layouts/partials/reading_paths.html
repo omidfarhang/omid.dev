@@ -1,0 +1,11 @@
+{{- $local := site.GetPage "/reading-paths" -}}
+{{- $default := hugo.Sites.Default.GetPage "/reading-paths" -}}
+{{- $paths := $local.RegularPages -}}
+{{- if ne site.Language.Lang hugo.Sites.Default.Language.Lang -}}
+  {{- range $default.RegularPages -}}
+    {{- if not (site.GetPage .Path) -}}
+      {{- $paths = $paths | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $paths.ByWeight -}}

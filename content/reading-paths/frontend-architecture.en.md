@@ -2,11 +2,16 @@
 title: "Frontend Architecture"
 description: "A curated reading path for architects choosing composition patterns, platform extensibility, and real-time systems at scale."
 layout: reading-path
-url: /posts/techblog/paths/frontend-architecture/
+aliases:
+  - /posts/techblog/paths/frontend-architecture/
+weight: 60
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_architecture_title
+  descriptionKey: reading_path_architecture_desc
+  icon: fa-solid fa-sitemap
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For architects and senior engineers choosing how to split, extend, and scale frontend platforms — not just which framework to pick.
@@ -47,5 +52,5 @@ Follow the [Micro Frontends](/2024/05/09/micro-frontends-why/) series in order:
 
 ## Related paths
 
-- **[Angular Platform](/posts/techblog/paths/angular-platform/)** — Modern Angular signals, forms, and migration patterns.
-- **[Engineering Leadership](/posts/techblog/paths/engineering-leadership/)** — Tech stack decisions and team-scale architecture judgment.
+- **[Angular Platform](/reading-paths/angular-platform/)** — Modern Angular signals, forms, and migration patterns.
+- **[Engineering Leadership](/reading-paths/engineering-leadership/)** — Tech stack decisions and team-scale architecture judgment.

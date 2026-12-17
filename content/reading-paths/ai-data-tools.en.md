@@ -2,11 +2,16 @@
 title: "AI & Data Tools"
 description: "A curated reading path for developers exploring notebooks, local LLMs, and interactive data projects in the browser."
 layout: reading-path
-url: /posts/techblog/paths/ai-data-tools/
+aliases:
+  - /posts/techblog/paths/ai-data-tools/
+weight: 50
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_ai_title
+  descriptionKey: reading_path_ai_desc
+  icon: fa-solid fa-flask
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For developers who want to think in notebooks, run local LLMs, and build interactive data experiences — beyond copy-paste ChatGPT workflows.
@@ -67,5 +72,5 @@ Background reading on probiotics and the science the lab illustrates — browse 
 
 ## Related paths
 
-- **[Angular Platform](/posts/techblog/paths/angular-platform/)** — Companion code patterns and MCP workflows for production Angular teams.
-- **[Systems & Linux](/posts/techblog/paths/systems-and-linux/)** — Cursor install on Manjaro and desktop Linux context for local AI setup.
+- **[Angular Platform](/reading-paths/angular-platform/)** — Companion code patterns and MCP workflows for production Angular teams.
+- **[Systems & Linux](/reading-paths/systems-and-linux/)** — Cursor install on Manjaro and desktop Linux context for local AI setup.

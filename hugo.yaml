@@ -489,11 +489,11 @@ params:
   # Non-TechBlog series are grouped automatically by post category.
   seriesPathGroups:
     - id: angular-platform
-      path: /posts/techblog/paths/angular-platform/
+      path: /reading-paths/angular-platform/
       series:
         - modern-angular
     - id: engineering-leadership
-      path: /posts/techblog/paths/engineering-leadership/
+      path: /reading-paths/engineering-leadership/
       series:
         - essential-skills
         - team-communication
@@ -501,23 +501,23 @@ params:
         - ecosystem-blind-spot
         - legacy-and-modernization
     - id: systems-and-linux
-      path: /posts/techblog/paths/systems-and-linux/
+      path: /reading-paths/systems-and-linux/
       series:
         - observability
         - linux-networking
     - id: frontend-quality
-      path: /posts/techblog/paths/frontend-quality/
+      path: /reading-paths/frontend-quality/
       series:
         - frontend-testing
         - chaos-engineering
     - id: ai-data-tools
-      path: /posts/techblog/paths/ai-data-tools/
+      path: /reading-paths/ai-data-tools/
       series:
         - bio-dynamics-lab
         - jupyter-copilot
         - split-ai-workflow
     - id: frontend-architecture
-      path: /posts/techblog/paths/frontend-architecture/
+      path: /reading-paths/frontend-architecture/
       series:
         - micro-frontends
 

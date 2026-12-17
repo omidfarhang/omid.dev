@@ -1,0 +1,28 @@
+{{- define "main" }}
+{{- $groups := dict -}}
+{{- range partial "reading_paths.html" . -}}
+  {{- $group := .Params.pathGroup | default "other" -}}
+  {{- $paths := index $groups $group | default slice -}}
+  {{- $groups = merge $groups (dict $group ($paths | append .)) -}}
+{{- end -}}
+<div class="path-catalog">
+  <header class="path-catalog__intro">
+    <h1>{{ .Title }}</h1>
+    <p class="path-catalog__lead">{{ .Description }}</p>
+  </header>
+
+  {{- range $group, $paths := $groups }}
+  <section class="path-catalog__group" aria-labelledby="path-catalog-{{ $group }}">
+    <h2 id="path-catalog-{{ $group }}" class="section-title section-title--page">{{ partial "reading_path_group_title.html" $group }}</h2>
+    {{- partial "reading_path_cards.html" $paths }}
+  </section>
+  {{- end }}
+
+  <footer class="path-catalog__footer">
+    <p>{{ .Params.pathCatalog.seriesHint }}</p>
+    {{- with site.GetPage "/series" }}
+    <a href="{{ .RelPermalink }}" class="chip chip--pill">{{ i18n "view_all_series" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+    {{- end }}
+  </footer>
+</div>
+{{- end }}

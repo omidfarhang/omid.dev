@@ -2,11 +2,16 @@
 title: "Engineering Leadership"
 description: "A curated reading path for leads and architects — essential skills, soft skills, and essays on teams and architecture."
 layout: reading-path
-url: /posts/techblog/paths/engineering-leadership/
+aliases:
+  - /posts/techblog/paths/engineering-leadership/
+weight: 20
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_leadership_title
+  descriptionKey: reading_path_leadership_desc
+  icon: fa-solid fa-people-group
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For tech leads, architects, and senior engineers who want practical guidance on skills, communication, and the judgment calls that shape teams — beyond pure technical depth.
@@ -63,5 +68,5 @@ Follow the [Ecosystem Blind Spot](/2026/02/25/the-zoom-out-when-15-years-of-code
 
 ## Related paths
 
-- **[Frontend Architecture](/posts/techblog/paths/frontend-architecture/)** — Composition, delivery authority, and platform boundaries at scale.
-- **[Frontend Quality](/posts/techblog/paths/frontend-quality/)** — Testing strategy and resilience engineering for teams that own quality.
+- **[Frontend Architecture](/reading-paths/frontend-architecture/)** — Composition, delivery authority, and platform boundaries at scale.
+- **[Frontend Quality](/reading-paths/frontend-quality/)** — Testing strategy and resilience engineering for teams that own quality.

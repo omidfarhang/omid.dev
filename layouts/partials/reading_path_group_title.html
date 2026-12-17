@@ -1,0 +1,8 @@
+{{- $title := i18n "series_group_other" -}}
+{{- if ne . "other" -}}
+  {{- $title = . | humanize -}}
+  {{- with site.GetPage (printf "/posts/%s" .) -}}
+    {{- $title = .Title -}}
+  {{- end -}}
+{{- end -}}
+{{- return $title -}}

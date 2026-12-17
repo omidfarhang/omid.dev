@@ -12,11 +12,6 @@
     line-height: var(--leading-tight);
 }
 
-.path-catalog__intro a {
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-}
-
 .path-catalog__lead {
     max-inline-size: 60ch;
     color: var(--content);
@@ -24,9 +19,8 @@
     text-wrap: pretty;
 }
 
-.path-catalog__language {
-    margin-block-start: var(--space-3);
-    color: var(--secondary);
+.path-catalog__group + .path-catalog__group {
+    margin-block-start: var(--space-8);
 }
 
 .path-catalog .reading-paths-grid {

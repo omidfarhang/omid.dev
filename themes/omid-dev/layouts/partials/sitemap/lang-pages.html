@@ -17,14 +17,16 @@
       {{- $pages = $pages | append . -}}
     {{- end -}}
   {{- end -}}
-  {{- with $s.GetPage "section" "tools" -}}
-    {{- if not .Params.robotsNoIndex -}}
-      {{- $pages = $pages | append . -}}
+  {{- range slice "tools" "reading-paths" -}}
+    {{- with $s.GetPage "section" . -}}
+      {{- if not .Params.robotsNoIndex -}}
+        {{- $pages = $pages | append . -}}
+      {{- end -}}
     {{- end -}}
-  {{- end -}}
-  {{- range where $s.RegularPages "Section" "tools" -}}
-    {{- if not .Params.robotsNoIndex -}}
-      {{- $pages = $pages | append . -}}
+    {{- range where $s.RegularPages "Section" . -}}
+      {{- if not .Params.robotsNoIndex -}}
+        {{- $pages = $pages | append . -}}
+      {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- else if eq $kind "archives" -}}

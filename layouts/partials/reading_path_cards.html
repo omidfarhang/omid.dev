@@ -1,61 +1,25 @@
-{{- $paths := slice
-  (dict
-    "url" "/posts/techblog/paths/angular-platform/"
-    "title" (i18n "reading_path_angular_title")
-    "description" (i18n "reading_path_angular_desc")
-    "icon" "fa-brands fa-angular"
-  )
-  (dict
-    "url" "/posts/techblog/paths/engineering-leadership/"
-    "title" (i18n "reading_path_leadership_title")
-    "description" (i18n "reading_path_leadership_desc")
-    "icon" "fa-solid fa-people-group"
-  )
-  (dict
-    "url" "/posts/techblog/paths/systems-and-linux/"
-    "title" (i18n "reading_path_systems_title")
-    "description" (i18n "reading_path_systems_desc")
-    "icon" "fa-solid fa-terminal"
-  )
-  (dict
-    "url" "/posts/techblog/paths/frontend-quality/"
-    "title" (i18n "reading_path_quality_title")
-    "description" (i18n "reading_path_quality_desc")
-    "icon" "fa-solid fa-vial"
-  )
-  (dict
-    "url" "/posts/techblog/paths/ai-data-tools/"
-    "title" (i18n "reading_path_ai_title")
-    "description" (i18n "reading_path_ai_desc")
-    "icon" "fa-solid fa-flask"
-  )
-  (dict
-    "url" "/posts/techblog/paths/frontend-architecture/"
-    "title" (i18n "reading_path_architecture_title")
-    "description" (i18n "reading_path_architecture_desc")
-    "icon" "fa-solid fa-sitemap"
-  )
--}}
-
-{{- $defaultSite := hugo.Sites.Default -}}
+{{- with . }}
 <div class="reading-paths-grid topics-grid">
-  {{- range $paths }}
-  {{- $card := . -}}
-  {{- with or (site.GetPage .url) ($defaultSite.GetPage .url) -}}
+  {{- range . }}
+  {{- $card := .Params.pathCard | default dict -}}
+  {{- $title := .Title -}}
+  {{- $description := .Description -}}
+  {{- with $card.titleKey }}{{ $title = i18n . | default $title }}{{ end -}}
+  {{- with $card.descriptionKey }}{{ $description = i18n . | default $description }}{{ end -}}
   {{- $steps := len (findRE `(?m)^\d+\.\s` .RawContent) -}}
   <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="card card--fill card--interactive card--topic card--accent card--horizontal reading-path-card">
     <span class="icon-circle icon-circle--md">
-      <i class="{{ $card.icon }}" aria-hidden="true"></i>
+      <i class="{{ $card.icon | default "fa-solid fa-book-open" }}" aria-hidden="true"></i>
     </span>
     <span class="card__body reading-path-card__body">
-      <h3>{{ $card.title }}</h3>
+      <h3{{ if not $card.titleKey }} lang="{{ .Lang }}" dir="auto"{{ end }}>{{ $title }}</h3>
       {{- if gt $steps 0 }}
       <p class="reading-path-card__meta">{{ i18n "reading_path_step_count" (dict "Count" $steps) }}</p>
       {{- end }}
-      <p class="reading-path-card__desc">{{ $card.description }}</p>
+      <p class="reading-path-card__desc"{{ if not $card.descriptionKey }} lang="{{ .Lang }}" dir="auto"{{ end }}>{{ $description }}</p>
       <span class="card__cta">{{ i18n "reading_path_view" }}{{ if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }} <span class="card__cta-arrow" aria-hidden="true"></span></span>
     </span>
   </a>
   {{- end }}
-  {{- end }}
 </div>
+{{- end }}

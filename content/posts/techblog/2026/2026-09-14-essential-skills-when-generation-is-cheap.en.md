@@ -145,4 +145,4 @@ Generation did not add a competency you can color in on a roadmap. It moved the 
 
 Own the output. Review at the layer where fluent code is wrong. Teach in a way the shortcut cannot replace. Keep a list of places the tool is not invited.
 
-If you want the tooling, I wrote the [split workflow](/2026/06/29/how-to-stretch-cursor-pro-with-a-split-ai-workflow/). If you want the IC bar this sits on, start at the [senior frontend map](/2024/05/16/essential-skills-for-a-successful-senior-frontend-developer/). The series stops here; the [Engineering Leadership path](/posts/techblog/paths/engineering-leadership/) is where the failure modes get their own essays.
+If you want the tooling, I wrote the [split workflow](/2026/06/29/how-to-stretch-cursor-pro-with-a-split-ai-workflow/). If you want the IC bar this sits on, start at the [senior frontend map](/2024/05/16/essential-skills-for-a-successful-senior-frontend-developer/). The series stops here; the [Engineering Leadership path](/reading-paths/engineering-leadership/) is where the failure modes get their own essays.

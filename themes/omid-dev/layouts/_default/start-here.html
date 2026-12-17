@@ -20,7 +20,7 @@
   {{- $recentLabel = i18n "recent_posts" -}}
 {{- end -}}
 {{- $choices := slice
-  (dict "page" "/posts/techblog/paths" "title" $guide.pathstitle "hint" $guide.pathshint "action" $guide.pathsaction "icon" "fa-book-open")
+  (dict "page" "/reading-paths" "title" $guide.pathstitle "hint" $guide.pathshint "action" $guide.pathsaction "icon" "fa-book-open")
   (dict "page" ($guide.notespage | default $notesSection) "title" $guide.notestitle "hint" $guide.noteshint "action" $guide.notesaction "icon" "fa-pen")
   (dict "page" "/playground" "title" $guide.playgroundtitle "hint" $guide.playgroundhint "action" $guide.playgroundaction "icon" "fa-flask")
 -}}

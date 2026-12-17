@@ -9,15 +9,6 @@
 {{- $assigned := dict -}}
 {{- $pathGroups := site.Params.seriesPathGroups | default slice -}}
 
-{{- $pathTitleFor := dict
-  "angular-platform" "reading_path_angular_title"
-  "engineering-leadership" "reading_path_leadership_title"
-  "systems-and-linux" "reading_path_systems_title"
-  "frontend-quality" "reading_path_quality_title"
-  "ai-data-tools" "reading_path_ai_title"
-  "frontend-architecture" "reading_path_architecture_title"
--}}
-
 {{- /* Preferred category order for non-path groups */ -}}
 {{- $catOrder := slice "techblog" "electronics" "health" "cozy-corner" -}}
 
@@ -56,13 +47,17 @@
         {{- end }}
       {{- end }}
       {{- if gt (len $groupSeries) 0 }}
-      {{- $i18nKey := index $pathTitleFor .id | default "" -}}
-      {{- $groupTitle := cond (ne $i18nKey "") (i18n $i18nKey) .id -}}
+      {{- $path := or (site.GetPage .path) (hugo.Sites.Default.GetPage .path) -}}
+      {{- $groupTitle := .id -}}
+      {{- with $path -}}
+        {{- $groupTitle = .Title -}}
+        {{- with .Params.pathCard.titleKey }}{{ $groupTitle = i18n . | default $groupTitle }}{{ end -}}
+      {{- end -}}
       <section class="discovery-index-group" aria-labelledby="series-group-{{ .id }}">
         <div class="hub-section__header">
           <h2 id="series-group-{{ .id }}" class="section-title section-title--page">{{ $groupTitle }}</h2>
-          {{- with .path }}
-          <a href="{{ . | relLangURL }}" class="hub-section__link">{{ i18n "reading_path_view" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
+          {{- with $path }}
+          <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="hub-section__link">{{ i18n "reading_path_view" }}{{ if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
           {{- end }}
         </div>
         {{- partial "series_cards.html" (dict "series" $groupSeries "horizontal" true "showParts" true) }}
@@ -119,7 +114,7 @@
     {{- end }}
 
     <footer class="discovery-index-footer">
-      <a href="{{ "/posts/techblog/paths/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
+      <a href="{{ "/reading-paths/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_reading_paths" }} <span class="chip__arrow" aria-hidden="true"></span></a>
       <a href="{{ "/posts/" | relLangURL }}" class="chip chip--pill">{{ i18n "view_all_posts" }}</a>
     </footer>
   </div>

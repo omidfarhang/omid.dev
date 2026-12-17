@@ -11,7 +11,7 @@ Do **not** hard-code names of tags to keep or drop in this doc, in `AGENTS.md`, 
 | Layer | Job | Where it lives |
 |-------|-----|----------------|
 | **Category** | Section / audience shelf | Front matter `categories` (the site’s four sections) |
-| **Series / reading paths** | Ordered journeys | Post `series` front matter; `content/posts/techblog/paths/` |
+| **Series / reading paths** | Ordered journeys | Post `series` front matter; `content/reading-paths/` |
 | **Tags** | Browseable topic facets | Front matter `tags`; `/tags/<slug>/`; homepage topic cards |
 
 Homepage tech topic cards use curated lists in `hugo.yaml` (`homeTechTagsProfessional`, `homeTechTagsTechnical`, and the smaller `homeFeaturedTechTags*`). Spelling in front matter must match those strings exactly when a post should appear under a homepage topic.

@@ -2,11 +2,16 @@
 title: "Frontend Quality"
 description: "A curated reading path for QA-minded seniors and tech leads — testing strategy, resilience engineering, and debugging craft."
 layout: reading-path
-url: /posts/techblog/paths/frontend-quality/
+aliases:
+  - /posts/techblog/paths/frontend-quality/
+weight: 40
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_quality_title
+  descriptionKey: reading_path_quality_desc
+  icon: fa-solid fa-vial
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For senior engineers and tech leads who own quality — not just writing tests, but building systems that stay reliable under change.
@@ -33,5 +38,5 @@ Follow the [Chaos Engineering](/2024/06/06/chaos-engineering/) series in order:
 
 ## Related paths
 
-- **[Systems & Linux](/posts/techblog/paths/systems-and-linux/)** — Observability and hardware-debugging parallels for distributed systems.
-- **[Engineering Leadership](/posts/techblog/paths/engineering-leadership/)** — Team skills for leads who own quality culture.
+- **[Systems & Linux](/reading-paths/systems-and-linux/)** — Observability and hardware-debugging parallels for distributed systems.
+- **[Engineering Leadership](/reading-paths/engineering-leadership/)** — Team skills for leads who own quality culture.

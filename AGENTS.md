@@ -126,7 +126,7 @@ Evergreen TechBlog posts are organized two ways:
 | Mechanism | How it works | Where to edit |
 |-----------|--------------|---------------|
 | **Series** | Front matter groups posts; Hugo renders in-post prev/next nav and the `/series/` index | Post front matter |
-| **Reading paths** | Manually curated ordered lists for a role/audience | `content/posts/techblog/paths/*.en.md` |
+| **Reading paths** | Manually curated ordered lists for a role/audience | `content/reading-paths/*.en.md` |
 
 Consult `docs/curated-content-inventory.md` for the editorial map (which posts belong where). Update it when adding a new series or placing a post on a path.
 
@@ -189,18 +189,18 @@ Series are **per language** — German `jupyter-copilot` posts group separately 
 
 ### Reading paths (manual curation)
 
-Six curated paths live in `content/posts/techblog/paths/`:
+The sitewide catalog is at `/reading-paths/`. Its six current paths live in `content/reading-paths/` under the TechBlog group:
 
 | File | URL slug | Audience |
 |------|----------|----------|
-| `angular-platform.en.md` | `/posts/techblog/paths/angular-platform/` | Senior Angular / platform leads |
-| `engineering-leadership.en.md` | `/posts/techblog/paths/engineering-leadership/` | Tech leads, architects |
-| `systems-and-linux.en.md` | `/posts/techblog/paths/systems-and-linux/` | Infra-curious frontend leads |
-| `frontend-quality.en.md` | `/posts/techblog/paths/frontend-quality/` | QA-minded seniors |
-| `ai-data-tools.en.md` | `/posts/techblog/paths/ai-data-tools/` | Notebooks, LLMs, interactive data |
-| `frontend-architecture.en.md` | `/posts/techblog/paths/frontend-architecture/` | Architects at scale |
+| `angular-platform.en.md` | `/reading-paths/angular-platform/` | Senior Angular / platform leads |
+| `engineering-leadership.en.md` | `/reading-paths/engineering-leadership/` | Tech leads, architects |
+| `systems-and-linux.en.md` | `/reading-paths/systems-and-linux/` | Infra-curious frontend leads |
+| `frontend-quality.en.md` | `/reading-paths/frontend-quality/` | QA-minded seniors |
+| `ai-data-tools.en.md` | `/reading-paths/ai-data-tools/` | Notebooks, LLMs, interactive data |
+| `frontend-architecture.en.md` | `/reading-paths/frontend-architecture/` | Architects at scale |
 
-Path pages use `layout: reading-path` and list posts as numbered markdown links:
+Path pages use `layout: reading-path` and `pathGroup` to identify the relevant post section (for example, `techblog` or `health`). The catalog lists them automatically. Use numbered markdown links for the steps:
 
 ```markdown
 1. **[Post Title](/2026/06/09/post-slug/)** — One-line reason to read it.
@@ -216,7 +216,7 @@ Link targets use the post's `url` front matter (e.g. `/2026/06/09/post-slug/`), 
 4. Add a "Related paths" cross-link at the bottom if useful.
 5. Standalone posts (no `series` block) go on paths as individual entries only.
 
-Path index: `content/posts/techblog/paths/_index.en.md`. Path cards on the TechBlog hub are wired in `layouts/partials/reading_path_cards.html`.
+Path index: `content/reading-paths/_index.en.md`. Path cards on the TechBlog hub are wired in `layouts/partials/reading_path_cards.html`.
 
 ### seeAlso cross-links
 
@@ -237,7 +237,7 @@ When publishing or updating an evergreen TechBlog post:
 - [ ] `series` front matter added if part of a multi-part cluster
 - [ ] `order` and `role` correct; only one `anchor` per series per language
 - [ ] `seeAlso` links to anchor, siblings, or related standalone posts
-- [ ] Post added to relevant reading path file(s) in `content/posts/techblog/paths/`
+- [ ] Post added to relevant reading path file(s) in `content/reading-paths/`
 - [ ] `docs/curated-content-inventory.md` updated for new series or path membership
 - [ ] If the post has a playground demo: update example-projects `playground/manifest.json`, then `python3 scripts/sync-playground-data.py` (refreshes `data/playground.yaml`)
 - [ ] `hugo --minify` builds without `seeAlso path not found` warnings

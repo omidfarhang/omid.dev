@@ -103,7 +103,7 @@ categories:
 - Use the same English tag strings on `.en`, `.fa`, and `.de` variants.
 - Prefer curated homepage tags from `hugo.yaml` (`homeTechTags*`) when a post should appear under those topics. Full rules: [`docs/tag-strategy.md`](docs/tag-strategy.md).
 
-Evergreen TechBlog posts may also belong to a **series** (in-post prev/next, `/series/` index) and/or a **reading path** (curated journey under `content/posts/techblog/paths/`). See [`docs/curated-content-inventory.md`](docs/curated-content-inventory.md) and `AGENTS.md`.
+Evergreen TechBlog posts may also belong to a **series** (in-post prev/next, `/series/` index) and/or a **reading path** (curated journey under `content/reading-paths/`). See [`docs/curated-content-inventory.md`](docs/curated-content-inventory.md) and `AGENTS.md`.
 
 ### Notes
 

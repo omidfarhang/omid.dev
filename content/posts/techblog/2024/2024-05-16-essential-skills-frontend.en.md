@@ -170,7 +170,7 @@ You do not become senior by collecting CI logos. You become senior when the path
 - **CI/CD:** GitHub Actions is the default I see. GitLab CI, CircleCI, Jenkins, Azure Pipelines on teams that already had them. Travis is legacy.
 - **Preview and release:** Vercel / Netlify / Cloudflare Pages for some apps, an internal preview environment for others, feature flags (LaunchDarkly, Unleash, a home-grown flag).
 - **Containers:** enough Docker to read a `Dockerfile` and a compose file. Kubernetes is a platform skill, not a frontend essential — know what a pod and a rollout are so you can talk to the people who own them.
-- **Observability:** browser errors (Sentry, Datadog, Grafana Faro), logs you can search, a dashboard that is not only backend RED metrics. I have written about [frontend observability](/posts/techblog/paths/systems-and-linux/) on the Systems path if you want the deep end.
+- **Observability:** browser errors (Sentry, Datadog, Grafana Faro), logs you can search, a dashboard that is not only backend RED metrics. I have written about [frontend observability](/reading-paths/systems-and-linux/) on the Systems path if you want the deep end.
 
 Frontend delivery also accumulates authority — install hooks, CI identities, release credentials. I wrote about why [the system that produces the bundle is privileged](/2026/08/15/the-frontend-is-a-privileged-system-now/). You do not need to run the platform team. You do need to stop pretending the frontend ends at `ng serve`.
 

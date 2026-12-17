@@ -2,11 +2,16 @@
 title: "Angular Platform"
 description: "A curated reading path for senior Angular developers — signals, forms, migration patterns, and platform tooling."
 layout: reading-path
-url: /posts/techblog/paths/angular-platform/
+aliases:
+  - /posts/techblog/paths/angular-platform/
+weight: 10
+pathGroup: techblog
+pathCard:
+  titleKey: reading_path_angular_title
+  descriptionKey: reading_path_angular_desc
+  icon: fa-brands fa-angular
 hidemeta: true
 comments: false
-build:
-  list: never
 ---
 
 For senior Angular developers and platform leads who want depth on modern reactivity, UI state modeling, and real-world migration — not another “getting started” tutorial.
@@ -64,5 +69,5 @@ These posts are not part of the Modern Angular series but ground the platform wo
 
 ## Related paths
 
-- **[Frontend Architecture](/posts/techblog/paths/frontend-architecture/)** — Micro Frontends deep dive, schematics, web components, and delivery authority.
-- **[Engineering Leadership](/posts/techblog/paths/engineering-leadership/)** — Architecture judgment, including how privilege accumulates in frontend delivery.
+- **[Frontend Architecture](/reading-paths/frontend-architecture/)** — Micro Frontends deep dive, schematics, web components, and delivery authority.
+- **[Engineering Leadership](/reading-paths/engineering-leadership/)** — Architecture judgment, including how privilege accumulates in frontend delivery.
