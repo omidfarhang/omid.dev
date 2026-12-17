@@ -126,6 +126,9 @@
                 <span class="search-button__label">{{ i18n "search" | default "Search" }}</span>
                 <kbd class="search-button__kbd" aria-hidden="true">/</kbd>
             </a>
+            {{- if not site.Params.disableThemeToggle }}
+            {{- partial "theme_switch.html" . }}
+            {{- end }}
             <button type="button" class="menu-toggle" data-header-disclosure aria-expanded="false" aria-controls="header-menu">
                 {{ i18n "footer_explore" }}
                 <svg class="menu-toggle-open" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -202,12 +205,6 @@
                 {{- end }}
             </div>
 
-            {{- if not site.Params.disableThemeToggle }}
-            <div class="header-menu-settings">
-                <p class="header-menu-label">{{ i18n "theme_toggle" }}</p>
-                {{- partial "theme_switch.html" (dict) }}
-            </div>
-            {{- end }}
         </div>
     </nav>
 </header>

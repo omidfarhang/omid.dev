@@ -320,8 +320,7 @@ body:not(.dark) .footer {
     display: block;
 }
 
-.top-link:focus,
-.theme-switch__option:focus {
+.top-link:focus {
     outline: 0;
 }
 
