@@ -713,6 +713,9 @@
 - id: reading_paths_eyebrow
   translation: "Lesepfade"
 
+- id: reading_path_label
+  translation: "Lesepfad"
+
 - id: reading_path_view
   translation: "Pfad ansehen"
 

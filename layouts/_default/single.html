@@ -22,6 +22,9 @@
           {{ .Description }}
         </div>
         {{- end }}
+        {{- if eq .Section "posts" }}
+          {{- partial "article_reading_paths.html" . }}
+        {{- end }}
         {{- if not (.Param "hideMeta") }}
         <div class="post-meta article-meta">
           {{- partial "post_meta.html" . -}}

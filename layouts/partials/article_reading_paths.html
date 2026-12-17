@@ -1,0 +1,21 @@
+{{- $membership := partialCached "reading_path_membership.html" . .Lang -}}
+{{- $paths := slice -}}
+{{- range .AllTranslations -}}
+  {{- with index $membership (strings.TrimSuffix "/" .RelPermalink) -}}
+    {{- $paths = $paths | append . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with sort (uniq $paths) "Weight" }}
+<p class="article-reading-paths">
+  <span><i class="fa-solid fa-book-open" aria-hidden="true"></i> {{ i18n (cond (eq (len .) 1) "reading_path_label" "reading_paths_eyebrow") }}:</span>
+  {{- range . }}
+    {{- $title := .Title -}}
+    {{- with .Params.pathCard.titleKey }}{{ $title = i18n . | default $title }}{{ end }}
+  <a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}" class="chip chip--pill chip--sm">
+    <bdi{{ if not .Params.pathCard.titleKey }} lang="{{ .Lang }}"{{ end }}>{{ $title }}</bdi>
+    {{- if ne .Lang site.Language.Lang }} <span lang="{{ .Lang }}">(<bdi>{{ .Language.Params.languageAltTitle | default (.Lang | upper) }}</bdi>)</span>{{ end }}
+  </a>
+  {{- end }}
+</p>
+{{- end }}

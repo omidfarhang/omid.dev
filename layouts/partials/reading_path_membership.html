@@ -1,0 +1,14 @@
+{{- $membership := dict -}}
+{{- range partial "reading_paths.html" . -}}
+  {{- $readingPath := . -}}
+  {{- $seen := dict -}}
+  {{- range findRESubmatch `(?m)^ {0,3}[0-9]+\.\s+\*\*\[.*?\]\((/[^\s)#?]+)\)\*\*` .RawContent -}}
+    {{- $articleURL := strings.TrimSuffix "/" (index . 1) -}}
+    {{- if not (index $seen $articleURL) -}}
+      {{- $paths := index $membership $articleURL | default slice -}}
+      {{- $membership = merge $membership (dict $articleURL ($paths | append $readingPath)) -}}
+      {{- $seen = merge $seen (dict $articleURL true) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $membership -}}

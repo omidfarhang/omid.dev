@@ -332,6 +332,22 @@ img.in-text {
     margin-bottom: var(--space-5);
 }
 
+.article-reading-paths {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    margin-block: 0 var(--space-2);
+    color: var(--secondary);
+    font-size: var(--text-ui-sm);
+}
+
+.article-reading-paths .chip {
+    max-inline-size: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
 .article-meta.post-meta {
     justify-content: space-between;
     align-items: center;

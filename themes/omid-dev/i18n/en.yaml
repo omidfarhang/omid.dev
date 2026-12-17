@@ -707,6 +707,9 @@
 - id: reading_paths_eyebrow
   translation: "Reading paths"
 
+- id: reading_path_label
+  translation: "Reading path"
+
 - id: reading_path_view
   translation: "View path"
 

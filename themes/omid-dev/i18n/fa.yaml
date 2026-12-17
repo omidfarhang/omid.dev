@@ -704,6 +704,9 @@
 - id: reading_paths_eyebrow
   translation: "مسیرهای مطالعه"
 
+- id: reading_path_label
+  translation: "مسیر مطالعه"
+
 - id: reading_path_view
   translation: "مشاهده مسیر"
 
