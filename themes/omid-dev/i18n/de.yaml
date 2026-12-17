@@ -65,6 +65,9 @@
 - id: code_copied
   translation: "Kopiert!"
 
+- id: copy_code_manually
+  translation: "Code manuell kopieren."
+
 - id: share_my_post
   translation: "Meinen Beitrag teilen"
 
@@ -76,6 +79,15 @@
 
 - id: copy_link
   translation: "Link kopieren"
+
+- id: link_copied
+  translation: "Link kopiert"
+
+- id: share_more
+  translation: "Weitere Optionen"
+
+- id: copy_link_manually
+  translation: "Link manuell kopieren."
 
 - id: share_bluesky
   translation: "Bluesky"

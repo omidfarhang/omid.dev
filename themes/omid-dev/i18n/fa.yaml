@@ -65,6 +65,9 @@
 - id: code_copied
   translation: "کپی شد!"
 
+- id: copy_code_manually
+  translation: "کد را دستی کپی کنید."
+
 - id: share_my_post
   translation: "پست من را به اشتراک بگذارید"
 
@@ -76,6 +79,15 @@
 
 - id: copy_link
   translation: "کپی لینک"
+
+- id: link_copied
+  translation: "لینک کپی شد"
+
+- id: share_more
+  translation: "روش‌های دیگر اشتراک‌گذاری"
+
+- id: copy_link_manually
+  translation: "لینک را دستی کپی کنید."
 
 - id: share_bluesky
   translation: "بلوسکی"

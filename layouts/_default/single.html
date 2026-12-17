@@ -18,12 +18,9 @@
           {{- end }}
         </h1>
         {{- if .Description }}
-        <div class="post-description page-hero-lead">
+        <p class="post-description page-hero-lead">
           {{ .Description }}
-        </div>
-        {{- end }}
-        {{- if eq .Section "posts" }}
-          {{- partial "article_reading_paths.html" . }}
+        </p>
         {{- end }}
         {{- if not (.Param "hideMeta") }}
         <div class="post-meta article-meta">
@@ -39,6 +36,26 @@
   <div class="article-body">
     {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
     {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+    {{- $paths := "" -}}
+    {{- if eq .Section "posts" -}}
+      {{- $paths = partial "article_reading_paths.html" . -}}
+    {{- end -}}
+    {{- $series := "" -}}
+    {{- if .Params.series.id -}}
+      {{- $showIntro := true -}}
+      {{- with .Params.seriesNav -}}
+        {{- if isset . "intro" -}}{{- $showIntro = .intro -}}{{- end -}}
+      {{- end -}}
+      {{- if $showIntro -}}
+        {{- $series = partial "series_nav.html" (dict "Page" . "Placement" "intro") -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if or (strings.TrimSpace $paths) (strings.TrimSpace $series) -}}
+    <div class="article-context">
+      {{- $paths -}}
+      {{- $series -}}
+    </div>
+    {{- end -}}
     {{- $showToc := .Param "ShowToc" -}}
 
     {{- if $showToc -}}
@@ -49,17 +66,6 @@
 
     {{- if .Content }}
     <div class="post-content" data-pagefind-body>
-      {{- if .Params.series.id }}
-      {{- $showIntro := true -}}
-      {{- with .Params.seriesNav -}}
-        {{- if isset . "intro" -}}{{- $showIntro = .intro -}}{{- end -}}
-      {{- end -}}
-      {{- if $showIntro -}}
-      <div data-pagefind-ignore>
-      {{- partial "series_nav.html" (dict "Page" . "Placement" "intro") -}}
-      </div>
-      {{- end -}}
-      {{- end }}
       {{- if not (.Param "disableAnchoredHeadings") }}
       {{- partial "anchored_headings.html" .Content -}}
       {{- else }}{{ .Content }}{{ end }}
