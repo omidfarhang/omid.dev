@@ -28,6 +28,52 @@ document.querySelectorAll(".note-action--copy").forEach((button) => {
   });
 });
 
+document.querySelectorAll(".note-action--share").forEach((button) => {
+  button.addEventListener("click", async () => {
+    const url = button.dataset.shareUrl;
+    if (!url) return;
+    const title = button.dataset.shareTitle || document.title;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, url });
+      } catch (error) {
+        /* ignore cancelled shares */
+      }
+      return;
+    }
+
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(url);
+      if (typeof showToast === "function") showToast("Copied to clipboard!");
+    }
+  });
+});
+
+const noteScrollStorageKey = "omid-notes-scroll-position";
+const notesList = document.querySelector(".notes-list-content");
+if (notesList) {
+  try {
+    const savedScroll = sessionStorage.getItem(noteScrollStorageKey);
+    if (savedScroll !== null) {
+      sessionStorage.removeItem(noteScrollStorageKey);
+      window.requestAnimationFrame(() => window.scrollTo(0, Number(savedScroll) || 0));
+    }
+  } catch (error) {
+    /* ignore unavailable session storage */
+  }
+
+  document.querySelectorAll("[data-note-open], .note-action--open").forEach((link) => {
+    link.addEventListener("click", () => {
+      try {
+        sessionStorage.setItem(noteScrollStorageKey, String(window.scrollY));
+      } catch (error) {
+        /* ignore unavailable session storage */
+      }
+    });
+  });
+}
+
 const noteExpansionStorageKey = "omid-notes-expanded";
 
 function readExpandedNotes() {

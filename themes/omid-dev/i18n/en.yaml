@@ -4,6 +4,21 @@
 - id: next_page
   translation: "Next"
 
+- id: previous_note
+  translation: "Previous note"
+
+- id: next_note
+  translation: "Next note"
+
+- id: back_to_notes
+  translation: "Back to notes"
+
+- id: show_less
+  translation: "Show less"
+
+- id: load_more
+  translation: "Load more notes"
+
 - id: read_time
   translation:
     one : "1 min"

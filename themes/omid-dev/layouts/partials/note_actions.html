@@ -17,6 +17,12 @@
     aria-label="{{ i18n "copy_link" | default "Copy link" }}">
     <i class="fa-solid fa-link" aria-hidden="true"></i>
   </button>
+  <button type="button" class="note-action note-action--share" data-share-url="{{ $permalink }}"
+    data-share-title="{{ partial "note_display_title.html" $page }}"
+    title="{{ i18n "share" | default "Share" }}"
+    aria-label="{{ i18n "share" | default "Share" }}">
+    <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+  </button>
   {{- if not $standalone }}
   <a class="note-action note-action--open" href="{{ $permalink }}"
     title="{{ i18n "open_note" | default "Open note" }}"

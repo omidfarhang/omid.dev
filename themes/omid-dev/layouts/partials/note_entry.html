@@ -21,7 +21,7 @@
             {{- partial "display_date.html" (dict "date" $page.Date "lang" $page.Lang "style" "short" "tag" "none") -}}
           </time>
           {{- else }}
-          <a class="note-entry-date" href="{{ $page.Permalink }}">
+          <a class="note-entry-date" href="{{ $page.Permalink }}" data-note-open>
             <time class="note-relative-time" datetime="{{ $isoDate }}" title="{{ $isoDate }}">
               {{- partial "display_date.html" (dict "date" $page.Date "lang" $page.Lang "style" "short" "tag" "none") -}}
             </time>

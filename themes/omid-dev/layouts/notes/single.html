@@ -1,7 +1,7 @@
 {{- define "main" }}
 
 {{ partial "pagefind_meta.html" . }}
-<article class="note-single">
+<article class="note-single" aria-labelledby="note-title">
   <p class="note-back">
     <a href="{{ "notes" | absLangURL }}">
       <i class="fa-solid {{ if eq .Language.Direction "rtl" }}fa-arrow-right{{ else }}fa-arrow-left{{ end }}" aria-hidden="true"></i>
@@ -9,8 +9,33 @@
     </a>
   </p>
 
+  <h1 id="note-title" class="screen-reader-text">{{ partial "note_display_title.html" . }}</h1>
+
   {{ partial "note_entry.html" (dict "page" . "standalone" true) }}
+
+  <nav class="note-neighbor-nav" aria-label="{{ i18n "notes" | default "Notes" }}">
+    {{- with .PrevInSection }}
+    <a class="note-neighbor note-neighbor--prev" href="{{ .RelPermalink }}">
+      <span class="note-neighbor-label">{{ i18n "previous_note" | default "Previous note" }}</span>
+      <strong>{{ partial "note_display_title.html" . }}</strong>
+    </a>
+    {{- end }}
+    {{- with .NextInSection }}
+    <a class="note-neighbor note-neighbor--next" href="{{ .RelPermalink }}">
+      <span class="note-neighbor-label">{{ i18n "next_note" | default "Next note" }}</span>
+      <strong>{{ partial "note_display_title.html" . }}</strong>
+    </a>
+    {{- end }}
+  </nav>
+
   {{ partial "webmentions.html" . }}
+
+  <p class="note-back note-back--after-discussion">
+    <a href="{{ "notes" | absLangURL }}">
+      <i class="fa-solid {{ if eq .Language.Direction "rtl" }}fa-arrow-right{{ else }}fa-arrow-left{{ end }}" aria-hidden="true"></i>
+      {{ i18n "back_to_notes" | default (i18n "notes" | default "Notes") }}
+    </a>
+  </p>
 </article>
 
 {{- partial "note_scripts.html" . -}}

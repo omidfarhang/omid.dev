@@ -4,6 +4,21 @@
 - id: next_page
   translation: "صفحه بعدی"
 
+- id: previous_note
+  translation: "یادداشت قبلی"
+
+- id: next_note
+  translation: "یادداشت بعدی"
+
+- id: back_to_notes
+  translation: "بازگشت به یادداشت‌ها"
+
+- id: show_less
+  translation: "نمایش کمتر"
+
+- id: load_more
+  translation: "یادداشت‌های بیشتر"
+
 - id: read_time
   translation:
     one: "۱ دقیقه"
