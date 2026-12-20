@@ -121,10 +121,7 @@
   </nav>
   {{- end }}
 
-  {{- $feedClass := cond $isFirstPage "posts-list-section--featured-first" "" }}
-  {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" (i18n "recent_posts") "className" $feedClass) }}
-  {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
-
+  {{- if $isFirstPage }}
   {{- $archivesPage := site.GetPage "section" "archives" }}
   {{- $yearCounts := dict -}}
   {{- $years := slice -}}
@@ -154,6 +151,11 @@
     </div>
   </nav>
   {{- end }}
+  {{- end }}
+
+  {{- $feedClass := cond $isFirstPage "posts-list-section--featured-first" "" }}
+  {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" (i18n "recent_posts") "className" $feedClass) }}
+  {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
 {{- else }}
   {{- partial "get_all_series.html" (dict "Page" . "section" $sectionSlug) -}}
   {{- $sectionSeries := .Scratch.Get "allSeriesList" | default slice -}}
