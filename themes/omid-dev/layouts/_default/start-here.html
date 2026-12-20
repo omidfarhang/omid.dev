@@ -12,13 +12,8 @@
   {{- end -}}
 {{- end -}}
 {{- $notesSection := site.Params.notesSection | default "notes" -}}
-{{- $notes := first 2 (where site.RegularPages "Section" $notesSection).ByDate.Reverse -}}
-{{- $recent := $notes -}}
-{{- $recentLabel := i18n "recent_notes" -}}
-{{- if not $recent -}}
-  {{- $recent = first 2 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
-  {{- $recentLabel = i18n "recent_posts" -}}
-{{- end -}}
+{{- $notes := first 5 (where site.RegularPages "Section" $notesSection).ByDate.Reverse -}}
+{{- $recentPosts := first 5 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
 {{- $choices := slice
   (dict "page" "/reading-paths" "title" $guide.pathstitle "hint" $guide.pathshint "action" $guide.pathsaction "icon" "fa-book-open")
   (dict "page" ($guide.notespage | default $notesSection) "title" $guide.notestitle "hint" $guide.noteshint "action" $guide.notesaction "icon" "fa-pen")
@@ -45,7 +40,7 @@
       <p class="section-eyebrow">{{ $guide.picklabel }}</p>
       <h2>{{ $fallback.title }}</h2>
       <p data-pick-summary{{ if not $fallback.summary }} hidden{{ end }}>{{ $fallback.summary }}</p>
-      <a class="start-guide__action" href="{{ $fallback.url }}">
+      <a class="start-guide__action btn btn--secondary" href="{{ $fallback.url }}">
         {{- $guide.pickaction }} <span aria-hidden="true">{{ $arrow }}</span>
       </a>
     </article>
@@ -71,17 +66,35 @@
     </ul>
   </nav>
 
-  <div class="start-guide__shelf{{ with $recent }} start-guide__shelf--with-recent{{ end }}">
-    {{- with $recent }}
+  <div class="start-guide__shelf{{ if or $notes $recentPosts }} start-guide__shelf--with-recent{{ end }}">
+    {{- with $notes }}
     <section aria-labelledby="start-guide-recent">
-      <h2 id="start-guide-recent" class="section-title section-title--page">{{ $recentLabel }}</h2>
+      <h2 id="start-guide-recent" class="section-title section-title--page">{{ i18n "recent_notes" }}</h2>
       <ul class="start-guide__links">
         {{- range . }}
         <li>
           <a href="{{ .RelPermalink }}">
             <span>
               {{ partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "tag" "time") }}
-              <strong>{{ if $notes }}{{ partial "note_display_title.html" . }}{{ else }}{{ .Title }}{{ end }}</strong>
+              <strong>{{ partial "note_display_title.html" . }}</strong>
+            </span>
+            <span class="start-guide__arrow" aria-hidden="true">{{ $arrow }}</span>
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+    {{- with $recentPosts }}
+    <section aria-labelledby="start-guide-recent-posts">
+      <h2 id="start-guide-recent-posts" class="section-title section-title--page">{{ i18n "recent_posts" }}</h2>
+      <ul class="start-guide__links">
+        {{- range . }}
+        <li>
+          <a href="{{ .RelPermalink }}"{{ with partial "post_category.html" . }} data-category="{{ . }}"{{ end }}>
+            <span>
+              {{ partial "display_date.html" (dict "date" .Date "lang" .Lang "style" "medium" "tag" "time") }}
+              <strong><span class="start-guide__category-dot" aria-hidden="true"></span>{{ .Title }}</strong>
             </span>
             <span class="start-guide__arrow" aria-hidden="true">{{ $arrow }}</span>
           </a>

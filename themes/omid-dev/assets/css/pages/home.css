@@ -194,7 +194,7 @@
 .home-writing--split {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    align-items: start;
+    align-items: stretch;
     gap: var(--space-5);
 }
 
@@ -265,6 +265,10 @@
 .home-writing-list li,
 .home-project {
     border-bottom: 1px solid var(--border);
+}
+
+.home-writing-list li:last-child {
+    border-bottom: 0;
 }
 
 .home-writing-list a,

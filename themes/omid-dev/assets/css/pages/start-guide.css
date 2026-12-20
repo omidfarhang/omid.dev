@@ -14,7 +14,8 @@
 .start-guide__intro,
 .start-guide__pick,
 .start-guide__card,
-.start-guide__shelf > section {
+.start-guide__shelf > section,
+.start-guide__shelf > nav {
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
     background: var(--theme);
@@ -66,8 +67,6 @@
 
 .start-guide__pick .start-guide__action {
     margin-block-start: auto;
-    border-block-end: 2px solid var(--highlight-strong);
-    padding-block: var(--space-2);
 }
 
 .start-guide a:focus-visible {
@@ -143,18 +142,23 @@
 
 .start-guide__shelf {
     display: grid;
-    align-items: start;
+    align-items: stretch;
     gap: var(--space-8);
     border-block-start: 1px solid var(--border);
     padding-block-start: var(--space-8);
 }
 
 .start-guide__shelf--with-recent {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.start-guide__shelf > section {
+.start-guide__shelf > section,
+.start-guide__shelf > nav {
     padding: var(--space-6);
+}
+
+.start-guide__shelf--with-recent > nav {
+    grid-column: 1 / -1;
 }
 
 .start-guide__shelf h2 {
@@ -163,10 +167,6 @@
 
 .start-guide__links li {
     border-block-start: 1px solid var(--border);
-}
-
-.start-guide__links li:last-child {
-    border-block-end: 1px solid var(--border);
 }
 
 .start-guide__links a {
@@ -181,6 +181,16 @@
 
 .start-guide__links strong {
     display: block;
+}
+
+.start-guide__category-dot {
+    display: inline-block;
+    inline-size: 0.5rem;
+    block-size: 0.5rem;
+    margin-inline-end: var(--space-2);
+    border-radius: 50%;
+    background: var(--cat-color, var(--accent));
+    vertical-align: 0.08em;
 }
 
 .start-guide__links time {
