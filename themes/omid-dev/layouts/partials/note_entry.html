@@ -41,6 +41,7 @@
       {{- if $page.Content }}
       {{- $limit := $page.Param "indexLimit" | default site.Params.notesIndexMaxChars | default 420 | int -}}
       {{- $ghostLimit := site.Params.notesIndexGhostChars | default 160 | int -}}
+      {{- $contentID := printf "note-content-%s" ($page.RelPermalink | anchorize) -}}
       {{- $plain := $page.Content | plainify | htmlUnescape | strings.TrimSpace | replaceRE `\s+` " " -}}
       {{- $isLong := and (not $standalone) (gt (len $plain) $limit) -}}
       {{- if $isLong }}
@@ -85,9 +86,16 @@
         <div class="note-entry-preview-foot">
           <div class="note-entry-preview-veil" aria-hidden="true"></div>
           <p class="note-entry-more">
-            <a href="{{ $page.Permalink }}">{{ i18n "continue_reading" | default "Continue reading" }}</a>
+            <button type="button" class="note-entry-expand" data-note-expand aria-controls="{{ $contentID }}" aria-expanded="false">
+              {{ i18n "continue_reading" | default "Continue reading" }}
+            </button>
           </p>
         </div>
+      </div>
+      <div id="{{ $contentID }}" class="note-entry-body note-entry-body--full post-content" data-pagefind-ignore hidden>
+        {{- if not ($page.Param "disableAnchoredHeadings") }}
+        {{- partial "anchored_headings.html" $page.Content -}}
+        {{- else }}{{ $page.Content }}{{ end }}
       </div>
       {{- else }}
       <div class="note-entry-body post-content"{{ if $standalone }} data-pagefind-body{{ end }}>

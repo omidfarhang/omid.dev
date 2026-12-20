@@ -306,14 +306,34 @@ a.note-entry-date:hover {
     font-size: var(--text-ui-sm);
 }
 
-.note-entry-more a {
+.note-entry-more a,
+.note-entry-expand {
     color: var(--accent);
     font-weight: var(--font-semibold);
     text-decoration: none;
 }
 
-.note-entry-more a:hover {
+.note-entry-expand {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.note-entry-more a:hover,
+.note-entry-expand:hover {
     text-decoration: underline;
+}
+
+.note-entry-expand:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: var(--radius-sm);
+}
+
+.note-entry-body--full {
+    margin-top: 0.75rem;
 }
 
 .note-entry--standalone {

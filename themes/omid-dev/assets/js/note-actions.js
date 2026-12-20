@@ -27,3 +27,17 @@ document.querySelectorAll(".note-action--copy").forEach((button) => {
     document.body.removeChild(input);
   });
 });
+
+document.querySelectorAll("[data-note-expand]").forEach((button) => {
+  button.addEventListener("click", () => {
+    const targetId = button.getAttribute("aria-controls");
+    const target = targetId ? document.getElementById(targetId) : null;
+    const preview = button.closest(".note-entry-preview");
+    if (!target || !preview) return;
+
+    preview.hidden = true;
+    target.hidden = false;
+    button.setAttribute("aria-expanded", "true");
+    target.removeAttribute("aria-hidden");
+  });
+});
