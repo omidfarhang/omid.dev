@@ -420,7 +420,7 @@
   translation: "این دسته هاب اختصاصی با مسیرهای مطالعه و سری‌ها دارد — ادامه در <a href=\"{{ .Permalink }}\">{{ .Title }}</a>."
 
 - id: tech_topics
-  translation: "چیزهایی که به آن فکر می‌کنم"
+  translation: "موضوعات و برچسب‌ها"
 
 - id: how_i_can_help
   translation: "جایی که ارزش اضافه می‌کنم"

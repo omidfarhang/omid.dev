@@ -366,7 +366,7 @@
   translation: "Diese Kategorie hat einen eigenen Hub mit Lesepfaden und Serien — weiter unter <a href=\"{{ .Permalink }}\">{{ .Title }}</a>."
 
 - id: tech_topics
-  translation: "Worüber ich nachdenke"
+  translation: "Themen & Tags"
 
 - id: how_i_can_help
   translation: "Wo ich Mehrwert schaffe"

@@ -423,7 +423,7 @@
   translation: "This category has a dedicated section hub with reading paths and series — continue at <a href=\"{{ .Permalink }}\">{{ .Title }}</a>."
 
 - id: tech_topics
-  translation: "Things I Think About"
+  translation: "Topics & Tags"
 
 - id: how_i_can_help
   translation: "Where I Add Value"

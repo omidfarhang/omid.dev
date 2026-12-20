@@ -147,13 +147,17 @@
   <div class="posts-home__layout section-hub-layout">
     <main class="posts-home__feed section-hub-main">
       {{- if and $isTechSection (eq $paginator.PageNumber 1) }}
-      <section class="hub-section reading-paths-section" aria-labelledby="tech-reading-paths-title">
-        <div class="hub-section__header">
-          <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
-          <a href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
+      <details class="disclosure posts-discovery-disclosure">
+        <summary class="disclosure__summary">
+          <i class="fa-solid fa-route" aria-hidden="true"></i>
+          <span>{{ i18n "reading_paths_eyebrow" }}</span>
+          <span class="posts-discovery-disclosure__hint">{{ i18n "view_all_reading_paths" }}</span>
+        </summary>
+        <div class="disclosure__body">
+          {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") "rows" true) }}
+          <a class="hub-section__link posts-discovery-disclosure__link" href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
         </div>
-        {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") "rows" true) }}
-      </section>
+      </details>
       {{- end }}
       {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" $listTitle) }}
       {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
@@ -161,6 +165,7 @@
     <aside class="posts-home__sidebar topics-sidebar section-hub-sidebar" aria-label="{{ i18n "active_series_title" }}">
       {{- if $hasSeries }}
       <div class="section-hub-sidebar__block section-hub-sidebar__series">
+        <h2 class="posts-series-heading"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>{{ i18n "series_index_title" }}</span></h2>
         {{- $seriesArgs := dict "series" $sectionSeries "list" true -}}
         {{- if $isTechSection -}}
           {{- $seriesArgs = merge $seriesArgs (dict "featuredIds" site.Params.homeFeaturedSeries) -}}
@@ -173,6 +178,7 @@
       {{- end }}
       {{- if $isTechSection }}
       <div class="section-hub-sidebar__block section-hub-sidebar__topics">
+        <h2 class="posts-topics-heading"><i class="fa-solid fa-tags" aria-hidden="true"></i><span>{{ i18n "tech_topics" }}</span></h2>
         {{- partial "tech_topics_grid.html" (dict
           "showFeatured" false
           "compact" true
