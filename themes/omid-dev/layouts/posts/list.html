@@ -13,48 +13,19 @@
 {{- $contentInHero := false }}
 {{- $sectionSlug := partial "post_category.html" . }}
 
-<div class="profile-page directory-page">
-{{- if not .IsHome | and .Title }}
-<header class="profile-page-header{{ if not $isPostsRoot }} category-directory-header{{ end }}"{{ with $sectionSlug }} data-category="{{ . }}"{{ end }}>
-  {{- if $isPostsRoot }}
-  <p class="section-eyebrow">{{ site.Title }}</p>
-  {{- else }}
-  {{- partial "breadcrumbs.html" . }}
+{{- $lead := .Description }}
+{{- if not $lead }}
+  {{- with .Content }}
+  {{- $lead = . | plainify }}
+  {{- $contentInHero = true }}
   {{- end }}
-  <div>
-    <h1 class="profile-page-title">
-      {{ .Title }}
-      {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}
-      {{- with .OutputFormats.Get "rss" }}
-      <a class="page-hero-rss" href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 11a9 9 0 0 1 9 9" />
-          <path d="M4 4a16 16 0 0 1 16 16" />
-          <circle cx="5" cy="19" r="1" />
-        </svg>
-      </a>
-      {{- end }}
-      {{- end }}
-    </h1>
-    {{- $lead := .Description }}
-    {{- if not $lead }}
-      {{- with .Content }}
-      {{- $lead = . | plainify }}
-      {{- $contentInHero = true }}
-      {{- end }}
-    {{- end }}
-    {{- if and (not $lead) $isPostsRoot }}
-    {{- $lead = i18n "blog_intro" }}
-    {{- end }}
-    {{- if $lead }}
-    <p class="profile-page-lead">{{ $lead }}</p>
-    {{- end }}
-  </div>
-</header>
+{{- end }}
+{{- if and (not $lead) $isPostsRoot }}
+{{- $lead = i18n "blog_intro" }}
 {{- end }}
 
-<div class="profile-page-body posts-list-content">
+<div class="posts-page-shell profile-page">
+<div class="posts-page-body posts-list-content">
 {{- if and .Content (not $contentInHero) }}
 <div class="post-content posts-intro-content">
   {{- if not (.Param "disableAnchoredHeadings") }}
@@ -63,65 +34,37 @@
 </div>
 {{- end }}
 
-{{- if and $postsSection (not $isPostsRoot) }}
-<nav class="posts-section-nav" aria-label="{{ i18n "browse_categories" }}">
-  <span class="posts-section-nav-label">{{ i18n "also_see" }}:</span>
-  <a href="{{ $postsSection.Permalink }}" class="chip chip--pill">{{ i18n "all" }}</a>
-  {{- range $postsSection.Sections }}
-  {{- $isCurrent := eq .RelPermalink $.RelPermalink }}
-  <a href="{{ .Permalink }}" class="chip chip--pill{{ if $isCurrent }} chip--active{{ end }}"{{ if $isCurrent }} aria-current="page"{{ end }}{{ with partial "post_category.html" . }} data-category="{{ . }}"{{ end }}>{{ .Title }}</a>
-  {{- end }}
-</nav>
-{{- end }}
+<div class="posts-home">
+  <header class="posts-home__hero profile-page-header"{{ with $sectionSlug }} data-category="{{ . }}"{{ end }}>
+    <div class="posts-home__hero-copy">
+      {{- if not $isPostsRoot }}{{ partial "breadcrumbs.html" . }}{{ end }}
+      <p class="section-eyebrow posts-home__eyebrow">{{ if $isPostsRoot }}{{ i18n "all_posts" }}{{ else }}{{ i18n "posts" }}{{ end }}</p>
+      <h1 class="posts-home__title">{{ .Title }}</h1>
+      {{- with $lead }}<p class="posts-home__lead">{{ . }}</p>{{ end }}
+    </div>
+    <div class="posts-home__hero-actions">
+      {{- with .OutputFormats.Get "rss" }}
+      <a class="btn btn--secondary" href="{{ .RelPermalink }}"><i class="fa-solid fa-rss" aria-hidden="true"></i> RSS</a>
+      {{- end }}
+      {{- if $isPostsRoot }}
+      {{- with site.GetPage "section" "archives" }}
+      <a class="btn btn--primary" href="{{ .RelPermalink }}"><i class="fa-solid fa-box-archive" aria-hidden="true"></i> {{ .Title }}</a>
+      {{- end }}
+      {{- end }}
+    </div>
+  </header>
+
+  <nav class="posts-home__filters" aria-label="{{ i18n "browse_categories" }}">
+    <span class="posts-home__filters-label">{{ i18n "browse_categories" }}</span>
+    <a class="chip chip--pill{{ if $isPostsRoot }} chip--active{{ end }}" href="{{ $postsSection.RelPermalink }}"{{ if $isPostsRoot }} aria-current="page"{{ end }}>{{ i18n "all" }} <span>{{ len (where site.RegularPages "Section" "posts") }}</span></a>
+    {{- range $postsSection.Sections }}
+    {{- $isCurrent := eq .RelPermalink $.RelPermalink }}
+    <a href="{{ .RelPermalink }}" class="chip chip--pill{{ if $isCurrent }} chip--active{{ end }}"{{ if $isCurrent }} aria-current="page"{{ end }}{{ with partial "post_category.html" . }} data-category="{{ . }}"{{ end }}>{{ .Title }} <span>{{ len .RegularPagesRecursive }}</span></a>
+    {{- end }}
+  </nav>
 
 {{- if $isPostsRoot }}
   {{- $isFirstPage := eq $paginator.PageNumber 1 }}
-  {{- if $isFirstPage }}
-  <section class="blog-category-browse" aria-labelledby="blog-browse-title">
-    <h2 id="blog-browse-title" class="section-title section-title--page">{{ i18n "browse_categories" }}</h2>
-    <div class="blog-category-grid">
-      {{- range $postsSection.Sections }}
-      {{- $cat := partial "post_category.html" . }}
-      {{- $isTech := and $techSection (eq .RelPermalink $techSection.RelPermalink) }}
-      {{- $desc := .Description }}
-      {{- if not $desc }}
-        {{- $desc = .Content | plainify | truncate 140 }}
-      {{- end }}
-      <a href="{{ .Permalink }}" class="card card--interactive card--horizontal card--life blog-category-card"{{ with $cat }} data-category="{{ . }}"{{ end }}>
-        <span class="icon-circle icon-circle--sm blog-category-card__icon">
-          {{- if eq $cat "techblog" }}<i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
-          {{- else if eq $cat "electronics" }}<i class="fa-solid fa-microchip" aria-hidden="true"></i>
-          {{- else if eq $cat "health" }}<i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
-          {{- else if eq $cat "cozy-corner" }}<i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
-          {{- else }}<i class="fa-solid fa-tag" aria-hidden="true"></i>
-          {{- end }}
-        </span>
-        <span class="blog-category-card__body">
-          <strong class="blog-category-card__title">{{ .Title }}</strong>
-          {{- if $desc }}
-          <span class="blog-category-card__desc">{{ $desc }}</span>
-          {{- end }}
-          <small class="blog-category-card__meta">{{ len .RegularPagesRecursive }} {{ T "posts" }}</small>
-          {{- if $isTech }}
-          <span class="blog-category-card__start">{{ i18n "blog_tech_discovery" }} <span class="chip__arrow" aria-hidden="true"></span></span>
-          {{- else }}
-          <span class="blog-category-card__start">{{ i18n "blog_category_explore" }} <span class="chip__arrow" aria-hidden="true"></span></span>
-          {{- end }}
-        </span>
-      </a>
-      {{- end }}
-    </div>
-  </section>
-  {{- else }}
-  <nav class="posts-section-nav" aria-label="{{ i18n "browse_categories" }}">
-    <span class="posts-section-nav-label">{{ i18n "browse_categories" }}:</span>
-    {{- range $postsSection.Sections }}
-    <a href="{{ .Permalink }}" class="chip chip--pill"{{ with partial "post_category.html" . }} data-category="{{ . }}"{{ end }}>{{ .Title }}</a>
-    {{- end }}
-  </nav>
-  {{- end }}
-
-  {{- if $isFirstPage }}
   {{- $archivesPage := site.GetPage "section" "archives" }}
   {{- $yearCounts := dict -}}
   {{- $years := slice -}}
@@ -138,24 +81,58 @@
       {{- $yearItems = $yearItems | append (dict "href" .RelPermalink "year" $year "count" (index $yearCounts $year)) -}}
     {{- end -}}
   {{- end -}}
-  {{- if $yearItems }}
-  <nav class="blog-index-years" aria-label="{{ i18n "archive_years" }}">
-    <span class="blog-index-years__label">{{ i18n "archive_years" }}</span>
-    <div class="blog-index-years__chips archive-chip-row">
-      {{- range $yearItems }}
-      <a class="chip chip--pill" href="{{ .href }}" title="{{ .count }} {{ cond (eq .count 1) (i18n "archive_post") (i18n "archive_posts") }}">{{ .year }}</a>
-      {{- end }}
-      {{- with $archivesPage }}
-      <a class="blog-index-years__all" href="{{ .RelPermalink }}">{{ .Title }} <span class="chip__arrow" aria-hidden="true"></span></a>
-      {{- end }}
-    </div>
-  </nav>
-  {{- end }}
-  {{- end }}
+  {{- $oldestYear := index $yearItems (sub (len $yearItems) 1) -}}
 
-  {{- $feedClass := cond $isFirstPage "posts-list-section--featured-first" "" }}
-  {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" (i18n "recent_posts") "className" $feedClass) }}
-  {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
+    <div class="posts-home__layout">
+      <main class="posts-home__feed">
+        {{- $feedClass := cond $isFirstPage "posts-list-section--featured-first" "" }}
+        {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" "" "className" $feedClass) }}
+        {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
+      </main>
+
+      <aside class="posts-home__sidebar">
+        <section class="posts-home__side-section" aria-labelledby="posts-home-categories">
+          <div class="posts-home__side-heading">
+            <h2 id="posts-home-categories">{{ i18n "browse_categories" }}</h2>
+          </div>
+          <div class="posts-home__category-list">
+            {{- range $postsSection.Sections }}
+            {{- $cat := partial "post_category.html" . }}
+            <a class="posts-home__category-link" href="{{ .RelPermalink }}"{{ with $cat }} data-category="{{ . }}"{{ end }}>
+              <span class="posts-home__category-icon" aria-hidden="true">
+                {{- if eq $cat "techblog" }}<i class="fa-solid fa-laptop-code"></i>
+                {{- else if eq $cat "electronics" }}<i class="fa-solid fa-microchip"></i>
+                {{- else if eq $cat "health" }}<i class="fa-solid fa-heart-pulse"></i>
+                {{- else if eq $cat "cozy-corner" }}<i class="fa-solid fa-mug-hot"></i>
+                {{- else }}<i class="fa-solid fa-tag"></i>{{ end }}
+              </span>
+              <span><strong>{{ .Title }}</strong><small>{{ len .RegularPagesRecursive }} {{ i18n "posts" }}</small></span>
+              <i class="fa-solid fa-arrow-right posts-home__category-arrow" aria-hidden="true"></i>
+            </a>
+            {{- end }}
+          </div>
+        </section>
+
+        {{- if $yearItems }}
+        <section class="posts-home__side-section" aria-labelledby="posts-home-archive">
+          <div class="posts-home__side-heading">
+            <h2 id="posts-home-archive">{{ i18n "archive_years" }}</h2>
+            {{- with $archivesPage }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+          </div>
+          <div class="posts-home__archive-range">
+            <a href="{{ $oldestYear.href }}"><small>{{ i18n "archive_years" }}</small><strong>{{ $oldestYear.year }}</strong></a>
+            <span class="posts-home__archive-rule" aria-hidden="true"></span>
+            <a href="{{ (index $yearItems 0).href }}"><small>{{ i18n "latest_post" }}</small><strong>{{ (index $yearItems 0).year }}</strong></a>
+          </div>
+          <div class="posts-home__year-list">
+            {{- range first 3 $yearItems }}
+            <a href="{{ .href }}"><span>{{ .year }}</span><small>{{ .count }} {{ cond (eq .count 1) (i18n "archive_post") (i18n "archive_posts") }}</small></a>
+            {{- end }}
+          </div>
+        </section>
+        {{- end }}
+      </aside>
+    </div>
 {{- else }}
   {{- partial "get_all_series.html" (dict "Page" . "section" $sectionSlug) -}}
   {{- $sectionSeries := .Scratch.Get "allSeriesList" | default slice -}}
@@ -166,23 +143,22 @@
     {{- $listTitle = i18n "recent_highlights" -}}
   {{- end -}}
 
-  {{- if and $isTechSection (eq $paginator.PageNumber 1) }}
-  <section class="hub-section reading-paths-section" aria-labelledby="tech-reading-paths-title">
-    <div class="hub-section__header">
-      <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
-      <a href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
-    </div>
-    {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") "rows" true) }}
-  </section>
-  {{- end }}
-
   {{- if $showSidebar }}
-  <div class="layout-split layout-split--sidebar-340 section-hub-layout">
-    <div class="section-hub-main">
+  <div class="posts-home__layout section-hub-layout">
+    <main class="posts-home__feed section-hub-main">
+      {{- if and $isTechSection (eq $paginator.PageNumber 1) }}
+      <section class="hub-section reading-paths-section" aria-labelledby="tech-reading-paths-title">
+        <div class="hub-section__header">
+          <h2 id="tech-reading-paths-title" class="section-title section-title--page">{{ i18n "reading_paths_eyebrow" }}</h2>
+          <a href="{{ "/reading-paths/" | relLangURL }}#path-catalog-techblog" class="hub-section__link">{{ i18n "view_all_reading_paths" }} <span class="hub-section__arrow" aria-hidden="true"></span></a>
+        </div>
+        {{- partial "reading_path_cards.html" (dict "pages" (where (partial "reading_paths.html" .) "Params.pathGroup" "techblog") "rows" true) }}
+      </section>
+      {{- end }}
       {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" $listTitle) }}
       {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
-    </div>
-    <aside class="topics-sidebar section-hub-sidebar" aria-label="{{ i18n "active_series_title" }}">
+    </main>
+    <aside class="posts-home__sidebar topics-sidebar section-hub-sidebar" aria-label="{{ i18n "active_series_title" }}">
       {{- if $hasSeries }}
       <div class="section-hub-sidebar__block section-hub-sidebar__series">
         {{- $seriesArgs := dict "series" $sectionSeries "list" true -}}
@@ -210,11 +186,16 @@
     </aside>
   </div>
   {{- else }}
-  {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" $listTitle) }}
-  {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
+  <div class="posts-home__layout">
+    <main class="posts-home__feed">
+      {{- partial "posts_entries_grid.html" (dict "paginator" $paginator "term" .Data.Term "listTitle" $listTitle) }}
+      {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
+    </main>
+  </div>
   {{- end }}
 {{- end }}
 
+</div>{{/* end posts-home */}}
 </div>{{/* end posts-list-content */}}
 </div>
 
