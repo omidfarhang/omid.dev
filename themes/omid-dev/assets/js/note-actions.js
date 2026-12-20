@@ -28,16 +28,100 @@ document.querySelectorAll(".note-action--copy").forEach((button) => {
   });
 });
 
-document.querySelectorAll("[data-note-expand]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const targetId = button.getAttribute("aria-controls");
-    const target = targetId ? document.getElementById(targetId) : null;
-    const preview = button.closest(".note-entry-preview");
-    if (!target || !preview) return;
+const noteExpansionStorageKey = "omid-notes-expanded";
 
-    preview.hidden = true;
-    target.hidden = false;
-    button.setAttribute("aria-expanded", "true");
-    target.removeAttribute("aria-hidden");
+function readExpandedNotes() {
+  try {
+    return JSON.parse(sessionStorage.getItem(noteExpansionStorageKey) || "[]");
+  } catch (error) {
+    return [];
+  }
+}
+
+function writeExpandedNotes(keys) {
+  try {
+    sessionStorage.setItem(noteExpansionStorageKey, JSON.stringify(keys));
+  } catch (error) {
+    /* ignore unavailable session storage */
+  }
+}
+
+function setNoteExpanded(button, expanded, focusContent = false) {
+  const targetId = button.getAttribute("aria-controls");
+  const target = targetId ? document.getElementById(targetId) : null;
+  const preview = button.closest(".note-entry-preview");
+  const entry = button.closest(".note-entry");
+  if (!target || !preview || !entry) return;
+
+  preview.classList.toggle("is-expanded", expanded);
+  target.hidden = !expanded;
+  button.setAttribute("aria-expanded", String(expanded));
+  button.textContent = expanded
+    ? button.dataset.collapseLabel || "Show less"
+    : button.dataset.expandLabel || "Continue reading";
+
+  const key = button.dataset.noteKey;
+  if (key) {
+    const keys = readExpandedNotes().filter((item) => item !== key);
+    if (expanded) keys.push(key);
+    writeExpandedNotes(keys);
+  }
+
+  if (expanded && focusContent) target.focus({ preventScroll: true });
+}
+
+document.querySelectorAll("[data-note-expand]").forEach((button) => {
+  button.dataset.bound = "true";
+  button.addEventListener("click", () => {
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    setNoteExpanded(button, !expanded, !expanded);
+  });
+
+  if (button.dataset.noteKey && readExpandedNotes().includes(button.dataset.noteKey)) {
+    setNoteExpanded(button, true);
+  }
+});
+
+document.querySelectorAll("[data-notes-load-more]").forEach((button) => {
+  button.addEventListener("click", async (event) => {
+    event.preventDefault();
+    const feed = document.querySelector(".notes-feed");
+    const nextUrl = button.href;
+    if (!feed || !nextUrl) return;
+
+    button.setAttribute("aria-busy", "true");
+    button.classList.add("is-loading");
+    try {
+      const response = await fetch(nextUrl, { headers: { Accept: "text/html" } });
+      if (!response.ok) throw new Error("Unable to load more notes");
+      const html = await response.text();
+      const documentFragment = new DOMParser().parseFromString(html, "text/html");
+      const nextFeed = documentFragment.querySelector(".notes-feed");
+      if (!nextFeed) throw new Error("Notes feed not found");
+      nextFeed.querySelectorAll(":scope > .note-entry").forEach((entry) => feed.append(entry));
+
+      const nextButton = documentFragment.querySelector("[data-notes-load-more]");
+      if (nextButton) {
+        button.href = nextButton.href;
+      } else {
+        button.closest(".notes-load-more")?.remove();
+      }
+      document.querySelectorAll("[data-note-expand]").forEach((expandButton) => {
+        if (expandButton.dataset.bound === "true") return;
+        expandButton.dataset.bound = "true";
+        expandButton.addEventListener("click", () => {
+          const expanded = expandButton.getAttribute("aria-expanded") === "true";
+          setNoteExpanded(expandButton, !expanded, !expanded);
+        });
+        if (expandButton.dataset.noteKey && readExpandedNotes().includes(expandButton.dataset.noteKey)) {
+          setNoteExpanded(expandButton, true);
+        }
+      });
+    } catch (error) {
+      window.location.href = nextUrl;
+    } finally {
+      button.removeAttribute("aria-busy");
+      button.classList.remove("is-loading");
+    }
   });
 });

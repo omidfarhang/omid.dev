@@ -86,13 +86,16 @@
         <div class="note-entry-preview-foot">
           <div class="note-entry-preview-veil" aria-hidden="true"></div>
           <p class="note-entry-more">
-            <button type="button" class="note-entry-expand" data-note-expand aria-controls="{{ $contentID }}" aria-expanded="false">
+            <button type="button" class="note-entry-expand" data-note-expand data-note-key="{{ $page.RelPermalink }}"
+              data-expand-label="{{ i18n "continue_reading" | default "Continue reading" }}"
+              data-collapse-label="{{ i18n "show_less" | default "Show less" }}"
+              aria-controls="{{ $contentID }}" aria-expanded="false">
               {{ i18n "continue_reading" | default "Continue reading" }}
             </button>
           </p>
         </div>
       </div>
-      <div id="{{ $contentID }}" class="note-entry-body note-entry-body--full post-content" data-pagefind-ignore hidden>
+      <div id="{{ $contentID }}" class="note-entry-body note-entry-body--full post-content" data-pagefind-ignore tabindex="-1" hidden>
         {{- if not ($page.Param "disableAnchoredHeadings") }}
         {{- partial "anchored_headings.html" $page.Content -}}
         {{- else }}{{ $page.Content }}{{ end }}

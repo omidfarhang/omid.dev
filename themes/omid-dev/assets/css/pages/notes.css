@@ -263,6 +263,17 @@ a.note-entry-date:hover {
     position: relative;
 }
 
+.note-entry-preview.is-expanded .note-entry-body--preview,
+.note-entry-preview.is-expanded .note-entry-body--ghost,
+.note-entry-preview.is-expanded .note-entry-preview-veil {
+    display: none;
+}
+
+.note-entry-preview.is-expanded .note-entry-preview-foot {
+    margin-top: 0;
+    padding-top: 0;
+}
+
 .note-entry-body--preview > :last-child {
     margin-bottom: 0;
 }
@@ -334,6 +345,38 @@ a.note-entry-date:hover {
 
 .note-entry-body--full {
     margin-top: 0.75rem;
+}
+
+.note-entry-body--full:not([hidden]) {
+    animation: note-entry-reveal 0.22s ease-out;
+}
+
+@keyframes note-entry-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(-0.35rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.notes-load-more {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-5);
+}
+
+.notes-load-more__button.is-loading {
+    opacity: 0.65;
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .note-entry-body--full:not([hidden]) {
+        animation: none;
+    }
 }
 
 .note-entry--standalone {

@@ -29,7 +29,16 @@
       {{ partial "note_entry.html" (dict "page" .) }}
       {{- end }}
     </div>
+    {{- if $paginator.HasNext }}
+    <div class="notes-load-more">
+      <a class="btn btn--secondary notes-load-more__button" href="{{ $paginator.Next.URL }}" data-notes-load-more>
+        {{ i18n "load_more" | default "Load more notes" }}
+      </a>
+    </div>
+    <noscript>{{ partial "posts_pagination.html" (dict "paginator" $paginator) }}</noscript>
+    {{- else }}
     {{- partial "posts_pagination.html" (dict "paginator" $paginator) }}
+    {{- end }}
     {{- else }}
     <p class="notes-empty">{{ i18n "notes_empty" | default "No notes yet." }}</p>
     {{- end }}
