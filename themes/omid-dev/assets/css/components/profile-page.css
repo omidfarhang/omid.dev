@@ -5,7 +5,7 @@
     --profile-hero-ink: var(--theme);
     display: grid;
     gap: var(--space-6);
-    margin-block: var(--space-4) var(--space-12);
+    margin-block: 0 var(--space-12);
 }
 
 .dark .profile-page {

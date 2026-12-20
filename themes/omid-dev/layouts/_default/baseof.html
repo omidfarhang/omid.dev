@@ -20,7 +20,7 @@
 " id="top">
     <a class="skip-link" href="#main-content">{{ i18n "skip_to_content" | default "Skip to content" }}</a>
     {{- partialCached "header.html" . .Page -}}
-    <main class="main{{ if .IsHome }} main--home{{ end }}" id="main-content" tabindex="-1">
+    <main class="main{{ if .IsHome }} main--home{{ end }}{{ if and (eq .Kind "page") (eq .Section "posts") }} main--article{{ end }}" id="main-content" tabindex="-1">
         {{- block "main" . }}{{ end }}
     </main>
     {{/* RelPermalink in the cache key: footer embeds page-specific lang_switch links */}}

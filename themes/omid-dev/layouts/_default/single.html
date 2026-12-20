@@ -1,11 +1,14 @@
 {{- define "main" }}
 
 {{ partial "pagefind_meta.html" . }}
-<article class="post-single article-page page-shell">
+<article class="post-single article-page article-page--redesign">
   <header class="post-header article-hero page-hero">
     {{ partial "breadcrumbs.html" . }}
     <div class="article-hero-inner layout-split layout-split--hero page-hero-inner">
       <div class="article-hero-copy page-hero-copy">
+        {{- with .CurrentSection -}}
+        <p class="article-eyebrow"><span></span>{{ .Title }}</p>
+        {{- end -}}
         <h1 class="post-title entry-hint-parent">
           {{ .Title }}
           {{- if .Draft }}
@@ -18,9 +21,12 @@
           {{- end }}
         </h1>
         {{- if .Description }}
-        <div class="post-description page-hero-lead">
+        <p class="post-description article-hero__description">
           {{ .Description }}
-        </div>
+        </p>
+        {{- end }}
+        {{- if eq .Section "posts" }}
+          {{- partial "article_reading_paths.html" . }}
         {{- end }}
         {{- if not (.Param "hideMeta") }}
         <div class="post-meta article-meta">
@@ -33,30 +39,50 @@
     </div>
   </header>
 
-  <div class="article-body">
-    {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
-    {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+  <div class="article-layout">
+    {{- $series := "" -}}
+    {{- if .Params.series.id -}}
+      {{- $showIntro := true -}}
+      {{- with .Params.seriesNav -}}
+        {{- if isset . "intro" -}}{{- $showIntro = .intro -}}{{- end -}}
+      {{- end -}}
+      {{- if $showIntro -}}
+        {{- $series = partial "series_nav.html" (dict "Page" . "Placement" "intro") -}}
+      {{- end -}}
+    {{- end -}}
     {{- $showToc := .Param "ShowToc" -}}
 
-    {{- if $showToc -}}
-    <div class="article-body-layout">
-      {{- partial "toc.html" . }}
-      <div class="article-body-main">
-    {{- end }}
+    <div class="article-layout__grid{{ if $showToc }} article-layout__grid--toc{{ end }}">
+      <div class="article-main">
+        {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+        {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+        {{- if strings.TrimSpace $series -}}
+        <div class="article-context">
+          {{- $series -}}
+        </div>
+        {{- end -}}
+        {{- if .Content }}
+        <div class="post-content" data-pagefind-body>
+          {{- if not (.Param "disableAnchoredHeadings") }}
+          {{- partial "anchored_headings.html" .Content -}}
+          {{- else }}{{ .Content }}{{ end }}
+        </div>
+        {{- end }}
 
-    {{- if .Content }}
-    <div class="post-content" data-pagefind-body>
-      {{- if not (.Param "disableAnchoredHeadings") }}
-      {{- partial "anchored_headings.html" .Content -}}
-      {{- else }}{{ .Content }}{{ end }}
-    </div>
-    {{- end }}
-
-    <footer class="post-footer">
+        <footer class="post-footer">
       {{- partial "post_note_link.html" . }}
-      {{- if (.Param "comments") }}
-      {{- partial "webmentions.html" . }}
+      {{- if .Params.series.id }}
+      {{- $showFooter := true -}}
+      {{- with .Params.seriesNav -}}
+        {{- if isset . "footer" -}}{{- $showFooter = .footer -}}{{- end -}}
+      {{- end -}}
+      {{- if $showFooter -}}
+      {{- partial "series_nav.html" (dict "Page" . "Placement" "footer" "Mode" (.Params.seriesNav.mode | default "list")) -}}
+      {{- end -}}
       {{- end }}
+      {{- if .Params.seeAlso -}}
+      {{- partial "see_also.html" . -}}
+      {{- end -}}
       <div class="post-footer-top">
         {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
         <ul class="post-tags">
@@ -69,13 +95,22 @@
       {{- if (.Param "ShowPostNavLinks") }}
       {{- partial "post_nav_links.html" . }}
       {{- end }}
-    </footer>
 
-    {{- partial "related.html" . }}
+          {{- partial "related.html" . }}
+
+          {{- if (.Param "comments") }}
+          {{- partial "webmentions.html" . }}
+          {{- end }}
+        </footer>
+      </div>
+      {{- if $showToc -}}
+      <aside class="article-sidebar">
+        {{ partial "toc.html" . }}
+      </aside>
+      {{- end -}}
+    </div>{{/* .article-layout__grid */}}
 
     {{- if $showToc -}}
-      </div>{{/* .article-body-main */}}
-    </div>{{/* .article-body-layout */}}
     {{- $tocJs := resources.Get "js/toc-scrollspy.js" | js.Build | resources.Minify -}}
     {{- if not site.Params.assets.disableFingerprinting -}}
     {{- $tocJs = $tocJs | fingerprint -}}
@@ -86,5 +121,9 @@
     {{- end }}
   </div>
 </article>
+
+{{- if .Param "relatedNote" }}
+{{- partial "note_scripts.html" . }}
+{{- end }}
 
 {{- end }}{{/* end main */}}
