@@ -392,47 +392,6 @@ a.note-entry-date:hover {
     margin-bottom: 1rem;
 }
 
-.note-neighbor-nav {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--space-3);
-    margin-top: var(--space-6);
-}
-
-.note-neighbor {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    min-width: 0;
-    padding: var(--space-3) var(--space-4);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    color: var(--primary);
-    text-decoration: none;
-    background: var(--theme);
-}
-
-.note-neighbor:hover {
-    border-color: var(--accent-border);
-    color: var(--accent);
-}
-
-.note-neighbor strong {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-.note-neighbor--next {
-    text-align: end;
-}
-
-.note-neighbor-label {
-    color: var(--secondary);
-    font-size: var(--text-ui-xs);
-    font-weight: var(--font-semibold);
-}
-
 .note-single {
     padding-block: var(--space-7) var(--space-10);
 }
@@ -482,13 +441,5 @@ a.note-entry-date:hover {
 
     .note-entry-body {
         font-size: var(--text-input);
-    }
-
-    .note-neighbor-nav {
-        grid-template-columns: 1fr;
-    }
-
-    .note-neighbor--next {
-        text-align: start;
     }
 }

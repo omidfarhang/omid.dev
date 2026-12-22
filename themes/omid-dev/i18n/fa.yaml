@@ -4,12 +4,6 @@
 - id: next_page
   translation: "صفحه بعدی"
 
-- id: previous_note
-  translation: "یادداشت قبلی"
-
-- id: next_note
-  translation: "یادداشت بعدی"
-
 - id: back_to_notes
   translation: "بازگشت به یادداشت‌ها"
 

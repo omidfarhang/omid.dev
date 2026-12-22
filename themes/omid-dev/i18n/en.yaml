@@ -4,12 +4,6 @@
 - id: next_page
   translation: "Next"
 
-- id: previous_note
-  translation: "Previous note"
-
-- id: next_note
-  translation: "Next note"
-
 - id: back_to_notes
   translation: "Back to notes"
 

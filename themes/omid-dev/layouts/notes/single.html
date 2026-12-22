@@ -13,21 +13,6 @@
 
   {{ partial "note_entry.html" (dict "page" . "standalone" true) }}
 
-  <nav class="note-neighbor-nav" aria-label="{{ i18n "notes" | default "Notes" }}">
-    {{- with .PrevInSection }}
-    <a class="note-neighbor note-neighbor--prev" href="{{ .RelPermalink }}">
-      <span class="note-neighbor-label">{{ i18n "previous_note" | default "Previous note" }}</span>
-      <strong>{{ partial "note_display_title.html" . }}</strong>
-    </a>
-    {{- end }}
-    {{- with .NextInSection }}
-    <a class="note-neighbor note-neighbor--next" href="{{ .RelPermalink }}">
-      <span class="note-neighbor-label">{{ i18n "next_note" | default "Next note" }}</span>
-      <strong>{{ partial "note_display_title.html" . }}</strong>
-    </a>
-    {{- end }}
-  </nav>
-
   {{ partial "webmentions.html" . }}
 
   <p class="note-back note-back--after-discussion">
