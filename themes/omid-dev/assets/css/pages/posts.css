@@ -883,13 +883,24 @@
     }
 
     .posts-home__filters {
-        align-items: flex-start;
-        flex-direction: column;
         padding: var(--space-4);
     }
 
     .posts-home__filters-label {
-        margin-inline: var(--space-1);
+        flex-basis: 100%;
+        margin-inline: 0;
+    }
+
+    .posts-home__filters .chip {
+        min-block-size: 44px;
+        max-inline-size: 100%;
+        padding-inline: var(--space-3);
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .posts-home__filters .chip[data-category]::before {
+        flex-shrink: 0;
     }
 
     .posts-home__layout {
