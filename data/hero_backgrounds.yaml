@@ -8,6 +8,7 @@ categories:
   cozy-corner: coffee
 
 pages:
+  /posts: open-book
   /about-me: profile-card
   /now: calendar
   /uses: workbench

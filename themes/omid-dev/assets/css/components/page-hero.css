@@ -64,6 +64,10 @@
     --hero-pattern-art: url("../../images/hero-patterns/correspondence.svg");
 }
 
+[data-hero-pattern="open-book"] {
+    --hero-pattern-art: url("../../images/hero-patterns/open-book.svg");
+}
+
 :is(
     [data-hero-pattern="code"],
     [data-hero-pattern="heartbeat"],
@@ -72,7 +76,8 @@
     [data-hero-pattern="profile-card"],
     [data-hero-pattern="calendar"],
     [data-hero-pattern="workbench"],
-    [data-hero-pattern="correspondence"]
+    [data-hero-pattern="correspondence"],
+    [data-hero-pattern="open-book"]
 ) {
     background-image: linear-gradient(var(--hero-pattern-fade), var(--hero-pattern-surface, var(--theme)) 8%, transparent),
         var(--hero-pattern-art);
