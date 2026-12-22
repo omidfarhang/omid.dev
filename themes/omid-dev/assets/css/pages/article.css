@@ -159,7 +159,8 @@
     display: none;
 }
 
-.article-page--redesign .article-hero .article-meta .dropdown__trigger {
+.article-page--redesign .article-hero .article-meta .dropdown__trigger,
+.article-page--redesign .article-hero .article-meta .share-native-quick {
     min-block-size: 40px;
     padding-inline: var(--space-3);
     border: 1px solid var(--article-hero-border);
