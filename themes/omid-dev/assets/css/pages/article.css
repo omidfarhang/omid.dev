@@ -19,6 +19,8 @@
 .article-page--redesign .article-hero.page-hero {
     --article-hero-bg: var(--primary);
     --article-hero-ink: var(--theme);
+    --hero-pattern-ink: var(--article-hero-ink);
+    --hero-pattern-surface: var(--article-hero-bg);
     --article-hero-muted: color-mix(in srgb, var(--article-hero-ink) 78%, var(--article-hero-bg));
     --article-hero-border: color-mix(in srgb, var(--article-hero-ink) 28%, var(--article-hero-bg));
     width: min(calc(100% - 2 * var(--space-10)), var(--main-width));
@@ -26,7 +28,7 @@
     margin: 0 auto;
     padding: var(--space-hero-y) var(--space-10) var(--space-9);
     color: var(--article-hero-ink);
-    background: var(--article-hero-bg);
+    background-color: var(--article-hero-bg);
     border: 1px solid var(--article-hero-border);
     border-radius: var(--radius-xl);
 }

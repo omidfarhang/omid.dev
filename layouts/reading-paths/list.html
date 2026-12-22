@@ -6,7 +6,7 @@
   {{- $groups = merge $groups (dict $group ($paths | append .)) -}}
 {{- end -}}
 <article class="profile-page" aria-labelledby="path-catalog-title">
-  <header class="profile-page-header">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <h1 class="profile-page-title" id="path-catalog-title">{{ .Title }}</h1>
     <p class="profile-page-lead">{{ .Description }}</p>

@@ -2,7 +2,7 @@
 
 {{ partial "pagefind_meta.html" . }}
 <article class="profile-page" aria-labelledby="uses-title" data-pagefind-body>
-  <header class="profile-page-header">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <h1 class="profile-page-title" id="uses-title">{{ .Title }}</h1>
     <p class="profile-page-lead">{{ .Summary }}</p>

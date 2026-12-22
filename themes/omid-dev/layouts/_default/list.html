@@ -10,7 +10,7 @@
 
 <div class="{{ if $isTerm }}profile-page directory-page{{ else }}posts-list-content{{ end }}">
 {{- if not .IsHome | and .Title }}
-<header class="{{ if $isTerm }}profile-page-header{{ else }}page-hero--contained panel--hero-gradient page-hero--section{{ end }}">
+<header class="{{ if $isTerm }}profile-page-header{{ else }}page-hero--contained panel--hero-gradient page-hero--section{{ end }}" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}">
   {{- partial "breadcrumbs.html" . }}
   <div{{ if not $isTerm }} class="page-hero-inner"{{ end }}>
     <h1 class="{{ if $isTerm }}profile-page-title{{ else }}post-title{{ end }}">

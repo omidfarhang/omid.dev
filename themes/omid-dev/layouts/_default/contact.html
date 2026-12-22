@@ -2,7 +2,7 @@
 {{- $footer := site.Params.footer }}
 {{ partial "pagefind_meta.html" . }}
 <article class="profile-page" aria-labelledby="contact-title" data-pagefind-body>
-  <header class="profile-page-header contact-header">
+  <header class="profile-page-header contact-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <h1 class="profile-page-title" id="contact-title">{{ .Title }}</h1>
     <p class="contact-intro">{{ .Description }}</p>

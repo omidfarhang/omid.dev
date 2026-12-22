@@ -310,7 +310,7 @@ img.in-text {
 .article-hero.page-hero {
     padding: var(--space-hero-y) var(--space-10) var(--space-9);
     margin: 0;
-    background: var(--quaternary);
+    background-color: var(--quaternary);
     border-block-end-color: var(--accent-border-soft);
     border-start-start-radius: var(--radius-xl);
     border-start-end-radius: var(--radius-xl);

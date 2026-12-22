@@ -63,7 +63,7 @@
 
 {{ partial "pagefind_meta.html" . }}
 <article class="profile-page resume-page" aria-labelledby="resume-title" data-pagefind-body>
-  <header class="profile-page-header resume-header">
+  <header class="profile-page-header resume-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
     <div>
       <p class="section-eyebrow">{{ .Title }}</p>
       <h1 class="profile-page-title" id="resume-title">{{ $resume.name }}</h1>

@@ -13,7 +13,7 @@
 {{- $catOrder := slice "techblog" "electronics" "health" "cozy-corner" -}}
 
 <div class="profile-page directory-page series-index-page">
-  <header class="profile-page-header">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <h1 class="profile-page-title">{{ .Title }}</h1>
     {{- with .Description }}

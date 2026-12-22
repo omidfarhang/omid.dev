@@ -14,7 +14,7 @@
 
 {{ partial "pagefind_meta.html" . }}
 <article class="post-single article-page page-shell tool-page">
-  <header class="post-header article-hero page-hero tool-hero">
+  <header class="post-header article-hero page-hero tool-hero" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
     <nav class="breadcrumbs" aria-label="breadcrumbs">
       <ol itemscope itemtype="https://schema.org/BreadcrumbList">
         <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">

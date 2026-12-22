@@ -13,7 +13,7 @@
 {{- $end := add (sub $start 1) $paginator.NumberOfElements -}}
 
 <div class="profile-page directory-page archive-directory">
-  <header class="profile-page-header">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
     {{- partial "archive_breadcrumbs.html" . -}}
     <h1 class="profile-page-title">{{ time.Format "January 2006" $monthDate }}</h1>
   </header>

@@ -13,7 +13,7 @@
 {{- end -}}
 
 <div class="profile-page directory-page terms-index-page">
-  <header class="profile-page-header">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}">
     <div>
       <h1 class="profile-page-title">
         {{ .Title }}

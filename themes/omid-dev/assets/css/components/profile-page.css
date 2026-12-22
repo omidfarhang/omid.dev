@@ -18,7 +18,7 @@
     padding: var(--profile-inset);
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
-    background: var(--theme);
+    background-color: var(--theme);
 }
 
 .profile-page-header {

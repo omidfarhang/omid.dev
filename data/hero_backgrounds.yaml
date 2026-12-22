@@ -1,0 +1,14 @@
+defaults:
+  article: dots
+
+categories:
+  techblog: code
+  health: heartbeat
+  electronics: circuitry
+  cozy-corner: coffee
+
+pages:
+  /about-me: profile-card
+  /now: calendar
+  /uses: workbench
+  /contact-me: correspondence

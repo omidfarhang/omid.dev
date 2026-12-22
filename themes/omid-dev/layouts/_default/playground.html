@@ -10,7 +10,7 @@
 {{- $repo := site.Params.playground.repoUrl | default "https://github.com/omidfarhang/example-projects" -}}
 
 <div class="profile-page directory-page">
-  <header class="profile-page-header" aria-labelledby="playground-title">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}" aria-labelledby="playground-title">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <div class="playground-hero__inner">
       <div class="playground-hero__copy">

@@ -7,6 +7,78 @@
     border-bottom: 1px solid var(--border);
 }
 
+[data-hero-pattern] {
+    --hero-pattern-ink: var(--primary);
+    --hero-pattern-mark: color-mix(in srgb, var(--hero-pattern-ink) 16%, transparent);
+    --hero-pattern-fade: to right;
+}
+
+[data-hero-pattern]:dir(rtl) {
+    --hero-pattern-fade: to left;
+}
+
+[data-hero-pattern="dots"] {
+    background-image: radial-gradient(circle, var(--hero-pattern-mark) 0.8px, transparent 1.2px);
+    background-size: var(--space-4) var(--space-4);
+}
+
+[data-hero-pattern="grid"] {
+    background-image: linear-gradient(var(--hero-pattern-mark) 1px, transparent 1px),
+        linear-gradient(90deg, var(--hero-pattern-mark) 1px, transparent 1px);
+    background-size: var(--space-7) var(--space-7);
+}
+
+[data-hero-pattern="diagonal"] {
+    background-image: repeating-linear-gradient(135deg, var(--hero-pattern-mark) 0 1px, transparent 1px var(--space-3));
+}
+
+[data-hero-pattern="code"] {
+    --hero-pattern-art: url("../../images/hero-patterns/code.svg");
+}
+
+[data-hero-pattern="heartbeat"] {
+    --hero-pattern-art: url("../../images/hero-patterns/heartbeat.svg");
+}
+
+[data-hero-pattern="circuitry"] {
+    --hero-pattern-art: url("../../images/hero-patterns/circuitry.svg");
+}
+
+[data-hero-pattern="coffee"] {
+    --hero-pattern-art: url("../../images/hero-patterns/coffee.svg");
+}
+
+[data-hero-pattern="profile-card"] {
+    --hero-pattern-art: url("../../images/hero-patterns/profile-card.svg");
+}
+
+[data-hero-pattern="calendar"] {
+    --hero-pattern-art: url("../../images/hero-patterns/calendar.svg");
+}
+
+[data-hero-pattern="workbench"] {
+    --hero-pattern-art: url("../../images/hero-patterns/workbench.svg");
+}
+
+[data-hero-pattern="correspondence"] {
+    --hero-pattern-art: url("../../images/hero-patterns/correspondence.svg");
+}
+
+:is(
+    [data-hero-pattern="code"],
+    [data-hero-pattern="heartbeat"],
+    [data-hero-pattern="circuitry"],
+    [data-hero-pattern="coffee"],
+    [data-hero-pattern="profile-card"],
+    [data-hero-pattern="calendar"],
+    [data-hero-pattern="workbench"],
+    [data-hero-pattern="correspondence"]
+) {
+    background-image: linear-gradient(var(--hero-pattern-fade), var(--hero-pattern-surface, var(--theme)) 8%, transparent),
+        var(--hero-pattern-art);
+    background-size: 100% 100%, 12rem auto;
+}
+
 .page-hero .breadcrumbs {
     margin-bottom: var(--space-5);
 }

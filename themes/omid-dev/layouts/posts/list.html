@@ -35,7 +35,7 @@
 {{- end }}
 
 <div class="posts-home">
-  <header class="posts-home__hero profile-page-header"{{ with $sectionSlug }} data-category="{{ . }}"{{ end }}>
+  <header class="posts-home__hero profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}"{{ with $sectionSlug }} data-category="{{ . }}"{{ end }}>
     <div class="posts-home__hero-copy">
       {{- if not $isPostsRoot }}{{ partial "breadcrumbs.html" . }}{{ end }}
       <p class="section-eyebrow posts-home__eyebrow">{{ if $isPostsRoot }}{{ i18n "all_posts" }}{{ else }}{{ i18n "posts" }}{{ end }}</p>

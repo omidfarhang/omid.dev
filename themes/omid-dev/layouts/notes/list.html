@@ -1,7 +1,7 @@
 {{- define "main" }}
 
 <div class="profile-page directory-page notes-list-content">
-  <header class="profile-page-header" aria-labelledby="notes-title">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "listing") }}" aria-labelledby="notes-title">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <h1 class="profile-page-title" id="notes-title">
       {{ .Title }}

@@ -11,7 +11,8 @@
     --home-hero-inset: clamp(var(--space-5), 4vw, var(--space-12));
     --text-warp-background: var(--home-hero-surface);
     --highlight: rgba(255, 214, 10, 0.32);
-    background: var(--home-hero-surface);
+    --hero-pattern-ink: var(--home-hero-ink);
+    background-color: var(--home-hero-surface);
     color: var(--home-hero-ink);
 }
 

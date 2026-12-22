@@ -1,0 +1,7 @@
+{{- $config := hugo.Data.hero_backgrounds -}}
+{{- $pattern := index ($config.defaults | default dict) .Surface | default "plain" -}}
+{{- with partial "post_category.html" .Page -}}
+  {{- $pattern = index ($config.categories | default dict) . | default $pattern -}}
+{{- end -}}
+{{- $pattern = index ($config.pages | default dict) (.Page.Path | default "/") | default $pattern -}}
+{{- return $pattern -}}

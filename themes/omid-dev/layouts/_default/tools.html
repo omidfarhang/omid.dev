@@ -5,7 +5,7 @@
 {{- $repo := "https://github.com/omidfarhang/omid.dev" -}}
 
 <div class="profile-page directory-page">
-  <header class="profile-page-header" aria-labelledby="tools-title">
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}" aria-labelledby="tools-title">
     <p class="section-eyebrow">{{ site.Title }}</p>
     <div class="tools-hero__inner">
       <div class="tools-hero__copy">

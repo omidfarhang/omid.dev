@@ -1,6 +1,6 @@
 {{- $home := index hugo.Data .Language.Lang "home" }}
 {{- with site.Params.profileMode }}
-<section class="home-hero" aria-labelledby="home-title">
+<section class="home-hero" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "home") }}" aria-labelledby="home-title">
     <div class="home-hero-grid">
         <div class="home-hero-statement">
             <div class="home-hero-tagline-warp" data-text-warp>

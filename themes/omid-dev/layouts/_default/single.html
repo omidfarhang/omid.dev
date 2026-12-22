@@ -2,7 +2,7 @@
 
 {{ partial "pagefind_meta.html" . }}
 <article class="post-single article-page article-page--redesign">
-  <header class="post-header article-hero page-hero">
+  <header class="post-header article-hero page-hero" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "article") }}">
     {{ partial "breadcrumbs.html" . }}
     <div class="article-hero-inner layout-split layout-split--hero page-hero-inner">
       <div class="article-hero-copy page-hero-copy">
