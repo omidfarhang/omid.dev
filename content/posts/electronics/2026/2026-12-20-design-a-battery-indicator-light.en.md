@@ -197,6 +197,24 @@ Imagine the sensor board spends 90% of the time drawing 1 mA and the other 10% d
 
 A linear regulator dropping 5 V to 3.3 V at 21 mA dissipates about 36 mW from the load current alone. Scale the load to 210 mA and that becomes about 357 mW. The same circuit drawing now poses a different thermal question. Check the package and board layout against the thermal data. If losing this power is unacceptable, consider a switching converter and follow its reference layout closely. A breadboard full of long jumpers is a poor place to reproduce a fast switching power stage.
 
+### Choosing the two resistors on the sensor board
+
+What made [those two 472 parts](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in) a reasonable choice? Each 4.7 kΩ pull-up has two jobs. It must let the sensor pull its line low without drawing too much current. When the sensor lets go, the resistor must charge the line quickly enough for the next bit.
+
+Suppose our 3.3 V board uses standard-mode I²C. Allow 100 pF per line for the devices, tracks and cable together. Assume each device can pull its line down to 0.4 V or less at 3 mA. These are inputs to the example. Check the actual devices before reusing the numbers.
+
+**At the low end**, the smallest acceptable resistance is (3.3 − 0.4) V ÷ 0.003 A, about 967 Ω. With 4.7 kΩ, even a line pulled all the way to zero draws only about 0.70 mA. The resistor dissipates at most about 3.3² ÷ 4,700 = 2.3 mW at nominal values. Now you've got a figure to compare with the chip resistor's rating at the intended temperature.
+
+**At the high end**, use the same charging curve as the filter. The time to go from 30% to 70% of the supply is about 0.847 × R × C. With 4.7 kΩ and 100 pF that's about 398 ns. It fits the 1,000 ns standard-mode limit, but exceeds the 300 ns fast-mode limit. [TI's pull-up calculation note](https://www.ti.com/lit/an/slva689/slva689.pdf) derives both boundaries.
+
+Try a 2.2 kΩ part on paper. Expect about 186 ns and at most 1.5 mA per low line. Before changing the board, check the controller. Does it already have 4.7 kΩ pull-ups to the same rail? Two sets in parallel give 2.35 kΩ, so you might already have the faster rise time. Include all the modules and check tolerances before ordering anything.
+
+### Choose a board you can assemble
+
+For the first layout, put a 1206 and an 0603 footprint side by side on a printout. Lay the actual parts over them. Check the copper against the manufacturer's recommended pad pattern. The board outline may have room for both sizes. Your tweezers also need room beside the connector once it's installed.
+
+For a sensor that comes only in a package with contacts hidden underneath, consider fitting the whole breakout to headers. You'll be able to unplug it while checking the rest of the circuit. If you choose the bare chip, budget for assembly and inspection before shrinking the board. Preserve an accessible point on each signal near the sensor, as well as at the connector. In [the last lesson](/2026/12/24/diagnose-a-dark-led/#the-sensor-that-never-answers) those two points let you check the track between them.
+
 ## Turn the prototype into a board
 
 Before ordering a printed circuit board (PCB), draw the schematic and assign each part a footprint, the physical pattern of holes and pads. Print at actual size. Check the switch spacing, battery connector orientation and LED polarity against real parts. Label P, A, B and 0 V as accessible test points. Run electrical and layout rule checks, then compare the routed connections with the four-node table. A rule checker can't know that you want the LED facing the front panel.

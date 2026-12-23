@@ -76,7 +76,42 @@ Orange, orange, red gives 33 followed by two zeros, or 3,300 Ω. Brown, black, o
 
 If the bands are crowded, faded or hard to distinguish, measure the loose part. A resistor reading 3.28 kΩ belongs in the 3.3 kΩ bag, assuming the marked tolerance includes that value. A resistor reading 330 Ω belongs somewhere else. One missing zero could increase the current in an LED branch by roughly a factor of ten.
 
-On a small board you may see **472** printed on a surface-mount resistor. In this common code, 47 followed by two zeros gives 4,700 Ω. **4R7** means 4.7 Ω. Other marking systems exist, and the smallest packages may be blank. Keep the packaging. A meter can't tell you the original value of a burned-open resistor.
+### One resistance, three different faces
+
+Take a 4.7 kΩ resistor out of the parts box. Set it beside the two tiny rectangles marked **472** on our [sensor board](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in). If you were sorting by appearance, you'd put them in different drawers. Now read the values.
+
+~~~text
+Axial, four bands     yellow   violet   red    gold
+                      4        7        ×100   ±5%
+
+Chip, three digits    [ 47 | 2 ]        47 × 100 Ω
+Chip, four digits     [ 470 | 1 ]      470 × 10 Ω
+~~~
+
+All three give 4,700 Ω. The bars in the drawing show where to split the printed number. On the chip itself you'll see **472** or **4701**. In both numeric schemes the last digit tells you the power of ten. That makes **470** a particularly good test of your reading: 47 × 1 is **47 Ω**. If you fitted that part in place of 472, you'd have one hundredth of the intended resistance.
+
+Some precision resistors have a sixth band. Read the first five as before, then check what the manufacturer assigns to the last one. In the [Vishay color code chart](https://www.vishay.com/docs/20143/colorcod.pdf), a brown sixth band denotes a temperature coefficient of 100 parts per million per degree. At that limit, a 1 kΩ resistor changing temperature by 30 °C could shift by about 3 Ω. Its tolerance describes how close it starts to the stated value. The extra band describes how it may move as it warms.
+
+### When there's a letter in the code
+
+The R in **4R7** stands where you'd put a decimal point: 4.7 Ω. **R100** gives 0.100 Ω. You might find the latter in the path carrying current to a load. The resistance of ordinary meter leads can be large enough to swamp that reading. A part marked **0** or **000** is often an intentional link. Look at the schematic before deciding you've found a short.
+
+Now try **01C**. There's no sensible way to append C zeros. In the EIA-96 system the first two characters are an **index**. Look up 01 in the [Bourns marking table, page 3](https://www.bourns.com/pdfs/CRP0603.pdf#page=3) to get 100. In the multiplier key, C means ×100. The answer is 10,000 Ω. For practice, look up **18B** before reading on.
+
+Index 18 gives 150 and B multiplies by ten. That gives 1.5 kΩ, the same value as the lamp resistor. The code alone doesn't establish the power rating. Check the marking scheme for the actual series, especially if the part has a logo, a short letter code or no marking.
+
+### What fits between the pads?
+
+A through-hole resistor normally gives you some freedom to bend its leads. A chip resistor has metal terminations at the ends of its body. Both must overlap the copper pads. The four digits on a supplier's **package** line answer a different question from four digits printed on the part.
+
+| Imperial package | Metric name | Approximate body size |
+|---|---|---|
+| 1206 | 3216 | 3.2 × 1.6 mm |
+| 0805 | 2012 | 2.0 × 1.25 mm |
+| 0603 | 1608 | 1.6 × 0.8 mm |
+| 0402 | 1005 | 1.0 × 0.5 mm |
+
+A listing that says **0603 metric** can mean a body only 0.6 × 0.3 mm. Open the dimension drawing before choosing a footprint. Two resistors that fit the same pads can have different permitted power, working voltage and pulse ratings. [Part 6](/2026/12/20/design-a-battery-indicator-light/#choosing-the-two-resistors-on-the-sensor-board) shows how to check what the board actually asks of them.
 
 ### What the coating hides
 
@@ -142,6 +177,12 @@ A **timing capacitor** charges through a known resistance. A later circuit can a
 Ceramic labels such as C0G and X7R describe different dielectric behavior. A small C0G part is useful where stability matters. A high-capacitance X7R part can fit a surprising amount of capacitance into a small package, but check the manufacturer's curve at the actual operating voltage. A nominal 10 µF part measured with little or no DC applied may deliver much less in service.
 
 A practical replacement example: an original 100 µF, 10 V aluminum electrolytic sits on a 5 V rail. A 100 µF, 16 V part of the same general type is a candidate. Check the diameter, height, temperature rating, permitted ripple current and impedance at the relevant frequency. Some regulators rely on a specified range of capacitor resistance for stability. The lowest available ESR isn't automatically best.
+
+### The little tan part beside the chip
+
+A multilayer ceramic capacitor (MLCC) often has two metal ends and no lettering. Hold two different values from the same package family side by side and you may see no difference. The printed **C1** beside one on a board is its name on the drawing. It doesn't tell you its capacitance.
+
+On our sensor board, one end of C1 goes to the chip's supply pin and the other goes to return. That suggests local decoupling. The parts list specifies 100 nF. Without that list, the connections would give you a good idea of its job and very little evidence for the exact value. Measuring across it while it's installed may include every other capacitor on the same rail.
 
 ### Lab: watch a capacitor charge
 
@@ -260,6 +301,12 @@ A MOSFET gate can retain charge after a wire is removed. Give it a resistor to t
 An integrated circuit (IC) combines devices in one package. A regulator IC, for example, tries to hold an output voltage steady. Check its input range, required input-to-output margin, heat dissipation and specified capacitors. Two three-legged packages can put the input on different legs.
 
 A connector adds two possibilities a drawing rarely emphasizes: reversed pin order and poor contact. A fuse opens a circuit under specified overcurrent conditions. Match its current, voltage, speed and breaking capacity to the original specification. Never bridge it. A blown fuse is a reason to find the cause.
+
+### Three leads and a two-letter mystery
+
+A small black SOT-23 package with three leads might contain a transistor, a pair of diodes or a regulator. Start with the letter printed **beside** it on the board. Then follow the copper. Does one pin connect through a resistor to a control signal, another to a load and the third to return? A transistor switch is a plausible candidate.
+
+Photograph the top mark under light coming from the side. Keep any logo and pin-one mark in the picture. Search the manufacturer's marking information, then compare the proposed pinout with all three connections. A matching abbreviation on a different package is weak evidence. On tiny LEDs and diodes, check the maker's polarity drawing too. A dot on an IC can locate pin one; a stripe on a diode often identifies a cathode. Neither convention tells you which end of an unfamiliar surface-mount LED is positive.
 
 ### A regulator is part of a circuit
 

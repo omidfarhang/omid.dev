@@ -105,6 +105,12 @@ The first review below covers the core lesson in each chapter.
 | 6 | Checked resistor tolerance at maximum supply with zero assumed LED drop. Separated calculated margin from observed brightness. | Visibility at the low endpoint needs a physical test. |
 | 7 | Checked three fault paths against the node map. Added a floating-node caveat and distinguished repeatability from proof of long-term reliability. | The cases are teaching examples, not reported repairs. |
 
+## Companion example: a 3.3 V sensor breakout
+
+Introduce the board and carrier tape in 1, identify its 472 resistors and unmarked ceramic in 2, trace it in 3, capture a request in 4, practice the same resistor value on separate scrap in 5, size the pull-ups in 6 and isolate a broken data track in 7. No extra purchase is required.
+
+Use J3 pins 1–4 for 3V3, SDA, SCL and GND. R5 and R6 pull SDA and SCL up to 3.3 V; C1 is a 100 nF bypass at U3. This is a separate paper example, never powered by the lamp pack. The 100 pF bus estimate is per signal, unrelated to C1. The repair case uses illustrative observations.
+
 ## Shared knowledge and boundaries
 
 Use three series alkaline AA cells (nominal 4.5 V), S1, R1 (1.5 kΩ, ±5%, ¼ W) and D1 (WP7113LID). P is pack positive; A follows S1; B joins resistor to LED anode; 0 V is pack negative. A node is a connected conductor group. A drop is a difference between two named points; current flows through a branch. An open interrupts a path; a short joins points through unintended low resistance. Reserve “earth” for protective earth. Use V, mA, Ω and mW consistently.

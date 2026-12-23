@@ -204,6 +204,42 @@ The gain row specifies a collector current and a collector-emitter voltage. That
 
 For example, the saturation test at 10 mA collector current and 1 mA base current uses a ratio of ten. That ratio is chosen by the tester. It doesn't say that every sample has a gain of ten. Nor does a test at 10 mA prove the same on-voltage at a much higher load. Write the operating conditions beside any number you intend to reuse.
 
+## Read a sensor board from the connector in
+
+Pick up the thread from the button circuit. You saw one resistor keeping KEY high until a contact pulled it low. Now look at the two [472 resistors](/2026/12/06/electronic-components-in-context/#one-resistance-three-different-faces) beside the sensor chip. Why would a board with no buttons need two of them?
+
+Here's the complete connection list for our simplified breakout. It's a separate drawing from the lamp. J3 is the four-pin header and U3 is the sensor. The numbers are for this example only.
+
+~~~text
+J3.1  3V3 ───●───────────●───────────●──── U3 supply
+             │           │           │
+          R5 4.7 kΩ   R6 4.7 kΩ   C1 100 nF
+             │           │           │
+J3.2  SDA ───●── U3 data │           │
+                         │           │
+J3.3  SCL ───────────────●─ U3 clock │
+                                     │
+J3.4  GND ───────────────────────────●──── U3 return
+~~~
+
+The board uses I²C, a way for a controller to talk to chips over two shared signal wires. SDA carries data. SCL carries the clock that tells the participants when to read a bit. In this example the devices can pull a line low or let go of it. This arrangement is called **open drain**. A resistor brings each released line back up to 3.3 V. R5 and R6 do the same job as the button's pull-up, once for each wire.
+
+Look at the board from above. J3.2 might reach R5 through a track that vanishes into a tiny plated hole, called a via, then continues underneath. The same connection may be accessible at a larger round test pad marked SDA. On the drawing, give all three points the same color. Color the clock path differently. Each color should reach just one end of one resistor.
+
+### Find an accessible point for each measurement
+
+If the chip's contacts are underneath its body, trying to probe a pin will get you nowhere. Start a little table from the drawing:
+
+| Question | Accessible points | What you can establish |
+|---|---|---|
+| Does supply reach the sensor area? | Both ends of C1 | Local supply voltage, assuming the return path is intact |
+| Does the data track reach its pull-up? | J3.2 and the signal end of R5 | Continuity with the board disconnected |
+| Is there clock activity? | J3.3 relative to J3.4 | The waveform at the connector |
+
+Now imagine a break between the R5 junction and U3. A scope at J3.2 could still show a beautiful signal from the controller. Put a pencil mark at the break. Which part of the track did the scope actually prove? [Part 7](/2026/12/24/diagnose-a-dark-led/#the-sensor-that-never-answers) follows that fault.
+
+On a real assembly, match the board revision to the schematic, the parts list (often called the BOM) and the placement drawing. The schematic tells you what joins what. The parts list tells you which component was ordered. The placement drawing shows where to find R5 when the board was too crowded to print its name.
+
 ## Trace a circuit that has more than one path
 
 The button and lamp can share a battery. To see why a working button doesn't prove a working light, draw them as two independent branches. This is a tracing exercise. Keep the earlier breadboard intact for measurement.

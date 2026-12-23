@@ -192,6 +192,16 @@ If you want to experiment beyond the light, these are useful starting quantities
 
 If you're adding just three items to the first order, pick the **100 nF ceramics, 10 µF electrolytics and 2N3904s**. You already have useful resistors. [Part 2 explains how to read the labels and check transistor pins](/2026/12/06/electronic-components-in-context/#how-to-read-the-packet). Choose power transistors, relays and regulators when you know the project's supply voltage and load current.
 
+### What if the part you want has no legs?
+
+Look at a small sensor board. You can often plug the whole board into a breadboard even though none of the little rectangles on top would fit. The board brings the chip's closely spaced connections out to larger holes. That's why it's called a **breakout board**. If you want to experiment without soldering, look for one with the header pins already fitted. A row of empty holes and a loose strip of pins in the photograph means there's still a job to do.
+
+The parts soldered directly onto copper pads are surface-mount devices (SMDs). You'll also see SMT, short for surface-mount technology. A board can use both methods: tiny surface-mounted parts for the electronics and through-hole pins for a connector that takes a little pushing and pulling.
+
+We'll follow a small four-pin sensor board through the series. It's a drawing you can work from without buying anything. Our example takes **3.3 V** and has no regulator. Keep the three-AA holder for the lamp. A header that fits the breadboard tells you nothing about which voltage the sensor can tolerate.
+
+If you're buying a real module, find the schematic for that exact revision before ordering. Can you locate the allowed supply range, the signal voltage and the pin order? A regulator may let a board accept a higher supply while the signal pins still need lower voltages. Look for a separate explanation of how those pins are protected or translated.
+
 ### Reading a catalog without ordering the wrong size
 
 A search for “10 kΩ” may turn up a reel of thousands of tiny rectangles, a bag of striped resistors and a knob with three terminals. Narrow the search to **fixed resistor**, **through-hole**, **axial** and **¼ W**. Axial means a lead comes out of each end. For the capacitors in the table, radial means the leads emerge from the same side. Check the drawing for lead spacing. A 2.54 mm pitch means neighboring hole centers are 2.54 mm apart, a common breadboard spacing.
@@ -205,6 +215,12 @@ For ordinary ceramic supply bypass capacitors, look for leaded 100 nF parts, oft
 If you want to build a button panel, order more pushbuttons, 10 kΩ resistors and short jumpers. If you're curious about delays, try another 100 µF capacitor and a 100 kΩ resistor. If your interest is audio, wait until you've picked an amplifier circuit before ordering its chip, speaker or volume control. A linear control useful on the bench may give an awkward change in perceived loudness.
 
 For a first repair, spend the spare money on test clips, magnification and a way to keep screws in order. A large bag of replacement capacitors won't tell you whether the original fault is in the cable. Wait for evidence before ordering replacements.
+
+### A tray for parts that disappear when you breathe
+
+For [the soldering exercise](/2026/12/17/soldering-and-rework/#what-changes-with-surface-mount), a strip of ten 1206 chip resistors and a matching practice board will go a long way. Ask for 4.7 kΩ parts in the **imperial** size. The larger body gives you room to hold the center while you heat one end. A stable magnifier with enough working distance for both hands, fine tweezers that meet evenly and a low-sided tray are useful before you consider a microscope.
+
+Leave the parts in their pockets on the carrier tape. Write the value, tolerance and package on the tape or its bag before cutting a strip off the reel. Peel back one pocket over the tray. Pick up the body with just enough pressure to hold it. If the part shoots out sideways, check the tweezer tips against the light before squeezing harder. Some of the parts you'll handle have no printing at all.
 
 ### Store the information with the part
 

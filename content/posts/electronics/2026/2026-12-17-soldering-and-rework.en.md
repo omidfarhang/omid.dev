@@ -165,6 +165,23 @@ Look down on the part. You want some visible copper beyond both metal ends and e
 
 After both ends have cooled, inspect from the side. A raised end is easy to miss from above. Then check resistance between distant points on the two tracks. If the pad itself hides underneath a package, think about how you would verify the connection before installing it. That's one reason [a good first PCB](/2026/12/20/design-a-battery-indicator-light/) includes accessible test points.
 
+### A practice board that can catch a bad joint
+
+A loose 4.7 kΩ chip resistor can teach you more than a whole row of finished joints if you give yourself two places to test it. Choose a 1206 practice footprint with a separate accessible hole or test point connected to each pad. Check the bare board first. Some training boards connect several footprints into a chain, so find a pair you can measure independently.
+
+~~~text
+ X ───── [pad]   gap   [pad] ───── Y
+              └─ 472 ─┘
+~~~
+
+Before soldering, verify continuity from X to its pad and Y to the other. X to Y should be open. Fit the [4.7 kΩ practice part](/2026/12/03/home-electronics-bench/#a-tray-for-parts-that-disappear-when-you-breathe). Once cool, measure from X to Y on the resistance range. A continuity beeper will usually stay silent for a good 4.7 kΩ joint pair.
+
+Suppose X to Y reads open, but touching the two metal ends directly gives 4.7 kΩ. Leave one probe at X and touch the other to the nearest metal end of the resistor. Repeat from Y. These two short measurements tell you which connection to inspect. If pressing the tip down makes the fault vanish, ease off and look again under magnification.
+
+A chip that starts to stand on one end as solder melts is sometimes called a **tombstone**. Surface tension can pull one end up when the two ends wet unevenly. Let it cool. On the next attempt use less solder on the first pad, check that both ends overlap copper and keep the body flat while the first joint sets. On a production board, compare the two pad sizes and how much copper each feeds before blaming the operator.
+
+Now imagine replacing C1 on the sensor module. A ceramic capacitor can look very much like the practice resistor, but a resistance reading across its ends won't verify 100 nF. Check the packet before fitting it, support the board so it doesn't bend, inspect both ends and check for an unintended supply short. A voltage check across C1 later confirms that the rail is present. Even a missing capacitor can pass that last test.
+
 ### Choose the removal method by what needs to survive
 
 | Situation | First choice | Reason to stop |

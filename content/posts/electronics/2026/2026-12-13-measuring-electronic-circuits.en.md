@@ -194,6 +194,22 @@ For a paper example, suppose you need to see pulses as short as 10 µs. At 100,0
 
 A protocol decoder can turn a row of edges into bytes. Save the raw capture before changing decoder settings. If two channels appear to carry nonsense, verify the clock and data assignments, voltage levels and sampling edge. A decoder reporting an error may be faithfully describing a badly configured capture.
 
+### Where to put the probe on a crowded board
+
+Return to the [3.3 V sensor drawing](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in). You can work through the readings on paper. For a real module, use its documented compatible controller and supply. Leave the lamp battery disconnected. Check instrument input limits and shared grounds, including the path through a USB-connected computer.
+
+Secure the unpowered board on an insulating support. A clip on an exposed header or a wire fitted to a test pad gives you somewhere to connect without balancing a sharp tip between adjacent pins. Attach the return first. Look from the side to make sure the hook hasn't caught the next pin too. If the only access is under a chip, use the drawing to find another point on that net.
+
+Here's a useful sequence for the first few seconds of a capture:
+
+1. Check the local supply against board return. A missing 3.3 V rail makes the signal readings hard to interpret.
+2. Look at SDA and SCL while the controller is idle. With the pull-ups present and both lines released, expect both near 3.3 V.
+3. Capture a request. A falling SDA while SCL remains high marks a start. Count nine clock pulses for the address byte and its acknowledgment. For this example the controller sends the first eight bits and releases SDA for the ninth. A responding sensor pulls SDA low during that ninth high clock period.
+
+A meter reading of 2 V on SDA during traffic could be an average of perfectly healthy lows and highs. A logic analyzer might decode the address but leave you wondering why some transfers fail. Zoom in on one rising edge with the scope. The downward edge may be steep while the upward edge curves gently as a resistor charges the wiring and input capacitance. A probe adds capacitance of its own. If attaching it makes a marginal bus fail, record that observation before changing parts.
+
+For a first measurement, use the time between 30% and 70% of the rail on the rising edge. On 3.3 V that's about 0.99 V to 2.31 V. Many scopes default to 10% and 90%. Check those settings before comparing with [the design calculation](/2026/12/20/design-a-battery-indicator-light/#choosing-the-two-resistors-on-the-sensor-board).
+
 ## Compare two capacitors fairly
 
 Take two loose, discharged capacitors of the same type and nominal value. If the LCR meter offers fixture correction, perform its open and short procedures with the actual test leads in place as the manual specifies. Keep the same frequency, test level and series or parallel equivalent model for both parts. For a small capacitor, the fixture itself can contribute an appreciable fraction of the measured capacitance.

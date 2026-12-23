@@ -174,6 +174,28 @@ Remove power before disconnecting a module. Read the interface drawing. A discon
 
 Suppose the board stops resetting when the sensor is removed. That shows an association with sensor operation. It doesn't prove a bad sensor. A healthy sensor may be the first load large enough to expose a poor battery contact. Compare its expected peak demand with the supply budget and reproduce the original condition after the repair.
 
+### The sensor that never answers
+
+Now suppose the board stays powered, but the controller reports that the sensor is missing. Follow the [four-pin breakout drawing](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in). The controller sends a request, then waits for the sensor to pull SDA low on the ninth clock. Instead, SDA stays high.
+
+Start by checking the expected address and the state of any address-select pins. Compare like with like: a seven-bit address of 0x48 appears as 0x90 on the wire for a write and 0x91 for a read, because the last bit carries the direction. A decoder that displays 0x48 may be telling you exactly the same thing as a datasheet that lists both bytes.
+
+Next, follow the signal toward the chip. Here are three observations from a paper case:
+
+| Observation | What it establishes | What it leaves open |
+|---|---|---|
+| 3.3 V across C1 during the request | The local supply rail is present | Is the sensor enabled and out of reset? |
+| A clean address at J3.2 and clock at J3.3 | The request reaches the header | Do both signals reach U3? |
+| Clock present beside U3, data absent there | The two ends of the data path disagree | Which section lost continuity? |
+
+Disconnect every source, including the controller cable, and check the board is unpowered. From J3.2 to the data end of R5 you get continuity. From there to the test point just before U3 you get an open circuit. You're following copper on the **same** side of the resistor. Measuring across R5 itself would normally give no beep even on a healthy board.
+
+Under magnification you might find a damaged track between the via and the test point. Replacing the sensor wouldn't restore that connection. If you can't reach the break or establish where the internal track runs, substitute a known-good compatible module and keep the failed one labeled for inspection.
+
+What if the data is present at both ends, but the fault appears only after adding a long cable? Try the original short cable at the same clock rate. Compare the [rise time](/2026/12/13/measuring-electronic-circuits/#where-to-put-the-probe-on-a-crowded-board) with the [pull-up calculation](/2026/12/20/design-a-battery-indicator-light/#choosing-the-two-resistors-on-the-sensor-board). A slower clock can make the symptom disappear without telling you whether the cause was extra capacitance or a missing pull-up.
+
+For the retest, ask for a known device identifier if the sensor provides one, then read a changing quantity under a repeatable condition. An acknowledgment proves that something answered at that address. A sensible changing reading gives you evidence that the intended device is doing its job.
+
 ## Case 8: the fault disappears on the bench
 
 A portable lamp works with its cover off. With the cover fitted, one corner has to be pressed before the light comes on. Don't start by reheating every joint. You'd erase several clues and risk damaging a good board.
