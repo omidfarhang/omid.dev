@@ -20,6 +20,7 @@ Tag rules for choosing and retagging facets: [`docs/tag-strategy.md`](./tag-stra
 | team-communication | 3 | Engineering Leadership |
 | observability | 2 | Systems & Linux |
 | hardware-debugging | 2 | Systems & Linux (cross-section Electronics) |
+| practical-electronics | 7 | Electronics; [beginner workshop and editorial plan](practical-electronics.md), no reading path |
 | shadow-ownership | 3 | Engineering Leadership |
 | ecosystem-blind-spot | 2 | Engineering Leadership |
 | linux-networking | 4 | Systems & Linux |
