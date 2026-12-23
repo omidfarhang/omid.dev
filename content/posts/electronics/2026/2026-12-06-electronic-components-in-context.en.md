@@ -78,17 +78,15 @@ If the bands are crowded, faded or hard to distinguish, measure the loose part. 
 
 ### One resistance, three different faces
 
-Take a 4.7 kΩ resistor out of the parts box. Set it beside the two tiny rectangles marked **472** on our [sensor board](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in). If you were sorting by appearance, you'd put them in different drawers. Now read the values.
+Cover the two chip resistors on the right and read the bands on the left. Now uncover the chips. Which one has the same resistance as the part with wire leads?
 
-~~~text
-Axial, four bands     yellow   violet   red    gold
-                      4        7        ×100   ±5%
+{{< figure src="/images/2026/12/4k7-resistor-markings.webp" link="/images/2026/12/4k7-resistor-markings.webp" width="1536" height="1024" alt="From left to right: an axial resistor with yellow, violet, red and gold bands, a chip resistor marked 472 and another marked 4701." caption="All three are 4.7 kΩ. On the axial resistor, gold tells you the tolerance (±5%). On the chips, the last digit tells you the multiplier." >}}
 
-Chip, three digits    [ 47 | 2 ]        47 × 100 Ω
-Chip, four digits     [ 470 | 1 ]      470 × 10 Ω
-~~~
+- **Left:** Yellow and violet give 47. Red multiplies it by 100, giving 4,700 Ω.
+- **Middle:** Read **472** as 47 × 100 Ω. You'll see this marking on the two pull-ups in our [sensor board example](/2026/12/10/schematics-and-datasheets/#read-a-sensor-board-from-the-connector-in).
+- **Right:** Read **4701** as 470 × 10 Ω. The zero belongs to the number you multiply.
 
-All three give 4,700 Ω. The bars in the drawing show where to split the printed number. On the chip itself you'll see **472** or **4701**. In both numeric schemes the last digit tells you the power of ten. That makes **470** a particularly good test of your reading: 47 × 1 is **47 Ω**. If you fitted that part in place of 472, you'd have one hundredth of the intended resistance.
+Now hide the final 1 on the right. What would **470** mean on its own? The zero becomes the multiplier digit, so you get 47 × 1 = **47 Ω**. If you fitted that part in place of 472, you'd have one hundredth of the intended resistance.
 
 Some precision resistors have a sixth band. Read the first five as before, then check what the manufacturer assigns to the last one. In the [Vishay color code chart](https://www.vishay.com/docs/20143/colorcod.pdf), a brown sixth band denotes a temperature coefficient of 100 parts per million per degree. At that limit, a 1 kΩ resistor changing temperature by 30 °C could shift by about 3 Ω. Its tolerance describes how close it starts to the stated value. The extra band describes how it may move as it warms.
 
@@ -154,6 +152,18 @@ A capacitor stores energy in an electric field. Current into it changes its volt
 Picture two conducting surfaces with an insulating layer, the dielectric, between them. Connecting a source through a resistor moves charge onto one surface and away from the other. No steady stream of electrons needs to cross the insulation. As the voltage rises, less voltage remains across the resistor, so charging slows down. A real dielectric leaks a little. This matters when you expect a capacitor to hold a voltage for a long time.
 
 The unit conversions are worth writing inside the parts box: 1 µF = 1,000 nF and 1 nF = 1,000 pF. A 100 nF ceramic and a 100 µF electrolytic differ by a factor of a thousand. The two often sit next to each other on a board and do quite different jobs.
+
+### Which two capacitors have the same value?
+
+Look for two markings that tell you the capacitance is 100 nF. Then find the capacitor you'd need to check for polarity before connecting it.
+
+{{< figure src="/images/2026/12/capacitor-markings.webp" link="/images/2026/12/capacitor-markings.webp" width="1418" height="1024" alt="An orange disc marked 104, a yellow dipped capacitor, a red box marked 104J, a black cylinder marked 100 µF 16 V with a minus stripe on the left, and a tiny unmarked tan chip." caption="From left to right: a ceramic disc, a leaded multilayer ceramic, a film capacitor, an aluminum electrolytic and a surface-mount ceramic." >}}
+
+The orange disc and the red box share the code **104**. Read it as 10 followed by four zeros in picofarads: 100,000 pF, or **100 nF**. The **J** on the red capacitor adds a tolerance of ±5%, so its specified range is 95 to 105 nF.
+
+On the black cylinder, **100 µF** is the capacitance and **16 V** is the voltage rating. Follow the stripe with the minus signs down to the left lead. That's the negative terminal. The stripe still tells you which lead is which after someone trims them to the same length.
+
+What about the yellow part and the tiny chip? Neither shows a value from this angle. Keep the labeled packets handy. Color and size alone won't settle the question.
 
 ### Four ways to use the same behavior
 
@@ -328,7 +338,7 @@ For a fuse, the time-current curve describes how long an overload can persist be
 
 ## How to read the packet
 
-Take the [optional parts drawer](/2026/12/03/home-electronics-bench/#a-small-parts-drawer-for-other-projects) as a shopping exercise. A seller lists a **104 ceramic** and a **0.1 µF ceramic**. Do you need both? In the common three-digit capacitor code, 104 means 10 followed by four zeros in picofarads: 100,000 pF = 100 nF = 0.1 µF. Check the voltage rating and lead spacing, then buy one packet.
+Take the [optional parts drawer](/2026/12/03/home-electronics-bench/#a-small-parts-drawer-for-other-projects) as a shopping exercise. A seller lists a **104 ceramic** and a **0.1 µF ceramic**. Do you need both? As you saw in the [capacitor photo](#which-two-capacitors-have-the-same-value), 104 means 100 nF, which is 0.1 µF. Check the voltage rating and lead spacing, then buy one packet.
 
 On a **10 µF, 16 V** aluminum electrolytic, 10 µF is the capacitance and 16 V is the rated voltage. You can use it on a 4.5 V supply. Check the negative stripe before connecting it. A 100 µF, 16 V part has ten times the capacitance; in a simple resistor-capacitor timer with the same resistance, that makes the charging time to the same fraction of supply roughly ten times longer.
 

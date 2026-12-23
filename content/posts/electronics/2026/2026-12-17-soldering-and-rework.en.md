@@ -130,6 +130,17 @@ If only the first joint after a long pause is troublesome, inspect tip condition
 
 Look from two angles under magnification. You want to see where the solder meets the lead and where it thins onto the track. Some lead-free joints have a matte finish. Shine alone tells you little.
 
+{{< figure src="/images/2026/12/through-hole-solder-joints.webp" link="/images/2026/12/through-hole-solder-joints.webp" width="1536" height="1024" alt="Four examples of through-hole soldering on green circuit boards: a smooth concave joint, a rough irregular joint, a bulbous joint with excess solder and a bridge joining adjacent pads." caption="From left to right: good-looking wetting, a suspect rough joint, excessive solder and an unwanted solder bridge." >}}
+
+Look at how the shape changes across these four examples.
+
+- **First:** The solder curves inward between the pad and the lead, forming a smooth fillet (the shaped surface of the joint). You can see where the solder meets both metals.
+- **Second:** The uneven surface and abrupt edges deserve a closer look. Inadequate heating, contamination or movement during cooling can produce defective joints. Roughness alone cannot tell you exactly which happened.
+- **Third:** A large convex blob hides the interfaces you want to inspect. Even if the joint conducts, remove unnecessary solder so you can judge how well it has wetted the pad and lead.
+- **Fourth:** Solder spans two adjacent pads. If the pads belong to different electrical connections, the bridge creates an unintended path. Remove it on the unpowered board and verify isolation afterward.
+
+These are visual inspection examples. You cannot establish complete wetting inside a plated hole or certify workmanship against an assembly standard from this view alone.
+
 | Observation | Likely problem | Next move |
 |---|---|---|
 | Round bead on the lead, bare copper below | Copper didn't wet | Clean, apply compatible flux and heat both surfaces |

@@ -258,6 +258,10 @@ body:lang(fa) .post-content h6 {
     margin: var(--space-4) auto;
 }
 
+.post-content figure img {
+    height: auto;
+}
+
 .post-content figure.align-center {
     text-align: center;
 }

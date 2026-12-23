@@ -34,6 +34,8 @@ If you're starting with an empty toolbox, **make a digital multimeter your first
 
 ### The first toolbox
 
+{{< figure src="/images/2026/12/starter-electronics-toolbox.webp" link="/images/2026/12/starter-electronics-toolbox.webp" width="1264" height="848" alt="Overhead view of a multimeter and probes, pliers, cutters, wire stripper, precision screwdrivers, tweezers, breadboard, jumper wires, empty battery holder and component organizer." caption="A compact electronics toolkit: measuring and hand tools across the top, breadboard and tweezers in the middle, and wires, a battery holder and components below. Use the shopping lists to choose the correct parts for your first circuit." >}}
+
 | When | What to pick | What it lets you do |
 |---|---|---|
 | First day | One digital multimeter with leads and an audible continuity mode | Check a battery, identify a resistor and hear whether two points connect while you watch the probes |
