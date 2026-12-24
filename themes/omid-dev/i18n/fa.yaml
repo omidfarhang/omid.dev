@@ -35,6 +35,10 @@
 - id: skip_to_content
   translation: "پرش به محتوا"
 
+- id: image_viewer_previous
+  translation: "تصویر قبلی"
+- id: image_viewer_next
+  translation: "تصویر بعدی"
 - id: image_viewer_close
   translation: "بستن تصویر"
 - id: image_viewer

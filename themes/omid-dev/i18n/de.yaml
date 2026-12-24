@@ -35,6 +35,10 @@
 - id: skip_to_content
   translation: "Zum Inhalt springen"
 
+- id: image_viewer_previous
+  translation: "Vorheriges Bild"
+- id: image_viewer_next
+  translation: "Nächstes Bild"
 - id: image_viewer_close
   translation: "Bild schließen"
 - id: image_viewer

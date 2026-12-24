@@ -1,6 +1,12 @@
 <dialog class="modal image-viewer" aria-label="{{ i18n "image_viewer" }}">
     <button type="button" class="modal__close" aria-label="{{ i18n "image_viewer_close" }}">×</button>
     <img alt="">
+    <div class="image-viewer__caption" aria-live="polite" hidden></div>
+    <div class="image-viewer__controls" hidden>
+        <button type="button" class="modal__close image-viewer__previous" aria-label="{{ i18n "image_viewer_previous" }}">←</button>
+        <span role="status"></span>
+        <button type="button" class="modal__close image-viewer__next" aria-label="{{ i18n "image_viewer_next" }}">→</button>
+    </div>
 </dialog>
 {{- $script := resources.Get "js/image-viewer.js" | js.Build | resources.Minify -}}
 {{- if not site.Params.assets.disableFingerprinting -}}

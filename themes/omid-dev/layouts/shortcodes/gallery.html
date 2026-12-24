@@ -1,0 +1,25 @@
+<div class="image-gallery">
+    <template>
+        <div class="image-gallery__slide">
+          <button type="button" class="image-gallery__preview" aria-haspopup="dialog" aria-label="{{ i18n "image_viewer" }}">
+            <img alt="">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/>
+            </svg>
+          </button>
+          <button type="button" class="image-gallery__previous" aria-label="{{ i18n "image_viewer_previous" }}" hidden>
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m15 6-6 6 6 6"/>
+            </svg>
+          </button>
+          <button type="button" class="image-gallery__next" aria-label="{{ i18n "image_viewer_next" }}" hidden>
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m9 6 6 6-6 6"/>
+            </svg>
+          </button>
+        </div>
+        <div class="image-gallery__strip"></div>
+        <div class="image-gallery__caption" aria-live="polite"></div>
+    </template>
+    {{ .Page.RenderString (dict "display" "block") .Inner }}
+</div>
