@@ -254,6 +254,33 @@ body:lang(fa) .post-content h6 {
     box-shadow: var(--shadow-lg);
 }
 
+.post-content [aria-haspopup="dialog"] {
+    cursor: zoom-in;
+}
+
+html:has(.image-viewer[open]) {
+    overflow: hidden;
+}
+
+.image-viewer {
+    width: fit-content;
+    max-width: calc(100vw - var(--space-4));
+    max-height: calc(100dvh - var(--space-4));
+}
+
+.image-viewer img {
+    display: block;
+    max-height: calc(100dvh - var(--space-4) - 2px);
+    object-fit: contain;
+}
+
+.image-viewer .modal__close {
+    position: absolute;
+    inset-block-start: var(--space-2);
+    inset-inline-end: var(--space-2);
+    background: var(--theme);
+}
+
 .post-content img[src*="#center"] {
     margin: var(--space-4) auto;
 }

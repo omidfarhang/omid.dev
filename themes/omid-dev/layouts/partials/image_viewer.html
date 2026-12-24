@@ -1,0 +1,11 @@
+<dialog class="modal image-viewer" aria-label="{{ i18n "image_viewer" }}">
+    <button type="button" class="modal__close" aria-label="{{ i18n "image_viewer_close" }}">×</button>
+    <img alt="">
+</dialog>
+{{- $script := resources.Get "js/image-viewer.js" | js.Build | resources.Minify -}}
+{{- if not site.Params.assets.disableFingerprinting -}}
+{{- $script = $script | fingerprint -}}
+<script defer crossorigin="anonymous" src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{- else -}}
+<script defer crossorigin="anonymous" src="{{ $script.RelPermalink }}"></script>
+{{- end -}}

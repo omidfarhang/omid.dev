@@ -35,6 +35,10 @@
 - id: skip_to_content
   translation: "Skip to content"
 
+- id: image_viewer_close
+  translation: "Close image"
+- id: image_viewer
+  translation: "Image viewer"
 - id: close
   translation: "Close menu"
 
