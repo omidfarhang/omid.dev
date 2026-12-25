@@ -1,7 +1,7 @@
 ---
-title: Google Chrome — A Fresh Browser Engine
+title: Google Chrome – A New Web Browser from Google
 date: 2008-09-03T19:45:00+00:00
-description: Google Chrome launched in 2008 with a multi-process design and fast JavaScript. Why it mattered even if you still lived in Firefox or IE.
+description: Google has released the first beta of Chrome for Windows. How does it compare with Firefox 3 and Internet Explorer 7?
 layout: single
 author_profile: true
 url: 2008/09/03/google-chrome-a-fresh-browser-engine/
@@ -15,61 +15,38 @@ tags:
 categories:
   - TechBlog
 ---
-**Google Chrome** arrived yesterday as a **Windows beta** with a comic explaining multi-process tabs and a reputation for speed. Another browser is the last thing some people wanted. For web developers and security folks, it is a big signal: **the rendering engine wars are back.**
+Google released the first beta of its own web browser, **Google Chrome**, yesterday. You can download it from [google.com/chrome](https://www.google.com/chrome/) if you're running Windows. Mac and Linux users will have to wait a bit.
 
-Mac and Linux versions do not exist yet. This is a Windows-only beta — but the design choices are worth studying regardless of platform.
+{{< figure src="/images/2008/09/google-chrome-logo.png" alt="Google Chrome logo" align="center" width="160" >}}
 
-## What Is Different
+Do we really need another web browser? It's hard enough getting a page to look the same in Internet Explorer and Firefox. But if you're Google, what do you do when you'd like Gmail and Google Maps to run a bit faster? Apparently you write your own browser.
 
-- **Separate processes per tab** — one crash does not take down everything
-- **Sandboxing ambitions** — harder for web content to touch the system
-- **V8 JavaScript engine** — fast enough to change how web apps feel in the browser
-- **Minimal UI** — the address bar doubles as search, fitting Google's habits
-- **Incognito mode** — private browsing without digging through menus
-- **Silent auto-update** — patches ship without a user-facing version bump
+## A first look at Chrome
 
-Chrome uses **WebKit** for rendering — the same engine family as Safari — with Google's own V8 replacing JavaScriptCore for script execution.
+Where's the menu bar? The tabs are right at the top of the window, above the address bar. There's no separate search box either. Just type an address or a few words in the same box and press Enter.
 
-## The Comic and the EULA Scare
+Open a new tab and you'll get little pictures of the sites you visit most often. You'll have to do a bit of browsing first, though. Here's what you get the first time you start Chrome:
 
-Google published a **Scott McCloud comic** explaining the architecture before launch. That was unusual and effective — engineers could read the multi-process model before downloading the installer.
+{{< figure src="/images/2008/09/google-chrome-new-tab.png" alt="Google Chrome on Windows with a blank Most visited grid, a history search box and a list of recent bookmarks" align="center" >}}
 
-The first-day **EULA controversy** (language suggesting broad rights to content submitted through Chrome) was walked back quickly. It reminded people to read license terms even on beta software from trusted brands.
+If you'd rather leave a visit out of the history, open an **Incognito** window. You can have one of these open alongside your ordinary browser window. That's handy if you're using somebody else's PC.
 
-## Should You Switch Immediately?
+## What's under the hood?
 
-Not required. Many keep **Firefox 3** for extensions and **IE7** for captive intranet sites. Chrome is still worth installing because:
+Google has gone to the trouble of putting out a [comic book explaining how Chrome works](https://www.google.com/googlebooks/chrome/). It's drawn by Scott McCloud and is well worth a look.
 
-- It exposes **layout bugs** in your CSS that IE7 masks
-- It accelerates **JavaScript-heavy** experiments — maps, mail, spreadsheets in the browser
-- It pushes competitors to improve performance
-- It previews **web apps** that feel closer to desktop software
+Suppose you're halfway through writing an e-mail in Gmail and a page in another tab crashes. Wouldn't it be nice if you could just close that tab and carry on writing? Chrome runs the browser and the pages in separate processes. Two tabs can share a process, but a crash in one of these processes needn't bring down the whole browser.
 
-Extension support is not here yet. Google has said it is coming. For now, Chrome is a second opinion, not a full replacement.
+Chrome also runs the code that displays the pages in a sandbox. That limits what a web page can do to files on your hard disk. Plug-ins such as Flash don't have the same restrictions.
 
-## Security Notes Early On
+For displaying HTML, Google has gone with **WebKit**, the engine Safari uses. For JavaScript they've written their own engine, **V8**. Try dragging a map around in Google Maps or working on a spreadsheet in Google Docs. How does it feel compared with Firefox 3?
 
-New browsers bring new bugs:
+## How does your site look in Chrome?
 
-- **Update channels** matter from day one — the beta will move fast
-- **Plugins** (Flash, etc.) run outside the sandbox — same weak spots as other browsers
-- **Phishing** still relies on user judgment, not only the browser
-- **Privacy** questions around Google's combination of search, mail, and now browsing history
+If you've just finished getting your pages to look right in IE7 and Firefox 3, here's another browser to try. I'd start with the pages where you've had to fiddle with floats and clearing.
 
-Report crashes through the built-in feedback tool. Beta means beta.
+Don't stop at checking the layout. If your JavaScript relies on `ActiveXObject` to make an Ajax request, try submitting a form in Chrome too. You may find that the page looks fine and the button does absolutely nothing.
 
-## For Web Developers
+If you use a lot of Firefox extensions, you'll miss them in Chrome. And if your office intranet only works in IE, you'll still need that too.
 
-Test your sites in Chrome alongside IE7 and Firefox 3. Pay attention to:
-
-- CSS floats and clears — WebKit handles them differently from IE
-- JavaScript that assumes `ActiveXObject` — it will not run here
-- Fixed-position elements and overflow — common gotchas in WebKit
-
-Google's own apps — Gmail, Google Docs, Maps — are the reference implementation for what Chrome is optimized to run.
-
-## Install It as a Test Browser
-
-Chrome in 2008 is not just "Google's browser." It is a bet that mail, maps, documents, and heavier JavaScript apps belong inside the tab.
-
-You do not need to move your daily browsing there yet. Install it as a test browser, run your sites through it, and watch how quickly performance expectations change.
+It's only been out a day, so there's no hurry to make it your default browser. Still, if you spend much of the day in Gmail, give it a try. You can even put a shortcut to Gmail on your desktop and open it in a window of its own, without the address bar or the tabs.

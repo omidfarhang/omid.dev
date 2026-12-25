@@ -1,7 +1,7 @@
 ---
 title: Internet Explorer 7 — Tabs, Finally
 date: 2006-01-24T13:00:00+00:00
-description: Internet Explorer 7 is approaching public preview with tabbed browsing and a phishing filter. What Windows users and site owners should expect in early 2006.
+description: Internet Explorer 7 is getting tabs at last. Here's a look at Quick Tabs, RSS feeds and a CSS trick worth checking when the beta arrives.
 layout: single
 author_profile: true
 url: 2006/01/24/internet-explorer-7-tabs-finally/
@@ -15,67 +15,38 @@ tags:
 categories:
   - TechBlog
 ---
-**Internet Explorer 6** has dominated Windows desktops for years — and for years, users have asked for tabbed browsing. **Firefox** and **Opera** shipped tabs long ago. Microsoft showed IE7 briefly in beta form last July, and the public **Beta 2 Preview** is expected within days.
+How many Internet Explorer windows have you got open at the moment? If you're reading a news site in IE6, try opening half a dozen of the headlines in separate windows. Now try finding the one you started with.
 
-If you maintain websites or support family PCs, this is the moment to pay attention.
+In Firefox or Opera you can click each link with the middle mouse button to open it in another tab. You can carry on reading the page you're on and come back to the other tabs when you're ready.
 
-## What Microsoft Is Promising
+Well, **Internet Explorer 7** is going to have tabs too. Finally!
 
-Based on beta builds and public statements, IE7 is shaping up as a real course correction:
+Microsoft released the first beta to testers last July. We're still waiting for the public preview of Beta 2. If you're running Windows XP, you'll need Service Pack 2 to try it.
 
-- **Tabbed browsing** — finally, without third-party add-ons
-- **Phishing filter** — warnings for known scam sites
-- **RSS platform integration** — feed discovery built into the browser
-- **Redesigned interface** — search box, ClearType tuning, Quick Tabs overview
-- **Improved CSS support** — not perfect, but closer to what Firefox renders
+## Which tab was that?
 
-For offices standardized on IE, this could be the upgrade that does not require switching browsers entirely.
+Of course, once you've opened enough tabs, you run into much the same problem. How do you tell which of those little tabs marked “Google…” has the search results you want?
 
-## What It Probably Will Not Fix Overnight
+IE7 has a rather nice answer to this called **Quick Tabs**. You get a small picture of each of the pages you've got open. Click on the one you want and you're back on that page.
 
-IE7 still carries legacy baggage:
+There's a search box next to the address bar now, too. And if a site has an RSS feed, IE7 lets you know. You can read the feed in the browser and subscribe to it without having to copy the address of the little orange XML button into your news reader.
 
-- Slow release cycle compared to Firefox's rapid updates
-- Developer tools remain weak — no built-in DOM inspector like Firefox's Web Developer extensions
-- Sites that target IE6 quirks will break in subtle ways on IE7
-- Security patches will remain critical — a better UI does not mean safe-by-default
+Microsoft is also adding a **Phishing Filter** to warn you about sites that are trying to pass themselves off as your bank, for example. I'd still rather type the bank's address myself than follow a link in an e-mail.
 
-Expect a transition period where intranet apps written for IE6 behave oddly in IE7 until vendors patch them.
+## What about our web pages?
 
-## Requirements and Rollout
+If you've ever had to write a special rule in your style sheet just for IE6, you'll probably be as interested in the changes to CSS as you are in the tabs.
 
-The Beta 2 Preview is expected to require **Windows XP Service Pack 2**. Vista builds already include IE7 in beta form. Automatic distribution to hundreds of millions of desktops will take months even after the final release — but site owners should not wait to test.
+Take a look at this one:
 
-If you run a public website:
+```css
+* html #menu {
+    width: 180px;
+}
+```
 
-- Test in IE7 preview as soon as it is available
-- Stop assuming everyone runs 1024×768 with IE6 only
-- Check CSS layouts that relied on IE6's broken box model hacks
-- Treat phishing awareness as user education, not only a browser feature
+IE6 applies that rule to the menu. Firefox ignores it, since there's no element above `html` in the document. If you've used this trick to get the menu to fit, check it in IE7 when the preview comes out. Does it still fit without the extra rule?
 
-## The Competitive Picture in January 2006
+If you've got a spare PC, try the beta on that one. You'll still want a copy of IE6 handy for testing, particularly if you have visitors running Windows 2000. They won't be able to install IE7.
 
-**Firefox 1.5** shipped in November 2005 with improved tab management and automatic updates. **Opera** continues pushing features early. IE7 is Microsoft's answer to stop the bleeding, not to win the standards race overnight.
-
-Smart users will keep a second browser installed for testing and for days when one engine chokes on a site. Smart developers will test in both.
-
-## Advice for Early Testers
-
-When the preview drops:
-
-1. Install on a non-production machine first
-2. Keep IE6 available — some sites will not work in IE7 yet
-3. Report broken layouts to site owners; many small sites have no IE7 test plan
-4. Watch for phishing filter false positives on internal portals
-
-## What IE6 Holdouts Should Know
-
-IE7 will not install on every machine on day one. Windows 2000 is out of scope. XP without SP2 is out of scope. Corporate environments will block the preview until applications certify.
-
-That means **IE6 remains the majority browser for months** after the preview launches. Plan for both: test forward in IE7, ship safely in IE6.
-
-## Test Before It Arrives
-
-IE7 has not shipped to the public yet, but tabs and phishing protection are no longer rumors. They are on Microsoft's checklist, and the preview build is close enough that site owners should prepare now.
-
-The next few months will move faster than the IE6 years did. Test your pages before the automatic update makes the decision for your users.
+Will it be enough to tempt people away from Firefox 1.5? I doubt many will switch just for the tabs. But if you're stuck with Internet Explorer at work, they're probably the first thing you'll try.
