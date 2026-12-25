@@ -8,10 +8,11 @@ shortlink: https://g.omid.dev/1LmNrcN
 tags:
   - Music
 
-categories: 
+categories:
   - Cozy Corner
 ---
-[![metro_Johnny_Cash_narrowweb__300x455,0](/images/2013/03/metro_johnny_cash_narrowweb__300x4550.jpg?w=197)](/images/2013/03/metro_johnny_cash_narrowweb__300x4550.jpg)
+
+{{< figure src="/images/2008/11/johnny-cash-bremen.jpg" align="center" width="520" height="335" alt="Johnny Cash performing in Bremen in 1972" caption="Johnny Cash performing in Bremen in 1972. [Heinrich Klaffs](https://commons.wikimedia.org/wiki/File:Johnny-Cash_1972.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
 
 **Johnny Cash** (born **J. R. Cash**; February 26, 1932 – September 12, 2003) was a Grammy Award-winning American country singer-songwriter. Cash is widely considered to be one of the most influential American musicians of the 20th century.
 
@@ -21,17 +22,17 @@ Much of Cash's music, especially that of his later career, echoed themes of sorr
 
 He sold over 90 million albums in his nearly fifty-year career and came to occupy a “commanding position in music history”.
 
-#### Life
+## Life
 
-##### Heritage
+### Heritage
 
 Cash was of Scottish descent but he learned this only upon researching his ancestry. After a chance meeting with former Falkland laird, Major Michael Crichton-Stuart, he traced the Cash family tree to 11th century Fife, Scotland.
 
 He had believed in his younger days that he was mainly Irish and partially Native American (he had been told he was one-quarter Cherokee). Even after learning he had no Native American ancestry, Cash's empathy and compassion for Native Americans was unabated. These feelings were expressed in several of his songs, including “Apache Tears” and “The Ballad of Ira Hayes”, and on his album, _Bitter Tears_.
 
-##### Early life
+{{< figure src="/images/2008/11/johnny-cash-15-35.jpg" align="center" width="337" height="420" alt="Johnny Cash and his son John Carter Cash in 1975" caption="Johnny Cash and his son John Carter Cash in 1975. [Inter-Comm Public Relations](https://commons.wikimedia.org/wiki/File:Johnny_Cash_and_Son_1975.jpg) · Public domain · Resized." >}}
 
-[![June Carter and Johnny Cash, Bride and Groom](/images/2013/03/young-june_carter_johnny_cash.jpg)](/images/2013/03/young-june_carter_johnny_cash.jpg)
+### Early life
 
 Johnny Cash was born J. R. Cash in Kingsland, Arkansas to Ray and Carrie (née Rivers) Cash, and raised in Dyess, Arkansas.
 
@@ -47,15 +48,15 @@ Cash's early memories were dominated by gospel music and radio. Taught by his mo
 
 Cash enlisted in the United States Air Force. After basic training at Lackland Air Force Base and technical training at Brooks Air Force Base, both in San Antonio, Texas, Cash was assigned to a U.S. Air Force Security Service unit, assigned as a morse code decoder on Russian Army transmissions, at Landsberg, Germany. On July 3, 1954, he was honorably discharged as a staff sergeant. Then, he returned to Texas.
 
-##### First marriage
+### First marriage
 
 While in Air Force training, Cash met Vivian Liberto on July 18, 1951 at a roller skating rink in San Antonio, Texas. A month after his discharge, on August 7, 1954, they were married at St. Anne's Catholic Church in San Antonio. They had four daughters together: Rosanne (born May 24, 1955), Kathleen “Kathy” (born April 16, 1956), Cynthia “Cindy” (born July 29, 1958), and Tara Joan (born August 24, 1961).
 
-#### Career
+## Career
 
-##### Early career
+{{< figure src="/images/2008/11/johnny-cash-15-33.jpg" align="center" width="480" height="396" alt="Johnny Cash on the cover of Cash Box in 1957" caption="Johnny Cash on the cover of Cash Box in 1957. [Sun Records](https://commons.wikimedia.org/wiki/File:Johnny_Cash_-_Cash_Box_1957.jpg) · Public domain · Resized." >}}
 
-[![johnny-cash](/images/2013/03/johnny-cash.jpg)](/images/2013/03/johnny-cash.jpg)
+### Early career
 
 In 1954, the couple moved to Memphis, Tennessee, where he sold appliances while studying to be a radio announcer. At night he played with guitarist Luther Perkins and bassist Marshall Grant. Perkins and Grant were known as the Tennessee Two. Cash worked up the courage to visit the Sun Records studio, hoping to get a recording contract. After auditioning for Sam Phillips, singing mostly gospel songs, Phillips told him to “go home and sin, then come back with a song I can sell.” Cash eventually won over Phillips with new songs delivered in his early frenetic style. His first recordings at Sun, “Hey Porter” and “Cry Cry Cry”, were released in 1955 and met with reasonable success on the country hit parade.
 
@@ -63,11 +64,11 @@ Cash's next record, _Folsom Prison Blues_, made the country Top 5, and “I Walk
 
 In the early 1960s, Cash toured with the Carter Family, which by this time regularly included Mother Maybelle's daughters, Anita, June and Helen. June, whom Cash would eventually marry, later recalled admiring Johnny from afar during these tours.
 
-##### Outlaw image
+### Outlaw image
 
 As his career was taking off in the early 1960s, Cash started drinking heavily and became addicted to amphetamines and barbiturates. For a brief time, he shared an apartment in Nashville with Waylon Jennings, who was heavily addicted to amphetamines. Cash used the uppers to stay awake during tours. Friends joked about his “nervousness” and erratic behavior, many ignoring the warning signs of his worsening drug addiction. In a behind the scenes look at _The Johnny Cash Show_, Cash claims to have “tried every drug there was to try.”
 
-[![cash-and-june_250](/images/2013/03/cash-and-june_250.jpg?w=218)](/images/2013/03/cash-and-june_250.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-32.jpg" align="center" width="416" height="420" alt="Johnny Cash in a 1964 Columbia Records advertisement" caption="Johnny Cash in a 1964 Columbia Records advertisement. [Columbia Records](https://commons.wikimedia.org/wiki/File:Johnny_Cash_%281964%29.png) · Public domain · Resized." >}}
 
 Although in many ways spiraling out of control, Cash's frenetic creativity was still delivering hits. His rendition of “Ring of Fire” was a crossover hit, reaching No. 1 on the country charts and entering the Top 20 on the pop charts. The song was written by June Carter and Merle Kilgore. The song was originally performed by Carter's sister, but the signature mariachi-style horn arrangement was provided by Cash, who said that it had come to him in a dream.
 
@@ -83,7 +84,7 @@ In 1967, Cash's duet with Carter, “Jackson”, won a Grammy Award.
 
 Cash quit using drugs in 1968, after a spiritual epiphany in the Nickajack Cave. June, Maybelle, and Ezra Carter moved into Cash's mansion for a month to help him defeat his addiction. Cash proposed onstage to Carter at a concert at the London Gardens in London, Ontario on February 22, 1968; the couple married a week later (on March 1) in Franklin, Kentucky. June had agreed to marry Cash after he had ‘cleaned up'. Rediscovering his Christian faith, taking an “altar call” in Evangel Temple, a small church in the Nashville area, Cash chose this church over many larger celebrity churches in the Nashville area because he said that there he was treated like just another parishioner and not a celebrity.
 
-##### Folsom Prison Blues
+### Folsom Prison Blues
 
 Cash felt great compassion for prisoners. He began performing concerts at various prisons starting in the late 1950s. These performances led to a pair of highly successful live albums, _Johnny Cash at Folsom Prison_ (1968) and _Johnny Cash at San Quentin_ (1969).
 
@@ -91,9 +92,9 @@ The Folsom Prison record was introduced by a rendition of his classic “Folsom 
 
 In addition to his performances at U.S. prisons, Cash also performed at the Österåker Prison in Sweden in 1972. The live album _På Österåker_ (“At Österåker”) was released in 1973. Between the songs, Cash can be heard speaking Swedish, which was greatly appreciated by the inmates.
 
-##### “The Man in Black”
+### “The Man in Black”
 
-[![Johnny And June](/images/2013/03/02-johnny-cash-082707.jpg?w=300)](/images/2013/03/02-johnny-cash-082707.jpg)
+{{< figure src="/images/2008/11/johnny-cash-june-carter.jpg" align="center" width="517" height="500" alt="Johnny Cash and June Carter Cash in 1969" caption="Johnny Cash and June Carter Cash in 1969. [Joel Baldwin](https://commons.wikimedia.org/wiki/File:JohnnyCashJuneCarterCash1969.jpg) · Public domain · Resized." >}}
 
 From 1969 to 1971, Cash starred in his own television show, _The Johnny Cash Show_, on the ABC network. The Statler Brothers opened up for him in every episode; the Carter Family and rockabilly legend Carl Perkins were also part of the regular show entourage. However, Cash also enjoyed booking more contemporary performers as guests; such notables included Neil Young, Louis Armstrong, James Taylor, Ray Charles, Eric Clapton (then leading Derek and the Dominos), and Bob Dylan.
 
@@ -113,9 +114,9 @@ He was friendly with every United States President starting with Richard Nixon. 
 
 When invited to perform at the White House for the first time in 1972, President Richard Nixon's office requested that he play “Okie from Muskogee” (a satirical Merle Haggard song about people who despised youthful drug users and war protesters) and “Welfare Cadillac” (a Guy Drake song that derides the integrity of welfare recipients). Cash declined to play either song and instead played a series of more left-leaning, politically charged songs, including “The Ballad of Ira Hayes” (about a brave Native-American World War II veteran who was mistreated upon his return to Arizona), and his own compositions, “What is Truth?” and “Man in Black”. Cash claimed that the reasons for denying Nixon's song choices were not knowing them and having fairly short notice to rehearse them, rather than any political reason.
 
-##### Highwaymen
+### Highwaymen
 
-[![cash_narrowweb__300x413,0](/images/2013/03/cash_narrowweb__300x4130.jpg?w=217)](/images/2013/03/cash_narrowweb__300x4130.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-3.jpg" align="center" width="480" height="315" alt="Carl Perkins, Roy Orbison, Johnny Cash and Jerry Lee Lewis in 1977" caption="Carl Perkins, Roy Orbison, Johnny Cash and Jerry Lee Lewis in 1977. [CBS Television](https://commons.wikimedia.org/wiki/File:Carl_Perkins_Roy_Orbison_Johnny_Cash_Jerry_Lee_Lewis_1977.jpg) · Public domain · Resized." >}}
 
 In 1980, Cash became the Country Music Hall of Fame's youngest living inductee at age forty-eight, but during the 1980s his records failed to make a major impact on the country charts, although he continued to tour successfully. In the mid 1980s, he recorded and toured with Waylon Jennings, Willie Nelson, and Kris Kristofferson as The Highwaymen, making two hit albums.
 
@@ -127,13 +128,13 @@ At a hospital visit in 1988, this time to watch over Waylon Jennings (who was re
 
 Cash's recording career and his general relationship with the Nashville establishment were at an all-time low in the 1980s. He realized that his record label of nearly 30 years, Columbia, was growing indifferent to him and wasn't properly marketing him (he was “invisible” during that time, as he said in his autobiography). Cash recorded an intentionally awful song to protest, a self-parody. “Chicken in Black” was about Johnny's brain being transplanted into a chicken. Ironically, the song turned out to be a larger commercial success than any of his other recent material. Nevertheless, he was hoping to kill the relationship with the label before they did, and it was not long after “Chicken in Black” that Columbia and Cash parted ways.
 
-[![JohnnyCash elvis](/images/2013/03/johnnycash-elvis.jpg?w=229)](/images/2013/03/johnnycash-elvis.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-1.jpg" align="center" width="480" height="367" alt="Cass Elliot and Johnny Cash in 1969" caption="Cass Elliot and Johnny Cash in 1969. [ABC Television.](https://commons.wikimedia.org/wiki/File:Cass_Elliot_Johnny_Cash_1969.JPG) · Public domain · Resized." >}}
 
 In 1986, Cash returned to Sun Studios in Memphis to team up with Roy Orbison, Jerry Lee Lewis, and Carl Perkins to create the album _Class of '55_. This was not the first time he had teamed up with Lewis and Perkins at Sun Studios. On December 4, 1956, Elvis Presley dropped in on Phillips to pay a social visit while Perkins was in the studio cutting new tracks, with Lewis backing him on piano. Cash was also in the studio and the four started an impromptu jam session. Phillips left the tapes running and the recordings, almost half of which were gospel songs, survived and have been released on CD under the title _Million Dollar Quartet_. Tracks also include Chuck Berry's “Brown Eyed Handsome Man”, Pat Boone's “Don't Forbid Me”, and Elvis doing an impersonation of Jackie Wilson (who was then with Billy Ward and the Dominoes) singing “Don't Be Cruel”.
 
 In 1986, Cash published his only novel, _Man in White_, a book about Saul and his conversion to become the Apostle Paul. He also recorded _Johnny Cash Reads The Complete New Testament_ in 1990.
 
-##### American Recordings
+### American Recordings
 
 After Columbia Records dropped Cash from his recording contract, he had a short and unsuccessful stint with Mercury Records from 1987 to 1991 (see Johnny Cash discography).
 
@@ -145,9 +146,9 @@ Under Rubin's supervision, he recorded the album _American Recordings_ (1994) in
 
 Cash and his wife appeared on a number of episodes of the popular television series _Dr. Quinn, Medicine Woman_ starring Jane Seymour. The actress thought so highly of Cash that she later named one of her twin sons after him. He lent his voice for a cartoon cameo in an episode of _The Simpsons_, with his voice as that of a coyote that guides Homer on a spiritual quest. In 1996, Cash released a sequel to American Recordings, _Unchained_, and enlisted the accompaniment of Tom Petty and the Heartbreakers, which won a Grammy for Best Country Album. Cash, believing he did not explain enough of himself in his 1975 autobiography _Man in Black_, wrote another autobiography in 1997 entitled _Cash: The Autobiography_.
 
-#### Last years and death
+## Last years and death
 
-[![music_johnny_cash_1_400](/images/2013/03/music_johnny_cash_1_400.jpg?w=225)](/images/2013/03/music_johnny_cash_1_400.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-30.jpg" align="center" width="322" height="420" alt="Johnny Cash in a 1979 CBS publicity photo" caption="Johnny Cash in a 1979 CBS publicity photo. [CBS Television](https://commons.wikimedia.org/wiki/File:Johnny_Cash_%22The_Johnny_Cash_Spring_Special%22_%281979_CBS_press_photo%29.jpg) · Public domain · Resized." >}}
 
 In 1997, Cash was diagnosed with the neurodegenerative disease Shy-Drager syndrome. The diagnosis was later altered to autonomic neuropathy associated with diabetes. This illness forced Cash to curtail his touring. He was hospitalized in 1998 with severe pneumonia, which damaged his lungs. The albums _American III: Solitary Man_ (2000) and _American IV: The Man Comes Around_ (2002) contained Cash's response to his illness in the form of songs of a slightly more somber tone than the first two American albums. The video that was released for “Hurt”, a song by Trent Reznor of Nine Inch Nails, fit Cash's view of his past and feelings of regret. The video for the song is now generally recognized as “his epitaph,” from _American IV_; and received particular critical and popular acclaim.
 
@@ -163,9 +164,9 @@ In June 2005, his lakeside home on Caudill Drive in Hendersonville, Tennessee, w
 
 One of Johnny Cash's final collaborations with producer Rick Rubin, entitled _American V: A Hundred Highways_, was released posthumously on July 4, 2006. The album debuted in the #1 position on _Billboard Magazine_s Top 200 album chart for the week ending July 22, 2006. Enough of Cash's music was left to put together a posthumous album which he had helped plan. The album, _American VI_, is planned for release in 2008.
 
-#### Legacy
+## Legacy
 
-[![jcash](/images/2013/03/jcash.jpg?w=266)](/images/2013/03/jcash.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-34.jpg" align="center" width="316" height="420" alt="Johnny Cash in 1977" caption="Johnny Cash in 1977. [CBS Television](https://commons.wikimedia.org/wiki/File:Johnny_Cash_1977.jpg) · Public domain · Resized." >}}
 
 From his early days as a pioneer of rockabilly and rock and roll in the 1950s, to his decades as an international representative of country music, to his resurgence to fame in the 1990s as a living legend and an alternative country icon, Cash influenced countless artists and left a large body of work. Upon his death, Cash was revered by the greatest popular musicians of his time.
 
@@ -185,9 +186,9 @@ The main street in Hendersonville, Tennessee, Highway 31E, is known as “Johnny
 
 On November 2 – November 4, 2007 the Johnny Cash Flower Pickin' Festival was held in Starkville, Mississippi. Starkville, where Cash was arrested over 40 years earlier and held overnight at the city jail on May 11, 1965, inspired Cash to write the song “Starkville City Jail”. The festival, where he was offered a symbolic posthumous pardon, honored Cash's life and music, and was expected to become an annual event.
 
-##### Portrayals
+### Portrayals
 
-[![JohnnyCash-Unearthed](/images/2013/03/johnnycash-unearthed.jpg?w=300)](/images/2013/03/johnnycash-unearthed.jpg)
+{{< figure src="/images/2008/11/johnny-cash-15-36.jpg" align="center" width="280" height="420" alt="Johnny Cash performing in Limerick in 1993" caption="Johnny Cash performing in Limerick in 1993. [Glucksman Library](https://commons.wikimedia.org/wiki/File:Johnny_Cash_at_the_University_Concert_Hall%2C_Limerick_1993_%289423657412%29.jpg) · Public domain · Resized." >}}
 
 In 1998, country singer Mark Collie portrayed Cash for the first time in a short film, “I Still Miss Someone”. Shot mostly in black and white, it attempts to capture a moment in time for Cash during his darkest years, the mid 1960s.
 
@@ -195,161 +196,162 @@ _Walk the Line_, an Academy Award-winning biopic about Johnny Cash's life starri
 
 _Ring of Fire_, a jukebox musical of the Cash oeuvre, debuted on Broadway on March 12, 2006 at the Ethel Barrymore Theatre, but closed due to harsh reviews and disappointing sales on April 30, 2006.
 
-#### Discography
+{{< figure src="/images/2008/11/johnny-cash-15-0.jpg" align="center" width="480" height="333" alt="Johnny Cash and the Tennessee Three in 1963" caption="Johnny Cash and the Tennessee Three in 1963. [Saul Holiff](https://commons.wikimedia.org/wiki/File:Johnny_Cash_and_The_Tennessee_Three_1963.JPG) · Public domain · Resized." >}}
 
-[![johnnyCash-americanRecordings-716x706](/images/2013/03/johnnycash-americanrecordings-716x706.jpg?w=300)](/images/2013/03/johnnycash-americanrecordings-716x706.jpg)
+## Discography
 
 The **Johnny Cash discography** chronicles the output of one of the most prolific recorded music artists of all time, country music singer Johnny Cash. His lengthy career, spanning 1954 to 2003, saw the release of countless albums and singles on several record labels. Over the years, Cash also collaborated with many of the industry's most notable artists, and received many awards and accolades from different organizations.
 
-Please see [http://en.wikipedia.org/wiki/Johnny\_Cash\_discography](http://en.wikipedia.org/wiki/Johnny_Cash_discography "http://en.wikipedia.org/wiki/Johnny_Cash_discography") for **Johnny Cash discography  
-**and [http://en.wikipedia.org/wiki/Johnny\_Cash\_Sun_discography](http://en.wikipedia.org/wiki/Johnny_Cash_Sun_discography "http://en.wikipedia.org/wiki/Johnny_Cash_Sun_discography") for **Johnny Cash Sun discography**
+See the [Johnny Cash discography](https://en.wikipedia.org/wiki/Johnny_Cash_discography) and [Johnny Cash Sun discography](https://en.wikipedia.org/wiki/Johnny_Cash_Sun_discography).
 
 The _**Johnny Cash Sun discography**_ details the music recorded by country music legend Johnny Cash and released on Sun Records. From late 1954 to July, 1958, Cash recorded for Sun, a label founded by Sam Phillips and located at Sun Studios in Memphis, Tennessee.
 
-##### Sun Records
-  
-  |          Year        |          Album        |
-|---|---|
-|          1957        |          Johnny Cash with His Hot and Blue Guitar        |
-|          1958        |          Sings the Songs That Made Him Famous        |
-|          1959        |          Greatest!        |
-|          1960        |          Sings Hank Williams        |
-|          1961        |          Now Here's Johnny Cash        |
-|          1962        |          All Aboard the Blue Train        |
-|          1964        |          The Original Sun Sound of Johnny Cash        |
-|          1969        |          Get Rhythm        |
-|          1969        |          Original Golden Hits, Volume I        |
-|          1969        |          Story Songs of the Trains and Rivers        |
-|          1970        |          Showtime        |
-|          1970        |          The Singing Storyteller        |
-|          1970        |          Original Golden Hits, Volume II        |
-|          1970        |          Johnny Cash: The Legend        |
-|          1970        |          The Rough Cut King of Country Music        |
-|          1970        |          Sunday Down South        |
-|          1971        |          Johnny Cash: The Man, His World, His Music        |
-|          1971        |          Original Golden Hits, Volume III        |
-  
-##### Columbia Records
+### Sun Records
+
+| Year | Album |
+| --- | --- |
+| 1957 | Johnny Cash with His Hot and Blue Guitar |
+| 1958 | Sings the Songs That Made Him Famous |
+| 1959 | Greatest! |
+| 1960 | Sings Hank Williams |
+| 1961 | Now Here's Johnny Cash |
+| 1962 | All Aboard the Blue Train |
+| 1964 | The Original Sun Sound of Johnny Cash |
+| 1969 | Get Rhythm |
+| 1969 | Original Golden Hits, Volume I |
+| 1969 | Story Songs of the Trains and Rivers |
+| 1970 | Showtime |
+| 1970 | The Singing Storyteller |
+| 1970 | Original Golden Hits, Volume II |
+| 1970 | Johnny Cash: The Legend |
+| 1970 | The Rough Cut King of Country Music |
+| 1970 | Sunday Down South |
+| 1971 | Johnny Cash: The Man, His World, His Music |
+| 1971 | Original Golden Hits, Volume III |
+
+### Columbia Records
 
 Cash recorded the bulk of his catalog with Columbia. Many of these albums feature previously released material paired with new material.
-  
-  |          Year        |          Album        |          Chart Positions        |  |          RIAA        |
-|---|---|---|---|---|
-|  |  |          US Country        |          US 200        |  |
-|          1959        |          The Fabulous Johnny Cash        |         |         |         |
-|          1959        |          Hymns by Johnny Cash        |         |         |         |
-|          1959        |          Songs of Our Soil        |         |         |         |
-|          1960        |          Ride This Train        |         |         |         |
-|          1960        |          Now, There Was a Song!        |         |         |         |
-|          1961        |          The Lure of the Grand Canyon        |         |         |         |
-|          1962        |          Hymns from the Heart        |         |         |         |
-|          1962        |          The Sound of Johnny Cash        |         |         |         |
-|          1963        |          Blood, Sweat, and Tears        |         |          80        |         |
-|          1963        |          Ring of Fire: The Best of Johnny Cash        |          1        |          26        |          Gold        |
-|          1963        |          The Christmas Spirit        |         |          7        |         |
-|          1964        |          I Walk the Line        |          1        |          53        |          Gold        |
-|          1964        |          Bitter Tears: Ballads of the American Indian        |          2        |          47        |         |
-|          1965        |          Orange Blossom Special        |          3        |          49        |         |
-|          1965        |          Sings the Ballads of the True West        |         |         |         |
-|          1966        |          Everybody Loves a Nut        |          5        |          88        |         |
-|          1966        |          Happiness Is You        |          10        |         |         |
-|          1967        |          Carryin' On with Johnny Cash and June Carter        |          5        |          194        |         |
-|          1968        |          From Sea to Shining Sea        |          9        |         |         |
-|          1968        |          At Folsom Prison (live)        |          1        |          13        |          3× Multi-Platinum        |
-|          1968        |          Heart of Cash        |         |         |         |
-|          1968        |          The Holy Land        |          6        |          54        |         |
-|          1969        |          At San Quentin (live)        |          1        |          1        |          3× Multi-Platinum        |
-|          1970        |          Hello, I'm Johnny Cash        |          1        |          6        |          Gold        |
-|          1970        |          The Johnny Cash Show (live)        |          1        |          44        |          Gold        |
-|          1970        |          I Walk the Line – Movie Soundtrack        |          9        |          176        |         |
-|          1970        |          Little Fauss and Big Halsy – Movie Soundtrack        |         |         |         |
-|          1971        |          Man in Black        |          1        |          56        |         |
-|          1972        |          A Thing Called Love        |          2        |          112        |         |
-|          1972        |          America: A 200-Year Salute in Story and Song        |          3        |          176        |         |
-|          1972        |          The Johnny Cash Family Christmas        |         |         |         |
-|          1972        |          International Superstar        |         |         |         |
-|          1973        |          På Österåker (live)        |         |         |         |
-|          1973        |          Any Old Wind That Blows        |          5        |          188        |         |
-|          1973        |          The Gospel Road        |          12        |         |         |
-|          1973        |          Johnny Cash and His Woman        |          32        |         |         |
-|          1974        |          Ragged Old Flag        |          16        |         |         |
-|          1974        |          Junkie and the Juicehead Minus Me        |          48        |         |         |
-|          1975        |          The Children's Album        |         |         |         |
-|          1975        |          Sings Precious Memories        |         |         |         |
-|          1975        |          John R. Cash        |         |         |         |
-|          1975        |          Look at Them Beans        |          38        |         |         |
-|          1975        |          Strawberry Cake (live)        |          33        |         |         |
-|          1976        |          One Piece at a Time        |          2        |          185        |         |
-|          1977        |          The Last Gunfighter Ballad        |          29        |         |         |
-|          1977        |          The Rambler        |          31        |         |         |
-|          1978        |          I Would Like to See You Again        |          23        |         |         |
-|          1978        |          Gone Girl        |         |         |         |
-|          1979        |          Silver        |          28        |         |         |
-|          1980        |          Rockabilly Blues        |         |         |         |
-|          1980        |          Classic Christmas        |         |         |         |
-|          1981        |          The Baron        |          24        |         |         |
-|          1982        |          The Adventures of Johnny Cash        |         |         |         |
-|          1983        |          Johnny 99        |         |         |         |
-|          1985        |          Rainbow        |         |         |         |
-  
-##### Independent label Gospel / Christmas albums
-  
-  |          Year        |          Album        |          US Country        |          Label        |
-|---|---|---|---|
-|          1979        |          A Believer Sings the Truth        |          43        |          Cachet        |
-|          1984        |          I Believe        |         |  |
-|          1986        |          Believe in Him        |         |          Word        |
-|          1991        |          Johnny Cash Country Christmas        |         |          Delta        |
-|          1992        |          Return to the Promised Land        |         |          Renaissance        |
-  
-##### Mercury Records
+
+| Year | Album | Chart Positions |  | RIAA |
+| --- | --- | --- | --- | --- |
+|  |  | US Country | US 200 |  |
+| 1959 | The Fabulous Johnny Cash |  |  |  |
+| 1959 | Hymns by Johnny Cash |  |  |  |
+| 1959 | Songs of Our Soil |  |  |  |
+| 1960 | Ride This Train |  |  |  |
+| 1960 | Now, There Was a Song! |  |  |  |
+| 1961 | The Lure of the Grand Canyon |  |  |  |
+| 1962 | Hymns from the Heart |  |  |  |
+| 1962 | The Sound of Johnny Cash |  |  |  |
+| 1963 | Blood, Sweat, and Tears |  | 80 |  |
+| 1963 | Ring of Fire: The Best of Johnny Cash | 1 | 26 | Gold |
+| 1963 | The Christmas Spirit |  | 7 |  |
+| 1964 | I Walk the Line | 1 | 53 | Gold |
+| 1964 | Bitter Tears: Ballads of the American Indian | 2 | 47 |  |
+| 1965 | Orange Blossom Special | 3 | 49 |  |
+| 1965 | Sings the Ballads of the True West |  |  |  |
+| 1966 | Everybody Loves a Nut | 5 | 88 |  |
+| 1966 | Happiness Is You | 10 |  |  |
+| 1967 | Carryin' On with Johnny Cash and June Carter | 5 | 194 |  |
+| 1968 | From Sea to Shining Sea | 9 |  |  |
+| 1968 | At Folsom Prison (live) | 1 | 13 | 3× Multi-Platinum |
+| 1968 | Heart of Cash |  |  |  |
+| 1968 | The Holy Land | 6 | 54 |  |
+| 1969 | At San Quentin (live) | 1 | 1 | 3× Multi-Platinum |
+| 1970 | Hello, I'm Johnny Cash | 1 | 6 | Gold |
+| 1970 | The Johnny Cash Show (live) | 1 | 44 | Gold |
+| 1970 | I Walk the Line – Movie Soundtrack | 9 | 176 |  |
+| 1970 | Little Fauss and Big Halsy – Movie Soundtrack |  |  |  |
+| 1971 | Man in Black | 1 | 56 |  |
+| 1972 | A Thing Called Love | 2 | 112 |  |
+| 1972 | America: A 200-Year Salute in Story and Song | 3 | 176 |  |
+| 1972 | The Johnny Cash Family Christmas |  |  |  |
+| 1972 | International Superstar |  |  |  |
+| 1973 | På Österåker (live) |  |  |  |
+| 1973 | Any Old Wind That Blows | 5 | 188 |  |
+| 1973 | The Gospel Road | 12 |  |  |
+| 1973 | Johnny Cash and His Woman | 32 |  |  |
+| 1974 | Ragged Old Flag | 16 |  |  |
+| 1974 | Junkie and the Juicehead Minus Me | 48 |  |  |
+| 1975 | The Children's Album |  |  |  |
+| 1975 | Sings Precious Memories |  |  |  |
+| 1975 | John R. Cash |  |  |  |
+| 1975 | Look at Them Beans | 38 |  |  |
+| 1975 | Strawberry Cake (live) | 33 |  |  |
+| 1976 | One Piece at a Time | 2 | 185 |  |
+| 1977 | The Last Gunfighter Ballad | 29 |  |  |
+| 1977 | The Rambler | 31 |  |  |
+| 1978 | I Would Like to See You Again | 23 |  |  |
+| 1978 | Gone Girl |  |  |  |
+| 1979 | Silver | 28 |  |  |
+| 1980 | Rockabilly Blues |  |  |  |
+| 1980 | Classic Christmas |  |  |  |
+| 1981 | The Baron | 24 |  |  |
+| 1982 | The Adventures of Johnny Cash |  |  |  |
+| 1983 | Johnny 99 |  |  |  |
+| 1985 | Rainbow |  |  |  |
+
+### Independent label Gospel / Christmas albums
+
+| Year | Album | US Country | Label |
+| --- | --- | --- | --- |
+| 1979 | A Believer Sings the Truth | 43 | Cachet |
+| 1984 | I Believe |  |  |
+| 1986 | Believe in Him |  | Word |
+| 1991 | Johnny Cash Country Christmas |  | Delta |
+| 1992 | Return to the Promised Land |  | Renaissance |
+
+### Mercury Records
 
 Cash was signed with Mercury between 1987 and 1990, and recorded four albums of mostly new material, and also rerecorded many of his classic Sun and Columbia songs.
-  
-  |          Year        |          Album        |          US Country        |
-|---|---|---|
-|          1987        |          Johnny Cash Is Coming to Town        |          36        |
-|          1987        |          Classic Cash: Hall of Fame Series        |         |
-|          1988        |          Water from the Wells of Home        |          48        |
-|          1989        |          Boom Chicka Boom        |         |
-|          1991        |          The Mystery of Life        |          70        |
-|          1994        |          Wanted Man        |         |
-|          1996        |          Johnny Cash: The Hits        |          75        |
-|          1998        |          The Best of Johnny Cash        |         |
-|          2000        |          The Mercury Years        |         |
-|          2002        |          Johnny Cash & Friends        |         |
-  
-##### American Recordings
+
+| Year | Album | US Country |
+| --- | --- | --- |
+| 1987 | Johnny Cash Is Coming to Town | 36 |
+| 1987 | Classic Cash: Hall of Fame Series |  |
+| 1988 | Water from the Wells of Home | 48 |
+| 1989 | Boom Chicka Boom |  |
+| 1991 | The Mystery of Life | 70 |
+| 1994 | Wanted Man |  |
+| 1996 | Johnny Cash: The Hits | 75 |
+| 1998 | The Best of Johnny Cash |  |
+| 2000 | The Mercury Years |  |
+| 2002 | Johnny Cash & Friends |  |
+
+### American Recordings
 
 The American Recordings series is produced by Rick Rubin and contains the only newly-recorded material released after 1990. These albums are known for their relaxed, laidback feel and for featuring many covers and collaborations with other well-known artists. One song from these sessions, “A Satisfied Mind,” was used in the Tarantino movie _Kill Bill Volume 2_ and has only been released on the soundtrack.
-  
-  |          Year        |          Album        |          Chart Positions        |  |          RIAA        |
-|---|---|---|---|---|
-|  |  |          US Country        |          US 200        |  |
-|          1994        |          American Recordings        |          23        |          110        |          –        |
-|          1996        |          Unchained        |          26        |          170        |          –        |
-|          1998        |          VH1 Storytellers: Johnny Cash and Willie Nelson (live)        |          25        |          150        |          –        |
-|          2000        |          American III: Solitary Man        |          11        |          88        |          –        |
-|          2002        |          American IV: The Man Comes Around        |          2        |          22        |          Platinum        |
-|          2003        |          Unearthed        |          33        |          –        |          Gold        |
-|          2004        |          My Mother's Hymn Book        |          27        |          194        |          –        |
-|          2006        |          American V: A Hundred Highways        |          1        |          1        |          Gold        |
-  
-##### Awards and honors
+
+| Year | Album | Chart Positions |  | RIAA |
+| --- | --- | --- | --- | --- |
+|  |  | US Country | US 200 |  |
+| 1994 | American Recordings | 23 | 110 | – |
+| 1996 | Unchained | 26 | 170 | – |
+| 1998 | VH1 Storytellers: Johnny Cash and Willie Nelson (live) | 25 | 150 | – |
+| 2000 | American III: Solitary Man | 11 | 88 | – |
+| 2002 | American IV: The Man Comes Around | 2 | 22 | Platinum |
+| 2003 | Unearthed | 33 | – | Gold |
+| 2004 | My Mother's Hymn Book | 27 | 194 | – |
+| 2006 | American V: A Hundred Highways | 1 | 1 | Gold |
+
+{{< figure src="/images/2008/11/johnny-cash-15-2.jpg" align="center" width="318" height="420" alt="Johnny Cash at the Allentown Fair in 1971" caption="Johnny Cash at the Allentown Fair in 1971. [Allentown Fair](https://commons.wikimedia.org/wiki/File:1971_-_Johnny_Cash_-_Allentown_fair_-_Allentown_PA.jpg) · Public domain · Resized." >}}
+
+## Awards and honors
 
 Cash received multiple Country Music Awards, Grammys, and other awards, in categories ranging from vocal and spoken performances to album notes and videos.
-  
-  [![san-diego-johnny-cash](/images/2013/03/san-diego-johnny-cash.jpg?w=300)](/images/2013/03/san-diego-johnny-cash.jpg)In a career that spanned almost five decades, Cash was the personification of country music to many people around the world. Cash was a musician who was not tied to a single genre. He recorded songs that could be considered rock and roll, blues, rockabilly, folk, and gospel, and exerted an influence on each of those genres. Moreover, he had the unique distinction among country artists of having “crossed over” late in his career to become popular with an unexpected demographic, young indie and alternative rock fans. His diversity was evidenced by his presence in three major music halls of fame: the Nashville Songwriters Hall of Fame (1977), the Country Music Hall of Fame (1980), and the Rock and Roll Hall of Fame (1992). Only thirteen performers are in both of the last two, and only Hank Williams Sr., Jimmie Rodgers, and Bill Monroe share the honor with Cash of being in all three. However, only Cash was inducted into the Rock and Roll Hall of Fame in the regular manner, unlike the other country members, who were inducted as “early influences.” His pioneering contribution to the genre has also been recognized by the Rockabilly Hall of Fame. He received the Kennedy Center Honors in 1996. Cash stated that his induction into the Country Music Hall of Fame, in 1980, was his greatest professional achievement.
+
+In a career that spanned almost five decades, Cash was the personification of country music to many people around the world. Cash was a musician who was not tied to a single genre. He recorded songs that could be considered rock and roll, blues, rockabilly, folk, and gospel, and exerted an influence on each of those genres. Moreover, he had the unique distinction among country artists of having “crossed over” late in his career to become popular with an unexpected demographic, young indie and alternative rock fans. His diversity was evidenced by his presence in three major music halls of fame: the Nashville Songwriters Hall of Fame (1977), the Country Music Hall of Fame (1980), and the Rock and Roll Hall of Fame (1992). Only thirteen performers are in both of the last two, and only Hank Williams Sr., Jimmie Rodgers, and Bill Monroe share the honor with Cash of being in all three. However, only Cash was inducted into the Rock and Roll Hall of Fame in the regular manner, unlike the other country members, who were inducted as “early influences.” His pioneering contribution to the genre has also been recognized by the Rockabilly Hall of Fame. He received the Kennedy Center Honors in 1996. Cash stated that his induction into the Country Music Hall of Fame, in 1980, was his greatest professional achievement.
 
 In 2008, Johnny Cash was inducted into the Hit Parade Hall of Fame.
 
-#### Hall of Fame Inductions
+### Hall of Fame Inductions
 
 *   1977 – Nashville Songwriters Hall of Fame
 *   1980 – Country Music Hall of Fame
 *   1992 – Rock and Roll Hall of Fame
 
-#### Country Music Association
+### Country Music Association
 
 *   1968 – Album of the Year, _At Folsom Prison_
 *   1969 – Vocal Group of the Year, with June Carter
@@ -361,7 +363,7 @@ In 2008, Johnny Cash was inducted into the Hit Parade Hall of Fame.
 *   2003 – Single of the Year, “Hurt”
 *   2003 – Album of the Year, _American IV: The Man Comes Around_
 
-#### Grammy Awards
+### Grammy Awards
 
 *   1968 – Best Country & Western Performance, Duet, Trio Or Group, “Jackson” (with June Carter Cash)
 *   1969 – Best Male Country Vocal, “Folsom Prison Blues”
@@ -381,24 +383,24 @@ In 2008, Johnny Cash was inducted into the Hit Parade Hall of Fame.
 *   2006 – Best Boxed or Special Limited Edition Package, “The Legend”
 *   2008 – Best Short Form Video, “God's Gonna Cut You Down”
 
-#### Americana Music Association
+### Americana Music Association
 
 *   2002 – First Amendment Center “Spirit of Americana” Free Speech Award
 *   2003 – Song of the Year (Artist), “Hurt”
 *   2003 – Album of the Year, _American IV: The Man Comes Around_ (Lost Highway)
 
-#### MTV Awards
+### MTV Awards
 
 In 2003 the video for Hurt, which was a cover of a Nine Inch Nails song, was nominated for six MTV awards and won the Best Cinematography category.
 
-#### Miscellaneous awards
+### Miscellaneous awards
 
 *   1985 – Single of the Year, “Highwayman” (with The Highwaymen) – Academy Of Country Music
 *   1989 – Living Legend – Music City News
 *   1991 – The Spoken Word – Angel Award (Cash's reading of the New Testament)
 *   2004 – Recorded Event Of The Year – International Bluegrass Music Association (IBMA)
 
-#### References
+## References
 
 1.  [“Johnny Cash's Story,”](http://www.countrymusichalloffame.com/site/inductees.aspx?cid=107#) Country Music Hall of Fame
 2.  Dalton, Stephanie. 15 Jan 2006. [“Walking the line back in time.”](http://heritage.scotsman.com/people.cfm?id=66542006) _Scotsman.com_. Retrieved 28 June 2007.
@@ -428,16 +430,16 @@ In 2003 the video for Hurt, which was a cover of a Nine Inch Nails song, was nom
 26.  Urbanski, Dave. _The Man Comes Around: The Spiritual Journey of Johnny Cash_. New York: Relevant Books. ISBN 0-9729276-7-0.
 27.  Cash, Johnny; Patrick Carr (1997). _Cash: The Autobiography_. Harper Collins. ISBN 0-06-101357-9.
 
-##### Works published
+### Works published
 
 *   Cash, Johnny. _Man in Black: His Own Story in His Own Words_. Grand Rapids: Zondervan, 1975. ISBN 99924-31-58-X.
 *   Cash, Johnny, with Patrick Carr. _Cash: The Autobiography_. New York: Harper Collins, 1997. ISBN 0-06-101357-9.
 *   Cash, Johnny, with June Carter Cash. _Love_ liner notes. New York: Sony, 2000. ASIN B00004TB8A.
 *   Turner, Steve. _The Man Called Cash: The Life, Love, and Faith of an American Legend_. Nashville, Thomas Nelson, 2004. (The Authorized Biography).
 
-[![Johnny&JuneGrave2-719733](/images/2013/03/johnnyjunegrave2-719733.jpg?w=300)](/images/2013/03/johnnyjunegrave2-719733.jpg)
+{{< figure src="/images/2008/11/johnny-cash-more6-1.jpg" align="center" width="480" height="360" alt="Johnny Cash and June Carter Cash’s graves in Hendersonville, Tennessee" caption="Johnny Cash and June Carter Cash’s graves in Hendersonville, Tennessee. [NateWinkleman](https://commons.wikimedia.org/wiki/File:JohhnyJuneCash.jpg) · Public domain · Resized." >}}
 
-#### External links
+## External links
 
 *   [Official Website](http://www.johnnycash.com/)
 *   [Official Johnny Cash Lost Highway Artist Page](http://www.losthighwayrecords.com/johnnycash/)

@@ -8,10 +8,11 @@ shortlink: https://g.omid.dev/1n5OuST
 tags:
   - Music
 
-categories: 
+categories:
   - Cozy Corner
 ---
-[![40850_bio_-_dj_tiesto_01](/images/2008/05/40850_bio_-_dj_tiesto_01.jpg)](/images/2008/05/40850_bio_-_dj_tiesto_01.jpg)
+
+{{< figure src="/images/2008/05/tiesto-winterworld.jpg" align="center" width="375" height="500" alt="Tiësto at Winterworld in 2005" caption="Tiësto at Winterworld in 2005. [CaptainPicard](https://commons.wikimedia.org/wiki/File:DJ_Tiesto2005.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized." >}}
 
 **Tiësto** (IPA: /tiɛsto/; born **Tijs Verwest** (IPA: /tɛɪs vɛɹʋɛst/) on January 17, 1969 in Breda, North Brabant, Netherlands) is one of the world's most famous trance DJs and producers in the electronic dance music scene. Although he has used many aliases in the past, he is best known for his work as **DJ Tiësto**. On his latest productions, however, he has dropped the “DJ” label and he is now known simply as “Tiësto”, an alias which is an Italian twist on his childhood nickname.
 
@@ -19,17 +20,17 @@ His accomplishments include being voted “World’s No.1 DJ ” 3 consecutive t
 
 Tiësto's motto is: “_I feel the energy from the crowd and I try to give it back, to create a unity._”
 
-#### History
+## History
 
-##### Early years (1985–2000)
+### Early years (1985–2000)
 
 Tijs Verwest had an interest for music since the age of twelve. When he was twenty he decided to dedicate more time to it and began DJing professionally at school parties and then moved on to become a resident DJ between 1985 and 1994 at several clubs in the Netherlands after his manager and friend Wilfred encouraged him. During these years, he produced hardcore/gabber tracks under aliases such as Da Joker and DJ Limited. However, it was at _The Spock_, a small club in Breda, where he was able to fine-tune his own style by playing in a separate room from 10 pm until 4 am on weekends. In the beginning of his carrier as DJ he mostly played new beat and acid house, and many Madonna songs because her music shows that she likes to dance. Before the release of her album there where already dancemixes like Vogue which was one of the songs of Spock. He was discovered by the GM of Rotterdam-based _Basic Beat Recordings_, Tiësto released his first of five mix CDs as a part of the label's Forbidden Paradise series.
 
 In the mid-1990s, he started to produce trance, which led to his breakthough in 1995 when he started building mixed compilations, something nobody else did at that time. Tiësto describes his Magik (series) as part of his breakthrough, but since the labels only want their own songs in the deejay mixes, in 1997 he and Arny Bink co-founded Black Hole Recordings to support his work releasing a series of singles under various aliases. Black Hole Recordings and its sub-label Magik Muzik continue to sign Tiësto's vision of trance – producing musicians and DJs such as Cor Fijneman, Ton TB, and Mark Norman and also Joe Cheang. During this period, DJ Tiësto had been releasing the Magik series, which has had seven installments starting in 1997 and ending in 2001, after this Tiësto began releasing the In Search of Sunrise series, that is a compilation of Tiësto's mixes with tracks from other DJ's. In 1999, Tiësto joined forces with fellow Dutch deejay Ferry Corsten to create the trance based duo of Gouryella. To highlight the importance in the expansion of the trance environment at the time, there were 20 different CD releases of the 4 Gouryella tracks from 9 different labels. Since November 1999 he monthly performed as a resident in Gatecrasher at Leeds, one of the most popular clubs of England.  In 1999 he also played in a 12-hour set, being his longest lasting concert in Amsterdam.
 
-##### Rise to fame (2000–2004)
+### Rise to fame (2000–2004)
 
-[![dj+tiesto+club+life](/images/2008/05/dj+tiesto+club+life-300x300.jpg)](/images/2008/05/dj+tiesto+club+life.jpg)
+{{< figure src="/images/2008/05/tiesto-6-49.jpg" align="center" width="480" height="320" alt="Tiësto performing in 2004" caption="Tiësto performing in 2004. [Patrick Savalle](https://commons.wikimedia.org/wiki/File:Tiesto_2004.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
 
 Late in 2000, Tiësto decided to concentrate on his personal work and left Corsten by himself to write and produce Gouryella's next single with John Ewbank, the record company was demanding more tracks and neither Tiësto or Ferry could work together at the time. Tiësto introduced Armin van Buuren, Johan Gielen and Ferry Corsten to the mainstream with his first compilations and the _In Trance We Trust (series)_. Summerbreeze became Tiësto's debute dj mix album in the United States with the help of a contract signed to Nettwerk. Summerbreeze featured his remix of Delerium's Silence, it spent four weeks in the United Kingdom's Top Ten chart, it reached number three in the Billboard dance chart and is still an epic track. In early 2001, Tiësto broke a world record by drinking “31 cans of Red Bull in 24 hours”, he admitted he would never try and break it again.
 
@@ -37,22 +38,21 @@ Tiësto's fame started to rise in the early 2000s after his set at the first ID&
 
 His fame continued to skyrocket in the early 2000s following his six-hour “Tiësto Solo” sets which he performed without other DJs or opening acts. This idea, of one DJ playing alone to a large crowd, was brought to its pinnacle when Tiësto was the first DJ to hold a solo concert in a stadium; on May 10, 2003, he performed for over 25,000 people in Arnhem's Gelredome. This concert was later called “Tiësto in Concert”, the event was an enormous success. He repeated the same type of concert the following year during two consecutive nights in late October. In addition to holding these two concerts for 35,000 of his fans, he held another concert for a crowd of 20,000 in Hasselt, Belgium the following week. DVDs of both his May 10, 2003 and October 30, 2004 concerts have been released, having the other DVD titled “Tiësto In Concert 2”. The DVD's show the journey from the first idea to the main event, it features live performances by Andain, Dinand Woesthoff, and Jan Johnston. The event includes live music and dancers performing at different times throughout the set. The theme of the event is a mystical, musical journey around the world based on the theme of _Magik_.  It consists of 200+ minutes of performances with a second disc with special features, It includes a behind-the-scenes looking at _The Making Of the event_, the music video for his song “Traffic” and TV Commercials for the event. The second DVD has performance from Matt Hales from Aqualung and violin player DJ Mason, Micha Klein and the Bulgarian Children of Orpheus choir. During this period he was crowned as “No. 1. DJ in the World” by DJ Magazine (UK) in 2002, 2003, and 2004. In 2004 he released his second artist album Just Be, which featured his first single _Traffic_ which is the first non-vocal track to reach number one spot in the Dutch national charts for 23 years. Tiësto and Kirsty Hawkshaw's production and single _“Just Be”_ appeared in the Nip / Tuck: Original TV Soundtrack, and _“Love Comes Again”_ was used in a Coca-Cola commercial in Holland. Tiësto's remix of the Kane song “Rain Down on Me” is featured in the game FIFA Football 2004. In support to his Just Be album, he played at Breda, Eindhoven, Utrecht, and Amsterdam, this stops were later named Tiësto – Just Be: Train Tour, this tour was not planned for people to know about it. On May 20, Ascension Day, when he got on the train in his hometown of The Hague to go to Breda, he was honored by the mayor and the citizens, he was then named an officer in the name of the royal family Oranje-Nassau.
 
-###### Olympics Opening Ceremony
-
-[![Olympic_flame_at_opening_ceremony](/images/2008/05/Olympic_flame_at_opening_ceremony-300x214.jpg)](/images/2008/05/Olympic_flame_at_opening_ceremony.jpg)
+#### Olympics opening ceremony
 
 The Athens Organizing Committee for the Olympic Games (ATHOC) asked Tiësto to perform at the Olympic Games, making him the first DJ to play live on stage at an Olympic Games at the 2004 Summer Olympics Opening Ceremony in Athens for 90 minutes.
 
 Tiësto flew to Athens in January 2004 to have a meeting with the ATHOC. The reason why they asked him to perform was because of his Tiësto in Concert DVD which caught their attention, he was asked to write more tracks based on his opening tune Adagio for Strings which could fit in with the Olympic spirit and combine the classical with the modern age; They also request him to play his own produced music. The first rehearsal was on Saturday 7, August for an empty stadium, the second rehearsal was on Sunday 8 with 35,000 volunteers, alot of the people recognized some tracks like Traffic and Adagio for Strings. The last rehearsal included almost 60,000 people in the stadium which was on Tuesday 10, there were some technical problems, the mixer broke down, the monitors dropped out a couple of times and the music in the stadium was not continuously on the right volume.
 
 > “The opportunity to perform my music for billions of people around the globe will be the greatest highlight of my life, I am honoured to be part of the biggest sports event in the world.”
+>
 > – said Tiësto about the ATHOC.
 
 During the parade on Friday 13, all participating nations introduced their athletes which were over 10,500 in total and 80,000 in the public, only 75,000 knew about dance music. During the course of his performance the Dutch athletes started dancing in front of the DJ booth and had to be moved on by officials. The performance included new tracks produced especially for the Opening Ceremony and songs that were created to compliment the spirit and theme of the Ceremony. A condensed studio-recorded album of the songs played on the Olympic set was later released, including new songs especially composed for the occasion, entitled _Parade of the Athletes_ in October 2004. In the liner notes, he noted the IOC requested to him that the music not contain any lyrics as they could be inadvertently misinterpreted.
 
-##### Concerts and side work (2005-2006)
+### Concerts and side work (2005-2006)
 
-[![tiesto](/images/2008/05/tiesto-300x198.jpg)](/images/2008/05/tiesto.jpg)
+{{< figure src="/images/2008/05/tiesto-coachella.jpg" align="center" width="520" height="390" alt="Tiësto at Coachella in 2007" caption="Tiësto at Coachella in 2007. [Scott Penner](https://commons.wikimedia.org/wiki/File:Tiesto_-_April_29%2C_2007.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
 
 In January 6 Tiësto performed in an outdoor fundraiser in De Dam, Amsterdam, the event was free and many famous Dutch artists like Dinand Woesthoff, Bløf, Acda & De Munnik, Di-rect, Berget Lewis, Xander de Buisonjé and Trijntje Oosterhuiswere involved in it to provide financial aid to the people who suffered from the tsunami in Asia. All profits made of all TV commercials and live broadcast were given to the organisations collecting the relief funds. On April 16, 2005, Disneyland Resort Paris who had recently ignaurated the Space Mountain: Mission 2, had invited Tiësto to celebrate the launch of the ride by offering a live concert in Disneyland Park. Tiësto performed a special remix of the Space Mountain: Mission 2 soundtrack, as well as many of his own tracks. _Tiësto's Space Mountain: Mission 2 Concert_ also featured French deejay Bob Sinclar, the park would re-open for Tiësto's fans so they could stay for the 3 hour concert. A sculpture of Tiësto was placed behind a turntable where Madame Tussauds visitors can mix Tiësto's music together with the man himself and he also won and Edison music award in the category Best Dance. The Dutch national soccer competition is the most viewed program on Dutch television, Tiësto is the first potential artist to become an inspiration to the programs directors which created a tune based on his performance in the Olympic Games. The tune “Match of the day” was played in all soccer stadiums before each match when the teams entered the field.
 
@@ -66,9 +66,9 @@ In September Tiësto is diagnosed with pericardium, subsequently he had to cance
 
 In April 2006 Tiësto was named the official worldwide ambassador for the Dance4Life foundation promoting awareness of HIV/AIDS. DJ Tiësto, as the foundation's ambassador has helped the organization with fundraising along with recording the track “Dance4life”, which marks the beginning of “Elements of Life”, his future album at this time. The foundation consists on a better way of living with safe sex in exchange of entertainment to the young crowd.The song charted #1 twice in the Bulgarian Singles Chart and #3 in the Dutch Top 40.
 
-##### _Elements of Life_ era (2007–present)
+### _Elements of Life_ era (2007–present)
 
-[![tiesto_elements_of_life2](/images/2008/05/tiesto_elements_of_life2-300x210.jpg)](/images/2008/05/tiesto_elements_of_life2.jpg)
+{{< figure src="/images/2008/05/tiesto-elements-of-life.jpg" align="center" width="520" height="347" alt="Tiësto on the Elements of Life tour in 2007" caption="Tiësto on the Elements of Life tour in 2007. [Nestland](https://commons.wikimedia.org/wiki/File:DJ_Ti%C3%ABsto_2007.JPG) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Resized." >}}
 
 On April 6, 2007 Tiësto began presenting a new weekly two-hour radio show called “Tiësto's Club Life” on Dutch radio station Radio 538. XM Satellite Radio in the United States later started broadcasting the show on Channel 81 BPM as part of their “Global Domination” lineup on Saturday nights. The show is broadcast on Radio 538 on Friday nights between 22:00 CET and midnight and on BPM on Saturday nights between 8:00 PM EST and 10:00 PM EST. The first hour is also available as a podcast on the Radio 538 website and on iTunes audio podcasts.
 
@@ -81,6 +81,7 @@ Streamline Studios, an independent game developer and digital content provider f
 Tiësto and Reebok introduced the new ‘Tiësto shoe' in November 2007. The shoebox comes with a special limited-edition Tiësto & Reebok CD, containing the Elements of Life album and the bonus disc. Only 1000 pair units were available for sale in Netherlands. Previously Tiësto & Reebok had released “Run the DJ Tiësto”, which consisted of another shoe release with Tiësto as one of the designers. He now owns a line of Reebok RBK shoes and was recently tapped by Microsoft to launch its new Vista operating system for the Dutch market, placing him on par with Robbie Williams, who performed a similar duty in the United Kingdom. The partnership includes a Vista application built especially for Tiësto, which had more than a thousand downloads from his website a day during its first week of availability. It has a Tiësto toolbar for sorting, a plug-in application which allows fans to be informed with the DJ in real-time and get live alerts on gigs, appearances and new music. Tiësto introduced the application at the Jan. 29 Vista launch event in Amsterdam. His last three full-length releases broke the 70,000-unit mark, and 2003 2CD compilation _“Nyana”_ recently hit 87,000, according to Nielsen SoundScan.
 
 > “It's the place to be when it comes to the most crazy and energetic parties”
+>
 > – said Tiësto.
 
 Tiësto anounced he will be the resident at Priviledge, Ibiza every Monday, starting on the 7th of July until the 22nd of September. The gigs consist of four hour sets in the style of his In Search of Sunrise (series). In 2007 he had released In Search of Sunrise 6: Ibiza which was inspired by the island. The residencies will also feature the performance of guest deejays, all selected by Tiësto, such as Chris Lake, Andy Duguid, Mat-Zo, Cosmic Gate, Alex Kunnari and Sander van Doorn. There will be exclusive appearances by Fonzerelli, and Airbase. In the backroom of Privilege, Riley & Durant will present Electric Playground, supported by Galaxy FM.
@@ -89,13 +90,14 @@ In April 28, Tiësto released Elements of Life: Remixed, a recompilation of the 
 
 In 2008, Tiësto announced his In Search of Sunrise: North American Summer Tour 2008, the tour will be presented by Armani Exchange on May 23rd and ending on July 4 at the Bonnaroo Music and Arts Festival on Friday 13, June and ETD Pop Festival in San Fransisco. This tour is in support of his upcoming In Search of Sunrise (series) compilation, which is part of a sponsorship partnership, with exclusive apparel and a limited edition 3 CD set. An exclusive best of CD from the DJ’s own imprint Black Hole Recordings, called “10 Years of Black Hole Recordings” will be released later in the year. Armani will also sell an exclusive Tiësto branded tour T-shirt, and the artist will perform at three A|X in-stores during the tour. The tour is based on his previoulsy released In Search of Sunrise 6: Ibiza and his upcoming In Search of Sunrise 7: Asia compilation.
 
-### DISCOGRAPHY
+## Discography
 
-#### Albums
+### Albums
 
 During Tiësto's career, he has released three well known albums, after spending years searching for his personal style and working with deejays like Armin van Buuren (as Alibi) and Ferry Corsten (as Gouryella) he decided it was time to focus on his solo work. In 1997 with the help of Arny Bink, co-founder of Black Hole Recordings, Tiësto was able to compile various styles of electronic music like trance, techno and house.  Tiësto decided to create a sub-label, known as Magik Muzik; The label exclusively began releasing his personal work, later on he included the work of other acclaimed artists like Jes Brieden and Phynn. Magik Muzik considers the 2001 anthem _“Flight 643”_, his artist album In My Memory, and tracks from Umek, Mark Norman and Mojado to be the best releases the label has had.
 
 > “Everything on Magik Muzik is what you'll find in my sets, which makes it more of my own little project.”
+>
 > – says Tiësto.
 
 In My Memory produced five major hits in Tiësto's career, the album was released from 2001 to 2003. The singles which launched his career were Dallas 4PM, Flight 643, Obsession, Lethal Industry and Suburban Train. A remix album was released later on and it charted #12 in the US Hot Dance Club Play  After becoming the _“No. 1 DJ in the world”_ according to DJMag for three consecutive years, he released in 2004 his second studio album, entitled Just Be. The album contained a number one hit: its single “Traffic” . “Traffic” was the first instrumental track to reach the top spot in his homeland of Holland in 23 years. The album also brought a new trance anthem known as Adagio for Strings, it is a remake of Samuel Barbers classical song Adagio for Strings which was adapted from its original format. By early 2004 Tiësto reached the peak in his career in Europe and had begun releasing his music in the United States and other countries from The Americas. In addition to this, a huge event made the release of the album Parade of the Athletes possible, as it was released worldwide in October 2004, it contains the music from Tiësto's set at the 2004 Summer Olympics Opening Ceremony, and new tracks. Simultaneously, the title song of his Just Be artist album started to climb the lists was heard on the dancefloors everywhere. By the end of the year, he released an unmixed version of Parade of the Athletes, it featured the same tracks in its complete 12″ versions.
@@ -113,7 +115,7 @@ The following list contains studio albums, remix albums and compilation albums p
 * _Elements of Life_ (2007)
 * _Elements of Life: Remixed_ (2008)
 
-#### Compilations
+### Compilations
 
 Tiësto is best known for his Magik (series) and his In Search of Sunrise (series), his latest releases are In Search of Sunrise 6: Ibiza and In Search of Sunrise 5: Los Angeles, ISOS6 reached #46 in the Austria Albums Top 75 and ISOS5 reached #59. In 1995 Tiësto released Forbidden Paradise 3: The Quest for Atlantis, there is little known about if there where two other volumes of the Forbidden Paradise (series) but four other volumes were released since the first one. Tiësto has also worked on three _“Lost Treasures”_ compilations, and two _“Space Age”_ DJ mixes.
 
@@ -122,9 +124,10 @@ Tiësto's fame started to rise in the late 1990s after his set at the first ID&T
 In Search of Sunrise 7: Asia is Tiësto's upcoming compilation mix, It it set to be released on June 10, 2008, and to be followed by a North American Tour during all of June. In 2008, Tiësto announced his In Search of Sunrise: North American Summer Tour 2008, the tour will be presented by Armani Exchange on May 23rd and ending on July 4 at the Bonnaroo Music and Arts Festival on Friday 13, June. This tour is in support of his upcoming In Search of Sunrise (series) compilation, which is part of a sponsorship partnership, with exclusive apparel and a limited edition 3 CD set. An exclusive best of CD from the DJ’s own imprint Black Hole Recordings, called “10 Years of Black Hole Recordings” will be released later in the year. Armani will also sell an exclusive Tiësto branded tour T-shirt, and the artist will perform at three A|X in-stores during the tour.
 
 _This list contains compilation albums and DJ mixes produced by Tiësto._
+
 _See also: Magik (series) and In Search of Sunrise (series)_
 
-**From _1990s_**
+#### From the 1990s
 
 * Forbidden Paradise 3: The Quest for Atlantis (1995)
 * Forbidden Paradise 4: High as a Kite (1995)
@@ -145,7 +148,7 @@ _See also: Magik (series) and In Search of Sunrise (series)_
 * DJ's For Warchild (1999)
 * In Search of Sunrise (1999)
 
-**From _2000s_**
+#### From the 2000s
 
 * Magik Five: Heaven Beyond (2000)
 * Magik Six: Live in Amsterdam (2000)
@@ -164,11 +167,11 @@ _See also: Magik (series) and In Search of Sunrise (series)_
 * In Search of Sunrise 6: Ibiza (2007)
 * In Search of Sunrise 7: Asia (2008)
 
-#### Singles
+### Singles
 
 _This list contains singles by Tiësto, his aliases and co-productions, it does not contain singles which were remixed; For remixed singles look at **Remixes** section._
 
-**From _1990s_**
+#### From the 1990s
 
 * 1994 “Extacy”
 * 1994 “Spiritual Wipe Out” (as _Da Joker_)
@@ -208,7 +211,7 @@ _This list contains singles by Tiësto, his aliases and co-productions, it does 
 * 1999 “We Came” (as _Vimana_)
 * 1999 “Lethal Industry”
 
-**From _2000s_**
+#### From the 2000s
 
 * 2000 “Dreamtime” (as _Vimana_)
 * 2000 “Tenshi” (as _Gouryella_)
@@ -241,7 +244,7 @@ _This list contains singles by Tiësto, his aliases and co-productions, it does 
 * 2007 “Sweet Things” (feat. Charlotte Martin)
 * 2008 “Somewhere Inside” (as _Allure_)
 
-#### B-sides
+### B-sides
 
 _This list contains B-Sides, produced by Tiësto, his aliases and co-productions._
 
@@ -302,7 +305,7 @@ _This list contains B-Sides, produced by Tiësto, his aliases and co-productions
 * 2005 A Tear In The Open B-Side of _“UR”_
 * 2006 Flight 643 B-Side of _“Lethal Industry”_
 
-#### Music videos
+### Music videos
 
 _This list contains official music videos by Tiësto, his aliases, co-productions and remixes._
 
@@ -326,12 +329,12 @@ _This list contains official music videos by Tiësto, his aliases, co-production
 * 2007 “Break My Fall”
 * 2008 “Ride (Tiësto Radio Edit)”
 
-#### Live albums
+### Live albums
 
 * 1999 DJ Tiësto Live at Innercity: Amsterdam RAI
 * 2003 We Can Not Get Enough! Dance Valley #9
 
-#### Video albums
+### Video albums
 
 * 1999 DJ Tiësto Live at Innercity: Amsterdam RAI (VHS) #71 Dutch Charts
 * 2001 Underground Trance – Special Appearance & Magikal Remake By Tiësto (DVD + 2 CD)
@@ -341,13 +344,13 @@ _This list contains official music videos by Tiësto, his aliases, co-production
 * 2004 Tiësto in Concert 2 (2xDVD)
 * 2008 Elements of Life World Tour DVD (DVD & Blu-ray) #40 Germany Albums Top 50
 
-#### Tribute albums
+### Tribute albums
 
 * 2005 Best & New 2005
 * 2008 Tiësto: iTunes Essentials
 * 2008 10 Years of Black Hole Recordings expected release
 
-#### Remixes
+### Remixes
 
 _This list contains remixes by Tiësto, his aliases and co-productions._
 
@@ -443,7 +446,7 @@ _This list contains remixes by Tiësto, his aliases and co-productions._
 * 1998 The MacKenzie – Innocence (DJ Tiësto's Magikal Remake)
 * 1995 West & Storm – Dans La Boîte (DJ Tiësto Mix)
 
-#### Co-production
+### Co-production
 
 _This list contains the names of the co-productions with Tiësto and other artists._
 
@@ -472,65 +475,105 @@ _This list contains the names of the co-productions with Tiësto and other artis
 * “_Vimana_” (with Ferry Corsten) (Singles)
 * “_West & Storm_” (with Greg ‘Storm' van ‘s Gravesande)
 
-#### Instruments
+### Instruments
 
 _This list contains some intruments Tiësto used during the production of his first two studio albums In My Memory and Just Be, they were also used in his concerts according to an interview with Kylee Swenson of Night Shift._
 
-Access Virus B, Virus C Synths  
-Akai MPC3000X  
-Akai S6000 samplers (2)  
-Alesis Andromeda A6 Synth  
-E-mu Vintage Pro, Proteus 2000 synths  
-Intel Pentium 4/3.2 GHz w/1,024 MB RAM  
-Korg Triton synth  
-KRK 8000-series monitors  
-Lexicon 480 rackmount reverb  
-Linn Electronics LinnDrum drum machine  
-Moog Music Minimoog Voyager synth  
+Access Virus B, Virus C Synths
+
+Akai MPC3000X
+
+Akai S6000 samplers (2)
+
+Alesis Andromeda A6 Synth
+
+E-mu Vintage Pro, Proteus 2000 synths
+
+Intel Pentium 4/3.2 GHz w/1,024 MB RAM
+
+Korg Triton synth
+
+KRK 8000-series monitors
+
+Lexicon 480 rackmount reverb
+
+Linn Electronics LinnDrum drum machine
+
+Moog Music Minimoog Voyager synth
+
 Pioneer CDJ-1000 CD Turntable
 
-Pioneer DJM-600 mixer  
-Roland Alpha Juno 2, JD-900, JP-8000, JP-8080(2), MKS-80, XP-80, XP-3080 synths  
-Roland SDE-3000 digital delay  
-Roland TR-909 drum machine  
-Sony DMX-R100 48-channel digital console  
-Steinberg Cubase SX 2.0 software  
-TC Electronic M-One rackmount reverb  
-Technics SL-1200MK2 turntables (2)  
-Waldorf MircoWaveXT sound module  
-Yamaha CS6x, CS6R, FS1R synths  
+Pioneer DJM-600 mixer
+
+Roland Alpha Juno 2, JD-900, JP-8000, JP-8080(2), MKS-80, XP-80, XP-3080 synths
+
+Roland SDE-3000 digital delay
+
+Roland TR-909 drum machine
+
+Sony DMX-R100 48-channel digital console
+
+Steinberg Cubase SX 2.0 software
+
+TC Electronic M-One rackmount reverb
+
+Technics SL-1200MK2 turntables (2)
+
+Waldorf MircoWaveXT sound module
+
+Yamaha CS6x, CS6R, FS1R synths
+
 Yamaha MSS1 SMPTE/MTC converter
 
 _This list contains intruments Tiësto, Geert Huinink and Tom Pearce use in their **Streamline Sound** studio._
 
-Yamaha 02R series II custom with AES/EBU and ADAT console  
-Stereo/Surround FL-FR JBL4435 monitoring  
-Surround RL-RR JBL4430 monitoring  
-Surround Centre JBL4425 monitoring  
-Surround LFE JBL4435 monitoring secondary as mono block  
-Computer system Apple / PC recording  
-Software Digidesign ProTools Bias Peak  
-Software Digidesign ProTools Roxio Jam  
-Focusrite outboard  
-Roland software plug in  
+Yamaha 02R series II custom with AES/EBU and ADAT console
+
+Stereo/Surround FL-FR JBL4435 monitoring
+
+Surround RL-RR JBL4430 monitoring
+
+Surround Centre JBL4425 monitoring
+
+Surround LFE JBL4435 monitoring secondary as mono block
+
+Computer system Apple / PC recording
+
+Software Digidesign ProTools Bias Peak
+
+Software Digidesign ProTools Roxio Jam
+
+Focusrite outboard
+
+Roland software plug in
+
 Neumann microphone
 
-Røde microphone  
-Beyer Dynamic microphone  
-Shure microphone  
-Sennheiser microphone  
-Oberheim synth  
-Roland synth  
-Korg synth  
-Kurzweil synth  
-Akai plus Native Instruments synth  
+Røde microphone
+
+Beyer Dynamic microphone
+
+Shure microphone
+
+Sennheiser microphone
+
+Oberheim synth
+
+Roland synth
+
+Korg synth
+
+Kurzweil synth
+
+Akai plus Native Instruments synth
+
 Spectrasonics software synthesisers
 
-### List of Tiësto awards
+## List of Tiësto awards
 
 Tiësto was the first DJ to hold DJ Magazine's _“No. 1. DJ in the World”_ title for the three consecutive years: in 2002, 2003 and 2004. Other honours include countless national and international best DJ awards, being named Officer of the “Order of Orange-Nassau” by the Dutch Royalty, and being voted by the Dutch people as their 40th greatest citizen of all time. In 2007, he was awarded with the national dutch prize of the Golden Harp.
 
-#### Awards
+### Awards
 
 * **2000** DJMag Top 100 DJ Ranking: 24th (debut)
 * **2001** DJMag Top 100 DJ Ranking: 6th
@@ -590,7 +633,7 @@ Tiësto was the first DJ to hold DJ Magazine's _“No. 1. DJ in the World”_ ti
 * **2008** WMC Awards Miami: Best Full Length DJ Mix CD (In Search of Sunrise VOL.6)
 * **2008** Beatport Music Awards: 2nd Best Trance Artist
 
-#### Nominations
+### Nominations
 
 * **2002** Best Progressive DJ at the DJ Awards
 * **2004** Best Trance DJ at the DJ Awards
@@ -603,7 +646,7 @@ Tiësto was the first DJ to hold DJ Magazine's _“No. 1. DJ in the World”_ ti
 * **2008** WMC Awards Miami: Best Producer
 * **2008** WMC Awards Miami: Best Global Dance Record Label (Black Hole Recordings)
 
-#### External links
+## External links
 
 * [Official website](http://www.tiesto.com/)
 * [Tiësto](http://www.myspace.com/tiesto) at MySpace

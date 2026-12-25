@@ -8,14 +8,15 @@ shortlink: https://g.omid.dev/1n5LGFB
 tags:
   - Music
 
-categories: 
+categories:
   - Cozy Corner
 ---
- ![Armin van Buuren](/images/2008/04/pic-201x300.jpg)
 
- **Armin van Buuren** (born December 25, 1976) is a trance music producer. He was born in Leiden, Netherlands, but who grew up in Koudekerk aan den Rijn. In 2007, he was voted number one DJ in DJ Mag's annual Top 100 vote.
+{{< figure src="/images/2008/04/armin-van-buuren-sensation-white.jpg" align="center" width="520" height="347" alt="Armin van Buuren at Sensation White in 2005" caption="Armin van Buuren at Sensation White in 2005. [Patrick Savalle](https://commons.wikimedia.org/wiki/File:Armin_van_Buuren_2005.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
 
-#### Biography
+**Armin van Buuren** (born December 25, 1976) is a trance music producer. He was born in Leiden, Netherlands, but who grew up in Koudekerk aan den Rijn. In 2007, he was voted number one DJ in DJ Mag's annual Top 100 vote.
+
+## Biography
 
 Armin van Buuren pursued his career as a professional musician despite the promise of a career in law in his native country, the Netherlands, where he completed his law degree in 2004. Armin started working as a DJ in a local night club called Nexus, finished high school in 1995 and went on to university to study law. Meanwhile, he moved his studio equipment from his bedroom to a ‘real' studio. The first tracks he produced in his new studio were, among others, tracks like “Touch Me” and “Communication”. Van Buuren has been quoted as saying, “Don't be a prisoner of your own style.” He has described his musical style as “liberating, euphoric, uplifting, melodic and energetic.”
 
@@ -23,9 +24,11 @@ He hosts a weekly radio show _A State of Trance_, which mostly consist of electr
 
 In October 2002, van Buuren was voted Number 5 in the DJ Magazine 100 top DJs. The following year, he jumped up to the #3 spot, and held 3rd place for the next 3 years. His work left him at the #2 spot, just below Paul van Dyk in the 2006 polls, and in 2007 Armin reached Number 1, heading the 2007 DJ Mag Top 100.
 
-##### As a producer
+### As a producer
 
-[![Armin_Van_Buuren_2](/images/2008/04/Armin_Van_Buuren_2-300x222.jpg)](/images/2008/04/Armin_Van_Buuren_2.jpg) Van Buuren has always had his own studio and works alone the majority of the time. He has never employed an engineer, claiming he does not want the music to be altered by an engineer.
+{{< figure src="/images/2008/04/armin-van-buuren-3-18.jpg" align="center" width="480" height="302" alt="Armin van Buuren performing in 2008" caption="Armin van Buuren performing in 2008. [docmonstereyes](https://commons.wikimedia.org/wiki/File:Armin_van_Buuren_2008.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Resized." >}}
+
+Van Buuren has always had his own studio and works alone the majority of the time. He has never employed an engineer, claiming he does not want the music to be altered by an engineer.
 
 Since 1995, van Buuren has released many tracks on different labels with increasing success. His first big success was “Blue Fear” on Cyber Records at the tender age of 19. This ‘Euro Trance blueprint' made it into the UK Chart. “Communication” was released on the same label, and had a huge impact on Ibiza, Spain in the summer of 1999. After being signed to AM PM Records, this track entered the UK Chart at #18 in 2000.
 
@@ -43,9 +46,9 @@ He has also worked on remix projects involving tracks by Japanese superstar Ayum
 
 **Aliases**: _Amsterdance_, _Armania_, _Darkstar_, _E=mc²_, _Electrix_, _El Guitaro_, _Gaia_, _Gimmick_, _Hyperdrive Inc._, _Major League_, _Misteri A_, _Perpetuous Dreamer_, _Problem Boy_, _Rising Star_, _The Shoeshine Factory_.
 
-##### As a performer
+### As a performer
 
-![Armin_Van_Buuren](/images/2008/04/Armin_Van_Buuren-300x199.jpg) Armin van Buuren at Crobar, NYC, October 9, 2006
+{{< figure src="/images/2008/04/armin-van-buuren-trance-energy.jpg" align="center" width="520" height="347" alt="Armin van Buuren at Trance Energy in 2005" caption="Armin van Buuren at Trance Energy in 2005. [Gzen92](https://commons.wikimedia.org/wiki/File:Trance_Energy_2005_-_%28given%29_22_Main_stage_-_Armin_van_Buuren.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized." >}}
 
 Van Buuren began his DJ career at club Nexus in Leiden, where he learned to play long DJ sets, which were regularly six to seven hours per set. During school holidays he played more than four times a week. In 1999, he met Dave Lewis who introduced him as a DJ in England and the United States. His DJ career accelerated, entering the DJ magazine Top-100 in November of 2001 at Number 27. He has played in more than 25 different countries and can often be found on the main stage at big summer festivals. Van Buuren has played a record-breaking nine-hour set for Dancetheater in The Hague (Holland). In the United Kingdom one can see him perform regularly at Passion (resident 2002), Godskitchen, Gatecrasher, Slinky, Peach and Golden.
 
@@ -61,18 +64,18 @@ In the summer of 2007, van Buuren recorded and released a live set at Amnesia, I
 
 On January 12th, 2008, van Buuren was given the “Buma Cultuur Pop Award”, the most prestigious Dutch music award.
 
-#### Discography
+## Discography
 
-#### Albums
+### Albums
 
-##### Studio Albums
+#### Studio albums
 
 * 2003 _76_
 * 2005 _Shivers_
 * 2006 _10 Years_
 * 2008 _Imagine_
 
-##### Compilations
+#### Compilations
 
 * 1999 _Boundaries of Imagination_
 * 2000 _001 A State of Trance_
@@ -92,9 +95,9 @@ On January 12th, 2008, van Buuren was given the “Buma Cultuur Pop Award”, th
 * 2007 _A State of Trance 2007 Year Mix_
 * 2008 _Universal Religion 2008_
 
-#### Singles
+### Singles
 
-##### Armin Van Buuren/Armin
+#### Armin Van Buuren/Armin
 
 * 1996 “Push”, as **Armin**
 * 1996 “Check Out Your Mind”, as **Armin**
@@ -124,20 +127,20 @@ On January 12th, 2008, van Buuren was given the “Buma Cultuur Pop Award”, th
 * 2008 “If You Should Go” (featuring Susana)
 * 2008 “Going Wrong” (with Dj Shah and Chris Jones)
 
-##### Perpetuous Dreamer
+#### Perpetuous Dreamer
 
 * 1999 “Future Fun-Land”
 * 2001 “The Sound of Goodbye” (with Fuel 2 Fire and Elles de Graaf)
 * 2002 “Dust.wav” (with Raz & Adryan and Elles de Graaf)
 * 2004 “Future Fun-Land 2004”
 
-##### Rising Star
+#### Rising Star
 
 * 1999 “Touch Me”
 * 2002 “Clear Blue Moon/Star Theme”
 * 2002 “Sunspot” (with Airwave)
 
-##### Other aliases
+#### Other aliases
 
 * 1996 “Spanish Love”, as **El Guitaro**
 * 1996 “Dreams In Sync”, as **Hyperdrive Inc.**
@@ -166,18 +169,18 @@ On January 12th, 2008, van Buuren was given the “Buma Cultuur Pop Award”, th
 * 2000 “Monotonous”, as **E=MC²**
 * 2001 “4 Elements”, as **Gaia**
 
-##### (Co-)Production for other artists
+#### (Co-)Production for other artists
 
 * 2001 **System F** – “Exhale”
 * 2002 **Fuel 2 Fire** – “Fuel To Fire”
 * 2004 **Jan Vayne** – _Classical Trancelations_ (entire album)
 
-#### Home video
+### Home video
 
 * 2006 Armin Only – The Next Level (DVD)
 * 2007 Armin Only – Ahoy (DVD)
 
-#### Remixes
+### Remixes
 
 * 2007 Richard Durand vs. Cassandra Fox – Hump Me In The Morning (Armin van Buuren Mash-up) “Sunhump vs. Touch Me”, unoficiall release
 * 2006 Ilse DeLange – The Great Escape (Armin van Buuren Remix)
@@ -261,11 +264,11 @@ On January 12th, 2008, van Buuren was given the “Buma Cultuur Pop Award”, th
 * 1997 Monsieur Basculant – C'est Tout (Armix)
 * 1996 Groove Solution – Magic Melody (Armin Mix)
 
-#### References
+## References
 
 * [http://top40-charts.com/artist.php?aid=3294](http://top40-charts.com/artist.php?aid=3294)
 
-#### External links
+## External links
 
 * [Armin van Buuren Official website](http://www.arminvanbuuren.com/)
 * [Armin van Buuren discography](http://www.discogs.com/artist/Armin+van+Buuren) at [Discogs](http://en.wikipedia.org/wiki/Discogs)

@@ -8,16 +8,17 @@ shortlink: https://g.omid.dev/1oGQEJX
 tags:
   - Music
 
-categories: 
+categories:
   - Cozy Corner
 ---
-[![carlos-santana](/images/2008/05/carlos-santana.jpg)](/images/2008/05/carlos-santana.jpg) 
+
+{{< figure src="/images/2008/05/carlos-santana-live.jpg" align="center" width="300" height="400" alt="Carlos Santana performing in 2005" caption="Carlos Santana performing in 2005. [Magikman6386](https://commons.wikimedia.org/wiki/File:Carlos_Santana_2005.jpg) · Public domain · Resized." >}}
 
 **Carlos Augusto Alves Santana** (born July 20, 1947) is a Grammy Award-winning Mexican-American Latin rock musician and guitarist. He became famous in the late 1960s and early 1970s with his band, Santana, which created a highly successful blend of salsa, rock, blues, and jazz fusion. Their sound featured his melodic, blues based guitar lines set against Latin percussion such as timbales and congas. Santana continued to work in these forms over the following decades, and experienced a sudden resurgence of popularity and critical acclaim in the late 1990s. _Rolling Stone_ also named Santana number 15 on their list of the 100 Greatest Guitarists of All Time in 2003.
 
-#### Biography
+## Biography
 
-##### Early life and career
+### Early life and career
 
 Carlos Santana was born in Autlán de Navarro, Jalisco, Mexico, with two brothers and four sisters and a father who was a mariachi violinist. Carlos began playing the violin at five years of age, occasionally performing with his father's mariachi orchestra. When his family moved to Tijuana when he was nine, he became interested in the guitar, rhythm and blues, rock and roll, and blues music and soon was performing in bands in the Tijuana area. When his family emigrated to San Francisco, California, thirteen year old Carlos refused to leave, preferring his independence as a working musician. After being convinced to stay in San Francisco with his family, he graduated from Mission High School in 1965. Santana helped the family out by working as a dishwasher and grew to enjoy the San Francisco music scene, often sneaking into music promoter Bill Graham's Fillmore Auditorium to listen to his favorite musical artists, including Muddy Waters, and The Grateful Dead.
 
@@ -27,9 +28,11 @@ After a while the group came to be known simply as ‘Blues Band'. At this time 
 
 There has always been speculation about how the band picked up its Latin influence, since ironically neither Santana nor Gregg Rolie had any affinity for the style in the first place. It is known they hung out often at San Francisco's Aquatic Park where conga players would get together and jam. Also, around this time Santana was exposed to other types of music for the first time in this creative, musically fertile city. Bay Area jazz guitarist Gabor Szabo became a favorite of Santana and featured congas on his 1966 album, _Spellbinder_.
 
-##### _Santana_ to _Caravanserai_
+### _Santana_ to _Caravanserai_
 
-[![carlos](/images/2008/05/carlos.jpg)](/images/2008/05/carlos.jpg) Santana was signed to CBS Records, and went into the studio to record their first album. They were not satisfied with the results, and realized changes needed to be made. This resulted in the dismissal of Livingston. Santana replaced him with Mike Shreive, who had a strong background in both jazz and rock. Marcus Malone was forced to quit the band due to personal problems and the band re-enlisted Michael Carabello. Carabello brought with him percussionist José Chepito Areas, who was already well known in his country, Nicaragua, and with his skills and professional experience, was a major contributor to the band.
+{{< figure src="/images/2008/05/carlos-santana-7-43.jpg" align="center" width="474" height="338" alt="Santana in 1970" caption="Santana in 1970. [Billboard Magazine](https://commons.wikimedia.org/wiki/File:Santana_1970.jpg) · Public domain · Resized." >}}
+
+Santana was signed to CBS Records, and went into the studio to record their first album. They were not satisfied with the results, and realized changes needed to be made. This resulted in the dismissal of Livingston. Santana replaced him with Mike Shreive, who had a strong background in both jazz and rock. Marcus Malone was forced to quit the band due to personal problems and the band re-enlisted Michael Carabello. Carabello brought with him percussionist José Chepito Areas, who was already well known in his country, Nicaragua, and with his skills and professional experience, was a major contributor to the band.
 
 Bill Graham, who had been a fan of the band from the start, convinced the promoters of the Woodstock Music and Art Festival to let them appear before their first album was even released. They were one of the surprises of the festival; their set was legendary, and later the exposure of their eleven-minute instrumental “Soul Sacrifice” in the _Woodstock_ film and IJIIsoundtrack albums vastly increased Santana's popularity. Graham also gave the band some key advice to record the Willie Bobo song “Evil Ways”, as he felt it would get them radio airplay. Their first album, simply titled _Santana_, became a huge hit, reaching number four on the U.S. album charts, and the catchy single “Evil Ways” reached number nine on the Billboard Hot 100.
 
@@ -39,7 +42,9 @@ However, Woodstock and the band's sudden success put pressure on the group, high
 
 Teenage San Francisco Bay Area guitar prodigy Neal Schon was asked to join the band in 1971, though at the time he was also invited by Eric Clapton to join Derek and the Dominos. Choosing Santana, he joined in time to complete the third album, _Santana 3_. The band now boasted a powerful dual lead guitar act that gave the album a tougher sound. The sound of the band was also helped with the return of a recuperated Chepito Areas and the assistance of Coke Escovedo in the percussion section. Even further still was the support of popular Bay Area group Tower of Power's horn section, Luis Gasca of Malo, and a list of friends who helped with percussion and vocals, injecting more energy to the proceedings. _Santana 3_ was another success, reaching number one on the album charts, selling two million copies, and producing the hits “Everybody's Everything” and “No One to Depend On”.
 
-[![santana](/images/2008/05/santana.jpg)](/images/2008/05/santana.jpg) But tension in the band continued. Along with musical differences, drug use became a problem, and Santana was deeply worried it was affecting the band's performance. Coke Escovedo encouraged Santana to take more control of the band's musical direction, much to the dismay of some of the others who thought that the band and its sound was a collective effort. Also, financial irregularities were exposed while under the management of Stan Marcum, whom Bill Graham criticized as being incompetent. Growing resentments between Santana and Michael Carabello over lifestyle issues resulted in his departure on bad terms. James Mingo Lewis was hired at the last minute as a replacement at a concert in New York City. David Brown later left due to substance abuse problems. A South American tour was cut short in Lima, Peru due to student protests against U.S. governmental policies and unruly fans. The madness of the tour convinced Santana that changes needed to be made in the band and in his life.
+{{< figure src="/images/2008/05/carlos-santana-7-45.jpg" align="center" width="480" height="306" alt="Carlos Santana in Hamburg in 1973" caption="Carlos Santana in Hamburg in 1973. [Heinrich Klaffs](https://commons.wikimedia.org/wiki/File:Santana_1973.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
+
+But tension in the band continued. Along with musical differences, drug use became a problem, and Santana was deeply worried it was affecting the band's performance. Coke Escovedo encouraged Santana to take more control of the band's musical direction, much to the dismay of some of the others who thought that the band and its sound was a collective effort. Also, financial irregularities were exposed while under the management of Stan Marcum, whom Bill Graham criticized as being incompetent. Growing resentments between Santana and Michael Carabello over lifestyle issues resulted in his departure on bad terms. James Mingo Lewis was hired at the last minute as a replacement at a concert in New York City. David Brown later left due to substance abuse problems. A South American tour was cut short in Lima, Peru due to student protests against U.S. governmental policies and unruly fans. The madness of the tour convinced Santana that changes needed to be made in the band and in his life.
 
 In January 1972, Santana, Neal Schon and Coke Escovedo joined former Band of Gypsies drummer Buddy Miles for a live concert at Hawaii's Diamond Head Crater which was recorded for a live album. The performance was erratic and uneven, but the album managed to achieve gold record status on the weight of Santana's popularity.
 
@@ -49,17 +54,21 @@ When _Caravanserai_ did emerge in 1972, it marked a strong change in musical dir
 
 Around this time Santana met Deborah King, whom he later married in 1973. She is the daughter of the late blues singer and guitarist Saunders King. They have three children: Salvador, Stella and Angelica. Together with wife Deborah, Santana founded a nonprofit organization called “The Milagro Foundation” that provides financial aid for educational, medical and other needs.
 
-##### Spiritual journey
+### Spiritual journey
 
-[![carlossantana1big](/images/2008/05/carlossantana1big-226x300.jpg)](/images/2008/05/carlossantana1big.jpg) In 1972 Santana became a huge fan of the pioneering fusion band The Mahavishnu Orchestra and its guitarist John McLaughlin. Aware of Santana's interest in meditation, McLaughlin introduced Santana and Deborah to his guru, Sri Chinmoy. Chinmoy later accepted them as disciples in 1973 and Santana was given the name “Devadip” – meaning “The lamp, light and eye of God.” Santana and McLaughlin recorded an album together, _Love, Devotion, Surrender_ with members of Santana and the Mahavishnu Orchestra, along with percussionist Don Alias and organist Larry Young, who both had made appearances on Miles Davis' classic _Bitches Brew_ in 1969.
+{{< figure src="/images/2008/05/carlos-santana-7-59.jpg" align="center" width="468" height="420" alt="Carlos Santana and John McLaughlin in 1974" caption="Carlos Santana and John McLaughlin in 1974. [Pelo magazine](https://commons.wikimedia.org/wiki/File:Santana_y_mclaughlin_1974.jpg) · Public domain · Resized." >}}
+
+In 1972 Santana became a huge fan of the pioneering fusion band The Mahavishnu Orchestra and its guitarist John McLaughlin. Aware of Santana's interest in meditation, McLaughlin introduced Santana and Deborah to his guru, Sri Chinmoy. Chinmoy later accepted them as disciples in 1973 and Santana was given the name “Devadip” – meaning “The lamp, light and eye of God.” Santana and McLaughlin recorded an album together, _Love, Devotion, Surrender_ with members of Santana and the Mahavishnu Orchestra, along with percussionist Don Alias and organist Larry Young, who both had made appearances on Miles Davis' classic _Bitches Brew_ in 1969.
 
 In 1973 Santana, having obtained legal rights to the band's name, formed a new version of Santana, with Armando Peraza and Chepito Areas on percussion, Doug Rauch on bass, Michael Shrieve on drums, and Tom Coster and Richard Kermode on keyboards. Santana was later able to recruit jazz vocalist Leon Thomas for a tour of Japan, which was recorded for the live, sprawling, high energy fusion album _Lotus_. CBS records would not allow its release unless the material was condensed. Santana did not agree to those terms and the album was available in the US only as an expensive imported three-record set. The group later went into the studio and recorded “Welcome”, which further reflected Santana's interests in jazz fusion and his commitment to the spiritual life of Sri Chinmoy.
 
-##### Shifting styles in the 1970s
+### Shifting styles in the 1970s
 
 A collaboration with John Coltrane's widow, Alice Coltrane – _Illuminations_ followed. The album delved into avant-garde esoteric free jazz, Eastern Indian and classical influences with other ex-Miles Davis sidemen Jack DeJohnette and Dave Holland. Soon after, Santana replaced his band members again. This time Kermode, Thomas and Rauch departed from the group and were replaced by vocalist Leon Patillo (later a successful Contemporary Christian artist) and returning bassist David Brown. He also recruited soprano saxophonist, Jules Broussard to the line up. The band recorded one studio album _Borboletta_ which was released in 1974. Drummer Leon ‘Ndugu' Chancler later joined the band as a replacement for Michael Shrieve, who left to pursue a solo career.
 
-[![carlosmyrtle4big](/images/2008/05/carlosmyrtle4big-300x201.jpg)](/images/2008/05/carlosmyrtle4big.jpg) By this time the Bill Graham's management company had assumed the affairs of the group. Graham was critical of Santana's direction into jazz and felt he needed to concentrate on getting Santana back into the charts with the edgy, street-wise ethnic sound that had made them famous. Santana himself was seeing that the group's direction was alienating many fans. Although the albums and performances were given good reviews by critics in jazz and fusion circles, sales had plummeted.
+{{< figure src="/images/2008/05/carlos-santana-7-30.jpg" align="center" width="301" height="420" alt="Carlos Santana in 1978" caption="Carlos Santana in 1978. [Chris Hakkens](https://commons.wikimedia.org/wiki/File:Carlos_Santana-2_1978_by_Chris_Hakkens.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
+
+By this time the Bill Graham's management company had assumed the affairs of the group. Graham was critical of Santana's direction into jazz and felt he needed to concentrate on getting Santana back into the charts with the edgy, street-wise ethnic sound that had made them famous. Santana himself was seeing that the group's direction was alienating many fans. Although the albums and performances were given good reviews by critics in jazz and fusion circles, sales had plummeted.
 
 Santana along with Tom Coster, producer David Rubinson, and Chancler formed yet another version of Santana, adding vocalist Greg Walker. The 1976 album _Amigos_, which featured the songs “Dance, Sister, Dance” and “Let It Shine”, had a strong funk and Latin sound. The album also received considerable airplay on FM album-oriented rock stations with the instrumental “Europa (Earths Cry Heavens Smile)” and re-introduced Santana back into the charts. _Rolling Stone_ magazine ran a second cover story on Santana entitled “Santana Comes Home”.
 
@@ -69,9 +78,11 @@ The relative success of the band's albums in this era allowed Santana to pursue 
 
 The pressures and temptations of being a high profile rock musician and requisites of the spiritual lifestyle which guru Sri Chinmoy and his followers demanded, were great sources of conflict to Santana's and his marriage. He was becoming increasingly disillusioned with what he thought was Chinmoy's often unreasonable rules imposed on his life, one being his refusal to allow Santana and Deborah to start a family. He felt too, that his fame was being used to increase the guru's visibility. Santana and Deborah eventually ended their relationship with Chinmoy in 1982.
 
-##### The 1980s
+### The 1980s
 
-[![tclive6big](/images/2008/05/tclive6big-300x192.jpg)](/images/2008/05/tclive6big.jpg) More radio-oriented singles followed from Santana the band. “Winning” in 1981 and “Hold On” ( a remake of Canadian artist Ian Thomas's song) in 1982 both reached the top twenty. After his break with Sri Chinmoy, Santana went into the studio to record another solo album with Keith Olson and legendary R&B producer Jerry Wexler. The 1983 album revisited Santana's early musical experiences in Tijuana with Bo Diddley's “Who Do You Love” and the title cut, Chuck Berry's “Havana Moon”. The album's guests included Booker T. Jones, The Fabulous Thunderbirds, Willie Nelson and even Santana's father's mariachi orchestra. Santana again paid tribute to his early rock roots by doing the film score to _La Bamba_, which was based on the tragically short life of rock and roll legend Richie Valens and starred Lou Diamond Phillips.
+{{< figure src="/images/2008/05/carlos-santana-7-6.jpg" align="center" width="280" height="420" alt="Carlos Santana playing guitar in 1978" caption="Carlos Santana playing guitar in 1978. [Chris Hakkens](https://commons.wikimedia.org/wiki/File:Carlos_Santana_1978_by_Chris_Hakkens.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
+
+More radio-oriented singles followed from Santana the band. “Winning” in 1981 and “Hold On” ( a remake of Canadian artist Ian Thomas's song) in 1982 both reached the top twenty. After his break with Sri Chinmoy, Santana went into the studio to record another solo album with Keith Olson and legendary R&B producer Jerry Wexler. The 1983 album revisited Santana's early musical experiences in Tijuana with Bo Diddley's “Who Do You Love” and the title cut, Chuck Berry's “Havana Moon”. The album's guests included Booker T. Jones, The Fabulous Thunderbirds, Willie Nelson and even Santana's father's mariachi orchestra. Santana again paid tribute to his early rock roots by doing the film score to _La Bamba_, which was based on the tragically short life of rock and roll legend Richie Valens and starred Lou Diamond Phillips.
 
 Although the band had concentrated on trying to produce albums with commercial appeal during the 1980s, changing tastes in popular culture began to reflect in the band's sagging record sales of their latest effort _Beyond Appearances_. In 1985, Bill Graham had to once again pull strings for Santana to convince principal Live Aid concert organizer Bob Geldof to allow the band to appear at the festival. The group's high energy performance proved why they were still a top concert draw the world over despite their poor performance on the charts. Personally, Santana retained a great deal of respect in both jazz and rock circles, with Prince and guitarist Kirk Hammett of Metallica citing him as an influence.
 
@@ -83,9 +94,11 @@ That same year Santana formed an all-instrumental group featuring jazz legend Wa
 
 In 1990, Santana left Columbia Records after twenty-two years and signed with Polygram. The following year, he made a guest appearance on Ottmar Liebert's album _Solo Para Ti_, on the songs “Reaching out 2 U” and on a cover of his own song, “Samba Pa Ti”. In 1992, Santana hired jam band Phish as his opening act. He remains close to the band today, especially to guitarist Trey Anastasio.
 
-##### Return to commercial success
+### Return to commercial success
 
-[![santana7](/images/2008/05/santana7-300x252.jpg)](/images/2008/05/santana7.jpg) Santana's record sales in the 1990s were very low and towards the end of the decade he was without a contract. However Arista Records' Clive Davis, who had worked with Santana at Columbia, signed him and encouraged him to record a star-studded album with mostly younger artists. The result was 1999's _Supernatural_, which included collaborations with Everlast, Rob Thomas of Matchbox Twenty, Eric Clapton, Lauryn Hill, Wyclef Jean, Cee-Lo, Maná, Dave Matthews and others.
+{{< figure src="/images/2008/05/carlos-santana-7-10.jpg" align="center" width="277" height="420" alt="Carlos Santana backstage at the 1996 Olympics" caption="Carlos Santana backstage at the 1996 Olympics. [Don Ramey Logan](https://commons.wikimedia.org/wiki/File:Carlos_Santana_backstage_at_the_1996_Olympics_by_Don_Ramey_Logan.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized." >}}
+
+Santana's record sales in the 1990s were very low and towards the end of the decade he was without a contract. However Arista Records' Clive Davis, who had worked with Santana at Columbia, signed him and encouraged him to record a star-studded album with mostly younger artists. The result was 1999's _Supernatural_, which included collaborations with Everlast, Rob Thomas of Matchbox Twenty, Eric Clapton, Lauryn Hill, Wyclef Jean, Cee-Lo, Maná, Dave Matthews and others.
 
 The lead single was “Smooth”, a dynamic cha-cha stop-start number co-written and sung by Rob Thomas, and laced throughout with Santana's guitar fills and runs. The track's energy was immediately apparent on radio, and it was played on a wide variety of station formats. “Smooth” spent twelve weeks at number one on the Billboard Hot 100, becoming in the process the last #1 single of the 1990s. The music video set on a hot barrio street was also very popular. _Supernatural_ reached number one on the US album charts and the follow-up single, “Maria Maria”, featuring the R&B duo The Product G&B, also hit number one, spending ten weeks there in the spring of 2000. _Supernatural_ eventually sold over 15 million copies in the United States, making it Santana's biggest sales success by far.
 
@@ -105,11 +118,13 @@ On October 19, his wife of 34 years, Deborah, filed for divorce citing “irreco
 
 In 2008, Santana is working with his old time friend, Marcelo Vieira, on his solo album “Marcelo Vieira's Acoustic Sounds”, which is due to release in the end of the year. It features tracks such as “For Flavia” and “Across the Grave”, the later one with heavy melodic riffs by Santana.
 
-#### Equipment
+## Equipment
 
-##### Guitars
+### Guitars
 
-[![Carlos_Santana_1](/images/2008/05/Carlos_Santana_1-300x244.jpg)](/images/2008/05/Carlos_Santana_1.jpg) In the mid 1970s Carlos Santana endorsed a lot of musical equipment, including the Gibson L-6S, and Mesa Boogie amplifiers. He featured in several Gibson advertisements throughout the decade. Santana played a red Gibson SG Special with P-90 pickups at the Woodstock festival. He was also photographed playing a white Gibson SG Special and later the Yamaha SG-175B model; on “Supernatural,” one of his more famous albums, he used a custom made PRS guitar for the majority of the tracks.
+{{< figure src="/images/2008/05/carlos-santana-guitar.jpg" align="center" width="214" height="420" alt="Carlos Santana playing guitar in 1974" caption="Carlos Santana playing guitar in 1974. [Pelo magazine](https://commons.wikimedia.org/wiki/File:Carlos_santana_1974.jpg) · Public domain · Resized." >}}
+
+In the mid 1970s Carlos Santana endorsed a lot of musical equipment, including the Gibson L-6S, and Mesa Boogie amplifiers. He featured in several Gibson advertisements throughout the decade. Santana played a red Gibson SG Special with P-90 pickups at the Woodstock festival. He was also photographed playing a white Gibson SG Special and later the Yamaha SG-175B model; on “Supernatural,” one of his more famous albums, he used a custom made PRS guitar for the majority of the tracks.
 
 Santana currently endorses PRS Guitars, and is in fact one of Paul Reed Smith's first customers. He uses a Santana II model guitar using PRS Santana III pickups with nickel covers and a tremolo, with .009-.042 gauge D'Addario strings. His Signature Series models vary greatly from this in some cases, such as the Santana SE and Santana III guitars (which have ceased production). The Santana III has covered pickups instead, and no abalone stringers between the pickups (a feature unique to his official guitar). The Santana SE guitar has 22 frets,tremolo, a basic sunburst top, and a pickguard.
 
@@ -117,7 +132,7 @@ Santana's guitar necks and fretboards are constructed out of a single solid piec
 
 Carlos Santana also uses a classical guitar, the Alvarez Yairi CY127CE with Alvarez tension nylon strings.
 
-##### Effects
+### Effects
 
 For the distinctive Santana electric guitar sound, Santana does not use many effects pedals. His PRS guitar is connected to a Mu-Tron wah wah pedal (or, more recently, a Dunlop 535Q wah) and a T-Rex Replica delay pedal, then through a customized Jim Dunlop amp switcher which in turn is connected to the different amps or cabinets.
 
@@ -125,7 +140,7 @@ Previous setups include an Ibanez Tube Screamer right after the guitar.
 
 In the song “Stand Up” from the album _Marathon_, Santana uses a Heil talk box in the guitar solo.
 
-##### Amplifiers
+### Amplifiers
 
 The huge, searing Santana lead guitar tone is produced by a humbucker equipped guitar (Gibson/Yamaha/PRS) into a small but powerful Mesa Boogie Mark 1 combo amplifier. More recently, Santana has also been using a custom built Dumble boutique amplifier with Tone Tubby Alnico hemp coned speakers; the sound is noticeably cleaner and, perhaps, less soul-tearing. For rhythm, he uses Marshall amplifiers for distorted rhythm (“crunch”) and Fender Twins for clean rhythm \[ref. The Best of Carlos Santana by Wolf Marshall\].
 
@@ -135,9 +150,9 @@ Santana claims to have come up with the idea of a sustain control (the splitting
 
 Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie cabinet with Altec 417-8H (or recently JBL E120s) speakers, and a Dumble Overdrive Reverb and/or a Dumble Overdrive Special running through a Brown or Marshall 4×12 cabinet with Celestion G12M “Greenback” speakers, depending on the desired sound. Shure KSM-32 microphones are used to pick up the sound, going to the PA. Additionally, a Fender Cyber-Twin Amp is mostly used at home.
 
-#### Discography
+## Discography
 
-##### Albums with the band Santana
+### Albums with the band Santana
 
 * _Santana_ (1969) US: 2x Platinum
 * _Abraxas_ (1970) US: 5x Platinum
@@ -159,7 +174,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _Spirits Dancing in the Flesh_ (1990)
 * _Milagro_ (1992)
 
-##### Albums as a Solo Artist or in Collaborations
+### Albums as a Solo Artist or in Collaborations
 
 * _Carlos Santana & Buddy Miles! Live!_ (1972; with Buddy Miles) US: Platinum
 * _Love Devotion Surrender_ (1973; with John McLaughlin) US: Gold
@@ -175,7 +190,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _All That I Am_ (2005) US: Gold
 * _Carlos Santana and Wayne Shorter – Live at the Montreux Jazz Festival 1988_ (2007)
 
-##### Official Compilations
+### Official Compilations
 
 * _Santana Greatest Hits_ (1974)
 * _Viva Santana!_ (Remixed Hits, Live & Previously Unreleased Collection) (1988)
@@ -194,7 +209,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _Ultimate Santana_ (2007)
 * _The Very Best of Santana (Live in 1968)_ (2007)
 
-##### Unofficial Releases
+### Unofficial Releases
 
 * _Samba Pa Ti_ (1988)
 * _Persuasion_ (1989)
@@ -208,7 +223,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _Santana Live_ (????)
 * _Jingo and more famous tracks_ (????)
 
-##### Singles
+### Singles
 
 * 1969: “Jingo” #56 US
 * 1970: “Evil Ways” #9 US
@@ -243,7 +258,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * 2008: “This Boy's Fire” (featuring Jennifer Lopez with Baby Bash)
 * 2008: “Fuego en el Fuego” (Eros Ramazzotti featuring Carlos Santana) #19 Spain
 
-##### Videos
+### Videos
 
 * _Carlos Santana–Influences_ (video)
 * _Sacred Fire. Live in Mexico._ (video & DVD)
@@ -251,7 +266,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _Viva Santana_ (DVD)
 * _Santana Live By Request_ (DVD)
 
-#### References
+## References
 
 1. [The 100 Greatest Guitarists of All Time : Rolling Stone](http://www.rollingstone.com/news/story/5937559/the_100_greatest_guitarists_of_all_time)
 2. Ruhlmann, William. [Carlos Santana biography](http://wc03.allmusic.com/cg/amg.dll?p=amg&sql=11:gjfpxqrgldte~T1). All Music Guide
@@ -265,7 +280,7 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 10. [“Carlos Santana Spreads the Gospel of Tone”](http://www.guitarplayer.com/story.asp?storycode=8531) by Darrin Fox, Guitar Player Magazine, June edition 2005.
 11. [Overview of Santana's old effects setup](http://www.santana.com/musicianscorner/layout/index.html).
 
-#### Sources
+## Sources
 
 * _Soul Sacrifice; The Carlos Santana Story_ Simon Leng 2000
 * _Space Between the Stars_ Deborah Santana 2004
@@ -280,7 +295,9 @@ Specifically Santana combines a Mesa/Boogie Mark I head running through a Boogie
 * _Power, Passion and Beauty – The Story of the Legendary Mahavishnu Orchestra_ Walter Kolosky 2006
 * _Best of Carlos Santana_ – Wolf Marshall 1996; introduction and interview
 
-External links[![csstar4big](/images/2008/05/csstar4big-300x225.jpg)](/images/2008/05/csstar4big.jpg)
+{{< figure src="/images/2008/05/carlos-santana-lisbon.jpg" align="center" width="480" height="360" alt="Carlos Santana at Rock in Rio Lisbon in 2006" caption="Carlos Santana at Rock in Rio Lisbon in 2006. [Juntas](https://commons.wikimedia.org/wiki/File:Santana_in_Rock_in_Rio_Lisbon_2006.JPG) · Public domain · Resized." >}}
+
+## External links
 
 * [Official website](http://www.santana.com/)
 * [Official Fan Club](http://www.santanafanclub.com)

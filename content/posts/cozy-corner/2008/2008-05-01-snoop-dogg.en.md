@@ -8,26 +8,29 @@ shortlink: https://g.omid.dev/1LmDHPQ
 tags:
   - Music
 
-categories: 
+categories:
   - Cozy Corner
 ---
-![snoop-dogg](/images/2008/05/snoop-dogg.jpg)
+
+{{< figure src="/images/2008/05/snoop-dogg-live.jpg" align="center" width="473" height="500" alt="Snoop Dogg performing in 2007" caption="Snoop Dogg performing in 2007. [Bennett](https://commons.wikimedia.org/wiki/File:SnoopDogg.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized." >}}
 
 **Cordozar Calvin Broadus, Jr.** (born October 20, 1972), better known by his stage name **Snoop Dogg** (previously **Snoop Doggy Dogg**), is an American rapper, singer, record producer, and actor. Snoop is best known as an MC in the West Coast hip hop scene, and for being one of producer Dr. Dre's most notable protégés. His catch phrase is “-izzle,” a style of slang invented by Frankie Smith and The Gap Band in the early eighties, and popularized in part by fellow rapper E-40.
 
 His mother nicknamed him “Snoopy” as a child because of the way he dressed and because of his love of the cartoon _Peanuts_; he took the stage name Snoop Doggy Dogg when he began recording. He changed his name to Snoop Dogg in 1998, when he left his original record label Death Row Records and signed with No Limit Records.
 
-#### Biography
+## Biography
 
-##### Early life
+### Early life
 
-[![snoop_dogg](/images/2008/05/snoop_dogg.jpg)](/images/2008/05/snoop_dogg.jpg) Snoop Dogg was born in Long Beach, California, the son of Beverly Tate and Vernell Varnado, who was a singer and postal worker. Snoop Dogg began performing at an early age in Golgotha Trinity Baptist Church church and began rapping in sixth grade. He was playing piano at age five and doing plays. He credits this experience with helping him be comfortable performing in front of people and losing stage fright. Snoop Dogg attended Long Beach Polytechnic High School, and was later convicted for cocaine trafficking and served six month at the Wayside County Jail,(Snoop mentioned in his reality show, “Snoop Dogg's Father Hood”, that his uncle was influential in his family moving to Los Angeles from Southern Mississippi, proving the rarely mentioned rumor that he was originally from there). Snoop Dogg was a member of a local Crips gang in Long Beach. Snoop Dogg's conviction caused him to be in and out of prison for the first three years after he graduated from high school. Snoop thus followed up on the homemade rap tapes that he had made with his cousin Nate Dogg and best friend Warren G (stepbrother of Dr. Dre of N.W.A). Originally, Snoop's and Nate's cousin Lil' 1/2 Dead was also part of the group, called 213, named after the Long Beach area code at the time. This was largely in homage to Richie Rich's group 415, which was named for the (then) area code of Oakland, California (now the area code of San Francisco and its northern neighbor Marin County). One of his early solo freestyle over En Vogue's “Hold on” had made it to a mixtape, which was heard by Dr. Dre, who phoned to invite him to an audition. Former N.W.A member The D.O.C. taught him how to structure his lyrics and separate the thematics into verses, hooks and chorus . Several of his cousins also became hip hop artists and Aftermath collaborators, including RBX, Joe Cool, and his cousins, Nate Dogg and Daz Dillinger. He's also the nephew of Soul/Gospel singer Willie Norwood and cousin of his R&B singing children Ray J and Brandy and he recently released “Smokin Trees” with Ray J and a duet with Brandy was pre-recorded for _Tha Blue Carpet Treatment_, but was not part of the album.
+{{< figure src="/images/2008/05/snoop-dogg-more15-27.jpg" align="center" width="315" height="420" alt="Snoop Dogg in 2008" caption="Snoop Dogg in 2008. [dodge challenger1](https://commons.wikimedia.org/wiki/File:Snoop_crop.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Resized." >}}
 
-##### Death Row Records Years (1992-98)
+Snoop Dogg was born in Long Beach, California, the son of Beverly Tate and Vernell Varnado, who was a singer and postal worker. Snoop Dogg began performing at an early age in Golgotha Trinity Baptist Church church and began rapping in sixth grade. He was playing piano at age five and doing plays. He credits this experience with helping him be comfortable performing in front of people and losing stage fright. Snoop Dogg attended Long Beach Polytechnic High School, and was later convicted for cocaine trafficking and served six month at the Wayside County Jail,(Snoop mentioned in his reality show, “Snoop Dogg's Father Hood”, that his uncle was influential in his family moving to Los Angeles from Southern Mississippi, proving the rarely mentioned rumor that he was originally from there). Snoop Dogg was a member of a local Crips gang in Long Beach. Snoop Dogg's conviction caused him to be in and out of prison for the first three years after he graduated from high school. Snoop thus followed up on the homemade rap tapes that he had made with his cousin Nate Dogg and best friend Warren G (stepbrother of Dr. Dre of N.W.A). Originally, Snoop's and Nate's cousin Lil' 1/2 Dead was also part of the group, called 213, named after the Long Beach area code at the time. This was largely in homage to Richie Rich's group 415, which was named for the (then) area code of Oakland, California (now the area code of San Francisco and its northern neighbor Marin County). One of his early solo freestyle over En Vogue's “Hold on” had made it to a mixtape, which was heard by Dr. Dre, who phoned to invite him to an audition. Former N.W.A member The D.O.C. taught him how to structure his lyrics and separate the thematics into verses, hooks and chorus . Several of his cousins also became hip hop artists and Aftermath collaborators, including RBX, Joe Cool, and his cousins, Nate Dogg and Daz Dillinger. He's also the nephew of Soul/Gospel singer Willie Norwood and cousin of his R&B singing children Ray J and Brandy and he recently released “Smokin Trees” with Ray J and a duet with Brandy was pre-recorded for _Tha Blue Carpet Treatment_, but was not part of the album.
+
+### Death Row Records Years (1992-98)
 
 Dr. Dre began collaborating with Snoop Dogg, first on the theme song of the feature film _Deep Cover_, and then on Dr. Dre's debut solo album _The Chronic_ with the other members of his former starting group, Tha Dogg Pound. Snoop Dogg's contribution to _The Chronic_ was considerable; the rapper's rhymes were as present as Dr. Dre's. The huge success of Snoop Dogg's debut _Doggystyle_ was partially due to this intense exposure.
 
-[![Snoop-Dogg1](/images/2008/05/Snoop-Dogg1.jpg)](/images/2008/05/Snoop-Dogg1.jpg) While recording _Doggystyle_ with Dr. Dre in August 1993, Snoop Dogg was arrested in connection with the death of Phillip Woldermarian, a member of a rival gang who was fired at and killed in a gang fight. Snoop Dogg was defended by David Kenner, with his bodyguard McKinley Lee, while Sean Abrams (accompanying member in the jeep) was defended by Johnnie Cochran. Both Snoop Dogg and McKinley Lee were acquitted; Lee was acquitted on grounds of self-defense, but Snoop Dogg remained entangled in the legal battles around the case for three years. His video “2 of Amerikaz Most Wanted” with Tupac Shakur chronicled the difficulties each rapper was dealing with as a result of their unrelated but concurrent criminal prosecutions.
+While recording _Doggystyle_ with Dr. Dre in August 1993, Snoop Dogg was arrested in connection with the death of Phillip Woldermarian, a member of a rival gang who was fired at and killed in a gang fight. Snoop Dogg was defended by David Kenner, with his bodyguard McKinley Lee, while Sean Abrams (accompanying member in the jeep) was defended by Johnnie Cochran. Both Snoop Dogg and McKinley Lee were acquitted; Lee was acquitted on grounds of self-defense, but Snoop Dogg remained entangled in the legal battles around the case for three years. His video “2 of Amerikaz Most Wanted” with Tupac Shakur chronicled the difficulties each rapper was dealing with as a result of their unrelated but concurrent criminal prosecutions.
 
 The _Doggystyle_ album was released in November 1993 on Death Row Records and became the first debut album ever to enter the charts at #1, helping to fuel the ascendance of West Coast “g-funk” rap. The singles “Who Am I (What's My Name)?” and “Gin and Juice” reached the top ten most-played songs in the United States, and the album stayed on the Billboard charts for several months. Gangsta rap became the center of arguments for censorship and labeling, with Snoop Dogg often used as an example of violent and misogynistic musicians.
 
@@ -39,9 +42,11 @@ This album featured a distinct change of style as compared to _Doggystyle_. Whil
 
 In the immediate aftermath of Dr. Dre's withdrawal from Death Row Records, realizing that he was subject to an iron clad time-based contract (i.e., that Death Row practically owned anything he produced for a number of years), Snoop Dogg refused to produce any more tracks for Suge Knight, other than the insulting “Fuck Death Row”, until his contract expired.
 
-##### No Limit (1998-2003)
+### No Limit (1998-2003)
 
-[![SNOOP_SMOKESHOP](/images/2008/05/SNOOP_SMOKESHOP.jpg)](/images/2008/05/SNOOP_SMOKESHOP.jpg) Upon leaving Death Row Records Snoop was approached by a number of record labels. He eventually signed a contract with Master P's No Limit Records. No Limit was quite popular at the time, as Southern Hip Hop was going through a revival and beginning to dominate the charts in a way which had not been seen since Florida rap dominated the charts in the early 1990s, thanks to 2 Live Crew and Luke. Snoop shortened his name from Snoop Doggy Dogg to Snoop Dogg, and received a great deal of criticism for signing to the label.
+{{< figure src="/images/2008/05/snoop-dogg-5-5.jpg" align="center" width="480" height="360" alt="Snoop Dogg’s handprints in Munich in 2011" caption="Snoop Dogg’s handprints in Munich in 2011. [Evergreen68](https://commons.wikimedia.org/wiki/File:SnoopDogg_M%C3%BCnchen.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized." >}}
+
+Upon leaving Death Row Records Snoop was approached by a number of record labels. He eventually signed a contract with Master P's No Limit Records. No Limit was quite popular at the time, as Southern Hip Hop was going through a revival and beginning to dominate the charts in a way which had not been seen since Florida rap dominated the charts in the early 1990s, thanks to 2 Live Crew and Luke. Snoop shortened his name from Snoop Doggy Dogg to Snoop Dogg, and received a great deal of criticism for signing to the label.
 
 _Da Game Is to Be Sold, Not to Be Told_ was the first album Snoop released at No Limit released in 1998. It received negative reviews, yet still sold well. Snoop put his stamp of the now ubiquitous “Dirty South” sound on this album. Similar to the group focus of Death Row Records, many other No Limit Records artists appeared on the album, and it was produced mostly in-house by Beats By The Pound. Snoop's next effort, _No Limit Top Dogg_, released in 1999, would re-unite Snoop with his mentor Dr. Dre for some highlight tracks and see a return to the G-funk style of his Death Row days; it proved to be a success in both ratings and sales, as the album embraced both old and new styles of West Coast hip hop along with assorted guests from the No Limit roster. Snoop Dogg followed this up with his last album on No Limit Records 2000's _Tha Last Meal_, which built upon the mixture of styles on No Limit. He also collaborated again with his old friends Nate Dogg and Warren G as part of 213. They released an album _The Hard Way_ in 2004, which featured the single “Groupie Luv”, and reached #4 in the U.S. Billboard 200 album charts.
 
@@ -49,9 +54,11 @@ Snoop Dogg released an autobiography in 2001 titled _Tha Doggfather: The Times, 
 
 On May 21, 2004, Snoop Dogg filed for divorce from his wife Shante Broadus, citing irreconcilable differences and seeking joint custody of their three children, Corde, Cordell, and Cori; they have since reconciled. At the age of 30, Snoop claimed that he gave up smoking weed, although many of his run-ins with the law since have found him in possession of marijuana.
 
-##### Geffen Years (2004-present)
+### Geffen Years (2004-present)
 
-[![snoop_dogg2](/images/2008/05/snoop_dogg2-240x300.jpg)](/images/2008/05/snoop_dogg2.jpg) In 2004, Snoop signed to Geffen Records/Star Trak Entertainment both of which are distributed through Interscope Records; Star Trak was headed by the Neptunes, who produced several tracks for Snoop's 2004 release _R&G (Rhythm & Gangsta): The Masterpiece_. “Drop It Like It's Hot” (featuring Pharrell), the first single released from the album, was a hit and became Snoop Dogg's first single to reach number one. His third release was “Signs”, featuring Justin Timberlake & Charlie Wilson, which entered the UK chart at #2. This was his highest entry ever in the UK chart. The album sold very well, and most of its singles were heavily played on radio and television.
+{{< figure src="/images/2008/05/snoop-dogg-caricature.jpg" align="center" width="372" height="500" alt="Caricature of Snoop Dogg" caption="Caricature of Snoop Dogg. [Bartoonz](https://commons.wikimedia.org/wiki/File:Snoopdogg.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized." >}}
+
+In 2004, Snoop signed to Geffen Records/Star Trak Entertainment both of which are distributed through Interscope Records; Star Trak was headed by the Neptunes, who produced several tracks for Snoop's 2004 release _R&G (Rhythm & Gangsta): The Masterpiece_. “Drop It Like It's Hot” (featuring Pharrell), the first single released from the album, was a hit and became Snoop Dogg's first single to reach number one. His third release was “Signs”, featuring Justin Timberlake & Charlie Wilson, which entered the UK chart at #2. This was his highest entry ever in the UK chart. The album sold very well, and most of its singles were heavily played on radio and television.
 
 Snoop Dogg's latest music is being featured on West Coast rap albums such as _Laugh Now, Cry Later_ by Ice Cube and _Cali Iz Active_ by Tha Dogg Pound. He is featured on 2 tracks from Cube's album including the single “Go to Church”, and several tracks on _Cali Iz Active_. Also, his latest song, “Real Talk”, was leaked over the Internet in the summer of 2006 and a video was later released on the Internet. “Real Talk” is a dedication to Tookie Williams and a diss to Arnold Schwarzenegger. His two other new songs are “Keep Bouncing” by Too $hort, Snoop Dogg & will.i.am; and “Gangsta Walk” by Coolio & Snoop Dogg.
 
@@ -61,7 +68,7 @@ In July 2007, Snoop Dogg also made history by becoming the first artist to relea
 
 Snoop Dogg had renewed his vows with his longtime wife Shante Broadus.
 
-#### On Screen
+## On screen
 
 In 2000, Snoop (as “Michael J. Corleone”) directed _Snoop Dogg's Doggystyle_, a pornographic film produced by Hustler. This film, combining hip-hop with X-rated material, was a huge success and won “Top Selling Release of the Year” at the 2002 AVN Awards. Driven by this success, Snoop directed _Snoop Dogg's Hustlaz: Diary of a Pimp_ in 2002 (this time using the nickname “Snoop Scorsese”).
 
@@ -77,7 +84,7 @@ In December 2007, his reality show _Snoop Dogg's Father Hood_ premiered on the E
 
 On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ for a tag team match between Maria and Ashley Massaro as they took on Beth Phoenix and Melina.
 
-#### Legal issues
+## Legal issues
 
 * On August 25, 1993, Snoop Dogg was arrested on suspicion of being an accomplice in the killing of reputed gang member Philip Woldemariam in Woodbine Park in the Palms district of West Los Angeles. Broadus' bodyguard actually pulled the trigger and claimed self-defense at the trial. Both were acquitted.
 
@@ -107,9 +114,9 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 
 * Snoop is a friend of convicted socialite Charlotte Karin Lindström,they met at a event in Sydney,Australia. Snoop has talked do Lindström after her arrest.
 
-#### Discography
+## Discography
 
-##### SOLO
+### Solo
 
 * 1993: _Doggystyle_
 * 1996: _Tha Doggfather_
@@ -121,120 +128,120 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * 2006: _Tha Blue Carpet Treatment_
 * 2008: _Ego Trippin'_
 
-##### Compilations
+### Compilations
 
 * _Dead Man Walkin'_
-  * Released: October 31, 2000
-  * Chart positions: 24 US Billboard 200, 11 R&B & Hip-Hop
-  * U.S. Sales:
-  * RIAA certification:
-  * Singles:
+* Released: October 31, 2000
+* Chart positions: 24 US Billboard 200, 11 R&B & Hip-Hop
+* U.S. Sales:
+* RIAA certification:
+* Singles:
 
 * _Snoop Dogg Presents…Doggy Style Allstars Vol. 1_
-  * Released: August 13, 2002
-  * Chart positions: 19 US Billboard 200
-  * U.S. Sales: 76,111
-  * RIAA certification:
-  * Singles: “Not Like It Was”, “Falling Star”
+* Released: August 13, 2002
+* Chart positions: 19 US Billboard 200
+* U.S. Sales: 76,111
+* RIAA certification:
+* Singles: “Not Like It Was”, “Falling Star”
 
 * _Welcome to tha Chuuch: Da Album_
-  * Released: December 13, 2005
-  * Chart positions: 184 US Billboard 200
-  * U.S. Sales:
-  * RIAA certification:
-  * Singles: “Real Soon”, “Shake That Shit”
+* Released: December 13, 2005
+* Chart positions: 184 US Billboard 200
+* U.S. Sales:
+* RIAA certification:
+* Singles: “Real Soon”, “Shake That Shit”
 
 * _Snoop Dogg Presents: Unreleased Heatrocks_
-  * Released: January, 2007
-  * Chart positions:
-  * U.S. sales:
-  * RIAA certification:
-  * Singles:
+* Released: January, 2007
+* Chart positions:
+* U.S. sales:
+* RIAA certification:
+* Singles:
 
 * _Snoop Dogg Presents The Big Squeeze_
-  * Released: April 24, 2007
-  * Chart positions: 71 US
-  * U.S. Sales: 9600
-  * RIAA certification:
-  * Singles: “Hat 2 Tha Bacc”
+* Released: April 24, 2007
+* Chart positions: 71 US
+* U.S. Sales: 9600
+* RIAA certification:
+* Singles: “Hat 2 Tha Bacc”
 
-##### Greatest hits
+### Greatest hits
 
 * _Death Row: Snoop Doggy Dogg at His Best_
-  * Released: October 23, 2001
-  * Chart positions: 28 US Billboard 200
-  * U.S. Sales:
-  * RIAA certification:
-  * Singles:
+* Released: October 23, 2001
+* Chart positions: 28 US Billboard 200
+* U.S. Sales:
+* RIAA certification:
+* Singles:
 
 * _Tha Dogg: Best of the Works_
-  * Released: 2003
-  * Chart positions: –
-  * U.S. Sales: –
-  * RIAA certification: –
-  * Singles: –
+* Released: 2003
+* Chart positions: –
+* U.S. Sales: –
+* RIAA certification: –
+* Singles: –
 
 * _Snoopified_
-  * Released: September 28, 2005
-  * Chart positions: 121 US Billboard 200
-  * U.S. Sales: 119,747 copies
-  * RIAA certification:
-  * Singles:
+* Released: September 28, 2005
+* Chart positions: 121 US Billboard 200
+* U.S. Sales: 119,747 copies
+* RIAA certification:
+* Singles:
 
-##### Collaboration
+### Collaboration
 
 * _Dogg Food_
-  * Released: October 31, 1995
-  * Chart positions: #1 U.S.
-  * RIAA certification: 2x Multi-Platinum
-  * Singles: “Let's Play House”
+* Released: October 31, 1995
+* Chart positions: #1 U.S.
+* RIAA certification: 2x Multi-Platinum
+* Singles: “Let's Play House”
 
 * _Snoop Dogg Presents Tha Eastsidaz_
-  * Released: February 1, 2000
-  * Chart positions: #8 U.S.
-  * RIAA certification: Platinum
-  * Singles: “G'd Up”
+* Released: February 1, 2000
+* Chart positions: #8 U.S.
+* RIAA certification: Platinum
+* Singles: “G'd Up”
 
 * _Duces ‘n Trayz: The Old Fashioned Way_
-  * Released: July 31, 2001
-  * Chart positions: #4 U.S.
-  * RIAA certification: Gold
-  * Singles: “I Luv It”
+* Released: July 31, 2001
+* Chart positions: #4 U.S.
+* RIAA certification: Gold
+* Singles: “I Luv It”
 
 * _The Hard Way_
-  * Released: August 17, 2004
-  * Chart positions: #4 U.S.
-  * RIAA certification:
-  * Singles: “Groupie Luv”
+* Released: August 17, 2004
+* Chart positions: #4 U.S.
+* RIAA certification:
+* Singles: “Groupie Luv”
 
 * _Cali Iz Active_
-  * Released: June 27, 2006
-  * Chart positions: #28 U.S.
-  * RIAA certification:
-  * Singles: “Cali Iz Active”
+* Released: June 27, 2006
+* Chart positions: #28 U.S.
+* RIAA certification:
+* Singles: “Cali Iz Active”
 
-#### Guest appearances
+## Guest appearances
 
-##### 1992
+### 1992
 
 * “Deep Cover” (from the album _Deep Cover (soundtrack)_)
 * “The Chronic (Intro)”, “Fuck Wit Dre Day (And Everbody's Celebratin')”, “Let Me Ride”, “The Day The Niggaz Took Over”, “Lil Ghetto Boy”, “Nuthin' Nut A G Thang”, “Deeez Nuuuts”, Rat-Tat-Tat-Tat”, “Stranded On Death Row”, “A Nigga Witta Gun”, “Bitches Ain't Shit” (from Dr. Dre's album **The Chronic**)
 
-##### 1994
+### 1994
 
 * “Big Pimpin, “Dogg Pound 4 Life” (from the album _Above the Rim (Original Soundtrack)_
 
-##### 1995
+### 1995
 
 * “Save Yourself” (from the album _The Show (Original Soundtrack)_)
 * “187um” (from the album _One Million Strong_)
 * “New York, New York”, “Cyco-Lic-No (Bitch Azz Niggaz)”, “Smooth”, “Do What I Feel”, “If We All Fuc”, “Some Bomb Azz Pussy” (from the Tha Dogg Pound album _Dogg Food_)
 
-##### 1996
+### 1996
 
 * “All About U”, “2 Of Amerikaz Most Wanted” (from the album 2pac album _All Eyez on Me_)
 
-##### 1997
+### 1997
 
 * Gettin' Funky feat. SWV from the album _Release Some Tension_
 * Player's Way feat. Rick James from the album _Urban Rapsody_
@@ -249,7 +256,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Wa Just Wanna Party With You feat. Jermaine Dupri from the album _Men in Black (film) OST_
 * Only In California feat. Mack 10 & Ice Cube from the album _Based On A True Story_
 
-##### 1998
+### 1998
 
 * O.G. feat. Daz Dillinger from the album _Retaliation, Revenge And Get Back_
 * Feel So Good feat. The Eastsiders from the album _Ride OST_
@@ -292,7 +299,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * My Old Ledy feat. Prime Suspects & Fiend from the album _Guilty ‘Til Proven Innocent_
 * Dying In My City feat. C-Murder & Magic from the album _Mean Green: Major Players Compilation_
 
-##### 1999
+### 1999
 
 * Gangsta Talk feat. C-Murder from the album _Bossalinie_
 * Ghetto Millionaire feat. C-Murder, Kurupt & Nate Dogg from the album _Bossalinie_
@@ -317,7 +324,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Game Don't Wait feat. Warren G & Nate Dogg from the album _I Want It All_
 * The War Iz On feat. Krayzie Bone, Kurupt & Layzie Bone from the album _Thug Mentality 1999_
 
-##### 2000
+### 2000
 
 * G'd Up feat. Tha Eastsidaz from the album _3 Strikes OST_
 * Speak It On feat. The Comrads from the album _Wake Up And Ball_
@@ -337,7 +344,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * U Can't Fuck With Me feat. LL Cool J, Xzibit & Jayo Felony from the album _G.O.A.T._
 * When The Pain Inflict DJ Muggs featuring Snoop Dogg, Kurupt and Roscoe from the album DJ Muggs presents Soul Assassins chapter II.
 
-##### 2001
+### 2001
 
 * Bring Back The G Shit feat. Kurupt & Goldie Loc from the album _Space Boogie: Smoke Oddessey_
 * On The Boulevard feat. Dr. Dre from the album _The Wash OST_
@@ -361,7 +368,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Every Single Day feat. Tha Dogg Pound from the album _2002_
 * WCSR Kid Rock feat. Snoop Dogg from the album Cocky (2001)
 
-##### 2002
+### 2002
 
 * “The Streets” (from the WC album _Ghetto Heisman_)
 * “Losin' Your Mind” (from the Xzibit album _Man Vs Machine_)
@@ -369,7 +376,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * “That's Crazy (Remix)” (from the P.Diddy album _We Invented the Remix Vol. 1_)
 * “Fine” (from the Tray Deee album _The General's List_)
 
-##### 2003
+### 2003
 
 * In This Life… feat. Gangstarr & Uncle Reo from the album _The Ownerz_
 * Intro feat. Daz Dillinger from the album _DPGC: U Know What I'm Throwin' Up_
@@ -383,7 +390,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Hoes In My Room feat. Ludacris from the album _Chicken-N-Beer_
 * Dance Wit Me feat. Marvin Gaye from the album _True Crime: Streets of LA Soundtrack_
 
-##### 2004
+### 2004
 
 * Game Over.Lil Flip feat.The Game & Snoop Dogg from the album _U Gotta Feel Me_
 * Vegitarian feat. Goldie Loc, Tray Deee & Kokane from the album _The After Party_
@@ -402,7 +409,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * True to the Game feat. DJ Glaze of Foesum from the album The Lost Tapez
 * County Blues feat. DJ Glaze of Foesum from the album The Lost Tapez
 
-##### 2005
+### 2005
 
 * I Got Game feat. Nate Dogg from the album _Nate Dogg_
 * Don't Stop feat. Beanie Sigel from the album _The B. Coming_
@@ -424,7 +431,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Gangsta Zone feat. Daddy Yankee from the album _Barrio Fino en Directo_
 * Pump ya brakes feat. Will Smith from the album _Lost and found_
 
-##### 2006
+### 2006
 
 * Keep Bouncin (Too $hort feat. Snoop Dogg & Fergie) from the album _Blow The Whistle_
 * Gangsta Walk (Coolio feat. Snoop Dogg) from the album _Return of the Gangsta_
@@ -442,7 +449,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Get Low Black Ty feat. Too $hort, Kurupt and Snoop Dogg from the album _Alter Ego_
 * Roll the Dice Black Ty feat. Snoop Dogg and Kurupt from the album _Alter Ego_
 
-##### 2007
+### 2007
 
 * “Hi-Definition” (from the Lupe Fiasco album “The Cool”)
 * “Welcome to tha Hood” (from _Hood of Horror O.S.T._)
@@ -462,13 +469,13 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * “Speaker” (from the David Banner album _Greatest Story Ever Told_)
 * “Walka Not a Talka” (from the Mýa album _Liberation_)
 
-##### 2008
+### 2008
 
 * “I'm Still Pimpin'” (from the Tony Yayo album _I Am 50's Tax Write-Off_)
 * “Party On” (from the Mistah F.A.B. album _Da Yellow Bus Rydah_)
 * “Old School” (from the Lyfe Jennings album _Lyfe Change_)
 
-#### Filmography
+## Filmography
 
 * _Half Baked_ (1998) as Scavenger Smoker
 * _Caught Up_ (1998) as Kool Kitty Kat
@@ -491,7 +498,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * _The Tenants_ (2006)
 * _Hood of Horror_ (2006) (also executive producer)
 
-#### Documentaries
+### Documentaries
 
 * _The Show_ (1995) (himself)
 * _Tupac Shakur: Thug Angel: The Life of an Outlaw_ (2002) (himself)
@@ -500,14 +507,14 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * _Letter to the President_ (2005) (narrator)
 * _DPG Eulogy_ (2006) (documentary) (himself)
 
-#### Animation movies
+### Animation movies
 
 * _Volcano High_ (2001) (voice in English-dubbed version)
 * _Racing Stripes_ (2005) (voice)
 * _Arthur and the Invisibles_ (2006) (voice) (also song “Go Girl”)
 * _Futurama: The Wild Green Yonder_ (2008) (guest star)
 
-#### Direct-to-video
+### Direct-to-video
 
 * _Murder Was the Case_ (1994) (video) as Himself (**Platinum**)
 * MP Tha Last Don (1998) as Bar Patron
@@ -518,7 +525,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * _Urban Menace_ (1999) as Preacher
 * _Tha Eastsidaz_ (2000) as Killa Pop (also executive producer) (**2X Platinum**)
 
-#### Pornographic movies
+### Pornographic movies
 
 * _Snoop Dogg's Doggystyle_ (also executive producer)
 * _Girls Gone Wild: Doggy Style_ (2002) as himself
@@ -526,7 +533,7 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * _Snoop Dogg's Buckwild Bus Tour_ (also executive producer)
 * _Sex in the Studio_ (guest appearance)
 
-#### TV series appearances
+### TV series appearances
 
 * _Weeds_ as himself
 * _Las Vegas_ as himself
@@ -544,11 +551,11 @@ On March 30, 2008 he appeared at WrestleMania XXIV as a _Master of Ceremonies_ f
 * Chappelle's Show as Dangle the puppet, and himself
 * _The Boondocks_ as himself in the fictional sequel to _Soul Plane_.
 
-#### Video games
+### Video games
 
 As well as starring and producing films Snoop Dogg has also appeared in a few video games, such as _True Crime: Streets of LA_ (as a hidden character) and _Def Jam: Fight for NY_ (as Crow). He would have played the main character in _Fear & Respect_.
 
-#### Endorsements
+## Endorsements
 
 * St. Ides
 * Snoop Dogg 40 Oz Malt liquor
@@ -570,123 +577,123 @@ As well as starring and producing films Snoop Dogg has also appeared in a few vi
 * “Snoop Dogg Boxing” – mobile phone game (Sony Pictures Mobile)
 * “Snoop Dogg Pet Accessory Line” (in conjunction with Jakks Pacific)
 
-#### Awards won
+## Awards won
 
 * 2007 MTV Australia Video Music Awards
-  * Best hip hop video (“That's That”)
+* Best hip hop video (“That's That”)
 * 2006 MTV Video Music Awards
-  * Best Dance Video (“Buttons” with The Pussycat Dolls}
+* Best Dance Video (“Buttons” with The Pussycat Dolls}
 * 2006 Los Angeles Chapter Recording Academy Honors
-  * Recipient (Snoop Dogg)
+* Recipient (Snoop Dogg)
 * 2006 MTV Australia Video Music Awards
-  * Best hip hop video (“Drop it Like It's Hot”)
+* Best hip hop video (“Drop it Like It's Hot”)
 * 2005 The Billboard R&B/Hip-Hop Conference Awards
-  * Hot Rap Track (“Drop it Like It's Hot”)
+* Hot Rap Track (“Drop it Like It's Hot”)
 * 2005 MTV European Music Awards
-  * Best Hip-Hop Artist
+* Best Hip-Hop Artist
 * 2005 MOBO Awards
-  * Best video (“Drop it Like It's Hot”)
+* Best video (“Drop it Like It's Hot”)
 * 2004 Adult Video News awards
-  * Top Selling Tape of 2003 (“Snoop Dogg's Hustlaz: Diary of a Pimp”)
+* Top Selling Tape of 2003 (“Snoop Dogg's Hustlaz: Diary of a Pimp”)
 * 2004 Pretender Awards
-  * Snitch of the Year
+* Snitch of the Year
 * 2003 BET Awards
-  * Best Collaboration (with Pharrell)
+* Best Collaboration (with Pharrell)
 * 2002 MTV Movie Awards
-  * Best Cameo (“Training Day” – 2001)
+* Best Cameo (“Training Day” – 2001)
 * 2002 Urban Fashion Awards
-  * Best Celebrity Clothing Line (“Snoop Dogg Clothing”)
+* Best Celebrity Clothing Line (“Snoop Dogg Clothing”)
 * 2002 Adult Video News awards
-  * Best Music soundtrack (“Snoop Dogg's Doggystyle”)
-  * Top Selling Tape of 2001 (“Snoop Dogg's Doggystyle”)
+* Best Music soundtrack (“Snoop Dogg's Doggystyle”)
+* Top Selling Tape of 2001 (“Snoop Dogg's Doggystyle”)
 * 2002 Stony Awards
-  * Stoner of the Year
+* Stoner of the Year
 * 2000 Source Awards
-  * New Artist of the Year, Group (with Tha Eastsidaz)
+* New Artist of the Year, Group (with Tha Eastsidaz)
 * 1995 American Music Awards
-  * Favorite Rap/Hip-Hop Artist
+* Favorite Rap/Hip-Hop Artist
 * 1995 Source Awards
-  * Artist of the Year, Solo
-  * Video of the Year (“Murder Was The Case”)
+* Artist of the Year, Solo
+* Video of the Year (“Murder Was The Case”)
 * 1994 Billboard Year-End Charts
-  * Top Billboard 200 Album Artist – Male
-  * Top R&B Album Artist
-  * Top R&B Album Artist – Male
+* Top Billboard 200 Album Artist – Male
+* Top R&B Album Artist
+* Top R&B Album Artist – Male
 * 1994 Rolling Stone's annual critics poll
-  * Best Rapper
+* Best Rapper
 * 1994 MTV Video Music Award
-  * Best Rap Video. (“Doggy Dogg World”)
+* Best Rap Video. (“Doggy Dogg World”)
 * 1994 Source Awards
-  * New Artist of the Year (Solo)
-  * Lyricist of the Year
+* New Artist of the Year (Solo)
+* Lyricist of the Year
 
-#### Other nominations
+## Other nominations
 
 * 2007 MTV Australia Video Music Awards 2007
-  * Best Hook up video (“Buttons”)
+* Best Hook up video (“Buttons”)
 * 2006 Bet Awards
-  * Best Hip-hop Movie (_Boss'n Up_ – Director: Dylan C. Brown)
+* Best Hip-hop Movie (_Boss'n Up_ – Director: Dylan C. Brown)
 * 2005 Radio Music Awards
-  * Song of the Year/Urban and Rhythmic Radio (“Drop It Like It's Hot”)
+* Song of the Year/Urban and Rhythmic Radio (“Drop It Like It's Hot”)
 * 2005 Billboard Music Awards
-  * Rap song of the year (“Drop It Like It's Hot”)
+* Rap song of the year (“Drop It Like It's Hot”)
 * 2005 MTV European Music Awards
-  * Best Male artist
-  * Best song (“Signs”)
+* Best Male artist
+* Best song (“Signs”)
 * 2005 BET Awards
-  * Video of the Year (“Drop It Like It's Hot”)
-  * Best Collaboration (“Drop It Like It's Hot”)
-  * Best Rap Artist
+* Video of the Year (“Drop It Like It's Hot”)
+* Best Collaboration (“Drop It Like It's Hot”)
+* Best Rap Artist
 * 2005 World Music Awards
-  * Best-Selling Male R&B Award
+* Best-Selling Male R&B Award
 * 2005 MTV Video Music Awards
-  * Video of the Year (“Drop It Like It's Hot”)
-  * Best Hip-Hop Video (“Drop It Like It's Hot”)
-  * Viewer's Choice (“Drop It Like It's Hot”)
+* Video of the Year (“Drop It Like It's Hot”)
+* Best Hip-Hop Video (“Drop It Like It's Hot”)
+* Viewer's Choice (“Drop It Like It's Hot”)
 * 2005 MOBO Awards
-  * Best Single (“Drop It Like It's Hot” with Pharrell).
+* Best Single (“Drop It Like It's Hot” with Pharrell).
 * 2005 Soul Train Awards
-  * (“Drop It Like It's Hot”)
+* (“Drop It Like It's Hot”)
 * 2004 Vibe Awards
-  * Hottest hook:”Drop It Like It's Hot”
+* Hottest hook:”Drop It Like It's Hot”
 * 2004 2004 Adult Video News awards
-  * Best Non-Sex Performance : Snoop Dogg (“Snoop Dogg's Hustlaz: Diary of a Pimp”)
+* Best Non-Sex Performance : Snoop Dogg (“Snoop Dogg's Hustlaz: Diary of a Pimp”)
 * 2004 MTV Video Music Awards
-  * Best Hip-Hop Video. (“Holidae Inn” with Chingy and Ludacris)
+* Best Hip-Hop Video. (“Holidae Inn” with Chingy and Ludacris)
 * 2004 MVPA Video Awards
-  * Best Hip-Hop Video (Snoop Dogg feat. Pharrell Williams “Beautiful” / Prod Co: Partizan; Chris Robinson, dir.)
+* Best Hip-Hop Video (Snoop Dogg feat. Pharrell Williams “Beautiful” / Prod Co: Partizan; Chris Robinson, dir.)
 * 2003 BET Awards
-  * Best Male Hip-Hop Artist
+* Best Male Hip-Hop Artist
 * 2003 Black Reel Awards
-  * Best Song (“Undercova Funk (Give Up the Funk)”)
+* Best Song (“Undercova Funk (Give Up the Funk)”)
 * 2003 California Music Awards
-  * Outstanding hip-hop album (“Paid Tha Cost To Be Da Boss”)
+* Outstanding hip-hop album (“Paid Tha Cost To Be Da Boss”)
 * 2003 MTV Video Music Awards
-  * Best Hip-Hop Video (“Beautiful”)
+* Best Hip-Hop Video (“Beautiful”)
 * 2003 Vibe Awards
-  * Reelest video:”Beautiful”
-  * Hottest hook:”Beautiful”
-  * Coolest collaboration:”Beautiful”
+* Reelest video:”Beautiful”
+* Hottest hook:”Beautiful”
+* Coolest collaboration:”Beautiful”
 * 2003 MVPA Video Awards
-  * Soundtrack Video of the year (Snoop Dogg feat. Bootsy Collins – “Undercova Funk (Give Up the Funk)” from “Undercover Brother.” Director: Gregory Dark. Production company: Atlas)
+* Soundtrack Video of the year (Snoop Dogg feat. Bootsy Collins – “Undercova Funk (Give Up the Funk)” from “Undercover Brother.” Director: Gregory Dark. Production company: Atlas)
 * 2002 Black Reel Awards
-  * Best Song (“Just a Baby Boy”)
+* Best Song (“Just a Baby Boy”)
 * 2001 1st Annual BET Awards (June 19, 2001):
-  * Video of the Year (“The Next Episode” – Dr. Dre feat. Snoop Dogg, Nate Dogg)
+* Video of the Year (“The Next Episode” – Dr. Dre feat. Snoop Dogg, Nate Dogg)
 * 2001 MTV Video Music Awards
-  * Best Rap Video (“Lay Low”)
+* Best Rap Video (“Lay Low”)
 * 2001 Source Awards
-  * Artist Of The Year, Solo
-  * Album of the Year (_Tha Last Meal_)
-  * Live Performer of the Year
-  * Music Video of the Year (“”Snoop Dogg (What's My Name II)””)
+* Artist Of The Year, Solo
+* Album of the Year (_Tha Last Meal_)
+* Live Performer of the Year
+* Music Video of the Year (“”Snoop Dogg (What's My Name II)””)
 * 2000 Source Awards
-  * Artist Of The Year, Solo
-  * Single of the Year (“Still D.R.E.” Dr. Dre f/Snoop Dogg)
+* Artist Of The Year, Solo
+* Single of the Year (“Still D.R.E.” Dr. Dre f/Snoop Dogg)
 * 1999 Source Awards
-  * Artist Of The Year, Solo
+* Artist Of The Year, Solo
 
-#### References
+## References
 
 1. [“Snoop Dogg will pick up trash as part of sentence”. October 11, 2007. USA Today.](http://www.usatoday.com/life/people/2007-10-11-snoop-dogg_N.htm)
 2. [ON LANGUAGE: Izzle](http://ccat.sas.upenn.edu/~haroldfs/popcult/newords/izzle.html)
@@ -742,7 +749,7 @@ As well as starring and producing films Snoop Dogg has also appeared in a few vi
 52. [http://www.sfgate.com/cgi-bin/blogs/sfgate/detail?blogid=7&entry_id=3740](http://www.sfgate.com/cgi-bin/blogs/sfgate/detail?blogid=7&entry_id=3740) SFGate
 53. [Snoop Dogg – Awards](http://www.imdb.com/name/nm0004879/awards)
 
-#### External links
+## External links
 
 * [Official website](http://www.snoopDogg.com)
 * [Snoop Dogg](http://allmusic.com/cg/amg.dll?p=amg&sql=11:jxfwxql5ldse) at [Allmusic](http://en.wikipedia.org/wiki/Allmusic)
