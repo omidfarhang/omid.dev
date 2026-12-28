@@ -1,6 +1,6 @@
 ---
 title: "Notes"
-description: Short thoughts and quick notes — not full blog posts.
+description: Things I’m figuring out, songs I keep playing, and the occasional thought I want to share.
 outputs:
   - HTML
   - RSS

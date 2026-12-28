@@ -1,6 +1,6 @@
 ---
 title: "Notizen"
-description: Kurze Gedanken und schnelle Notizen — keine vollständigen Blogbeiträge.
+description: Dinge, denen ich gerade auf den Grund gehe, Songs, die ich immer wieder höre, und ab und zu ein Gedanke, den ich mit euch teilen möchte.
 outputs:
   - HTML
   - RSS

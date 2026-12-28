@@ -1,17 +1,9 @@
 ---
-title: All These Years – Static-X
 date: 2020-05-16T00:45:20+00:00
-layout: single
-author_profile: true
-url: 2020/05/16/all-these-years-static-x/
+url: notes/179849361437992228/
 shortlink: https://g.omid.dev/ITI6Q
-image: /wp-content/uploads/2020/05/Wayne-Static-1024x683.jpg
-tags:
-  - Music
-  - Music Video
-
-categories: 
-  - Cozy Corner
+aliases:
+  - /2020/05/16/all-these-years-static-x/
 ---
 ![All These Years – Static-X](/images/2020/05/Wayne-Static-1024x683.jpg)
 

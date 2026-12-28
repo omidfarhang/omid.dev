@@ -5,7 +5,6 @@ layout: single
 author_profile: true
 url: 2013/05/18/tarjas-new-promo-photos-for-colours-in-the-dark/
 shortlink: https://g.omid.dev/1QdPQFF
-image: /images/2013/05/Tarja_Colours-In-The-Dark_Standard.jpg
 tags:
   - Tarja Turunen
   - Music
