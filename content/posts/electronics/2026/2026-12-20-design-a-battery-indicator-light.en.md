@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/20/design-a-battery-indicator-light/
+shortlink: https://g.omid.dev/cRSRXw0
 categories:
   - Electronics
 tags:

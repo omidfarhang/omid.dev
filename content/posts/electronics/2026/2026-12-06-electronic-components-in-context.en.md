@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/06/electronic-components-in-context/
+shortlink: https://g.omid.dev/xaKsBae
 categories:
   - Electronics
 tags:

@@ -52,7 +52,7 @@ Do not begin by changing drivers. First determine which GPU owns the physical co
 
 ## The machine, and what was already fine
 
-This is an **ASUS Vivobook Pro 15** (`N6506MJ_Q543MJ`) running Manjaro, KDE Plasma on Wayland, with:
+This is an **[ASUS Vivobook Pro 15](/2025/10/07/another-new-laptop/)** (`N6506MJ_Q543MJ`) running Manjaro, KDE Plasma on Wayland, with:
 
 - Intel Meteor Lake Arc iGPU (`i915`)
 - NVIDIA GeForce RTX 3050 6GB Laptop GPU (Ampere GA107)

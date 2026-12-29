@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/24/diagnose-a-dark-led/
+shortlink: https://g.omid.dev/Hq1HPZm
 categories:
   - Electronics
 tags:

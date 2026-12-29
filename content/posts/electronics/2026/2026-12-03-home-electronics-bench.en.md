@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/03/home-electronics-bench/
+shortlink: https://g.omid.dev/vi7fHBn
 categories:
   - Electronics
 tags:

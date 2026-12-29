@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/17/soldering-and-rework/
+shortlink: https://g.omid.dev/IUcqf3Z
 categories:
   - Electronics
 tags:

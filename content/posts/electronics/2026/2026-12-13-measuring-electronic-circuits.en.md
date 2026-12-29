@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/13/measuring-electronic-circuits/
+shortlink: https://g.omid.dev/KXgSxSn
 categories:
   - Electronics
 tags:

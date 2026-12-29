@@ -6,6 +6,7 @@ layout: single
 author_profile: true
 ShowToc: true
 url: 2026/12/10/schematics-and-datasheets/
+shortlink: https://g.omid.dev/oFlLtKQ
 categories:
   - Electronics
 tags:

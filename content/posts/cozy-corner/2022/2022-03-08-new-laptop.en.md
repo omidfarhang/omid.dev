@@ -5,6 +5,7 @@ description: "First impressions of my ASUS R465FA-EB028 after upgrading the RAM,
 layout: single
 author_profile: true
 url: 2022/03/08/new-laptop/
+shortlink: https://g.omid.dev/VrW4htB
 tags:
   - My Life
   - Linux
@@ -26,7 +27,7 @@ That brings the RAM up to 20 GB. I like having enough memory to leave a few prog
 
 And of course, I installed Manjaro Linux on the SSD.
 
-**First impressions**
+## First impressions
 
 So far, Manjaro runs very smoothly. How much difference did the extra RAM and the SSD make? Well, I’d have to put everything back the way it was yesterday to tell you, and I’m quite happy with it the way it is now!
 
