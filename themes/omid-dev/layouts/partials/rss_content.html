@@ -1,0 +1,4 @@
+{{- $content := .Content | string -}}
+{{- $content = replaceRE `(href|src)="/([^/"])` (printf "${1}=\"%s${2}" (absURL "/")) $content -}}
+{{- $content = replaceRE `href="#` (printf "href=\"%s#" .Permalink) $content -}}
+{{- $content | html -}}

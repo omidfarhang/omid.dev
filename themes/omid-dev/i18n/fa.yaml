@@ -307,6 +307,9 @@
 - id: blog_category_explore
   translation: "کاوش بخش"
 
+- id: articles_rss
+  translation: "فید مقالات"
+
 - id: all_posts
   translation: "همه مطالب"
 

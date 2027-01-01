@@ -7,7 +7,7 @@
     {{- with $posts }}
     <section aria-labelledby="home-posts-title">
         {{- $archive := site.GetPage "posts" }}
-        {{- partial "home_section_heading.html" (dict "id" "home-posts-title" "title" (i18n "recent_posts") "href" $archive.RelPermalink "linkLabel" (i18n "view_all_posts")) }}
+        {{- partial "home_section_heading.html" (dict "id" "home-posts-title" "title" (i18n "recent_posts") "href" $archive.RelPermalink "linkLabel" (i18n "view_all_posts") "rss" ($archive.OutputFormats.Get "rss") "rssLabel" (i18n "articles_rss")) }}
         {{- with index . 0 }}
         <article class="home-feature">
             <p class="section-eyebrow">{{ i18n "latest_post" }}</p>
@@ -27,7 +27,7 @@
     {{- end }}
     {{- with $notes }}
     <section aria-labelledby="home-notes-title">
-        {{- partial "home_section_heading.html" (dict "id" "home-notes-title" "title" (i18n "recent_notes") "href" $notesSection.RelPermalink "linkLabel" (i18n "home_all_notes")) }}
+        {{- partial "home_section_heading.html" (dict "id" "home-notes-title" "title" (i18n "recent_notes") "href" $notesSection.RelPermalink "linkLabel" (i18n "home_all_notes") "rss" ($notesSection.OutputFormats.Get "rss") "rssLabel" (i18n "notes_rss")) }}
         {{- partial "home_writing_list.html" . }}
     </section>
     {{- end }}

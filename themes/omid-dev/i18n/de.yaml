@@ -307,6 +307,9 @@
 - id: blog_category_explore
   translation: "Bereich erkunden"
 
+- id: articles_rss
+  translation: "Artikel-Feed"
+
 - id: all_posts
   translation: "Alle Artikel"
 

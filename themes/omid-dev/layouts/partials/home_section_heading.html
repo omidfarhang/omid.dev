@@ -11,7 +11,14 @@
     {{- end }}
     {{- if $href }}
     <div class="section-header-row">
-        <h2{{ with $id }} id="{{ . }}"{{ end }} class="section-title section-title--underline">{{ $title }}</h2>
+        <h2{{ with $id }} id="{{ . }}"{{ end }} class="section-title section-title--underline">
+            {{- $title -}}
+            {{- with .rss }}
+            <a class="page-hero-rss" href="{{ .RelPermalink }}" type="{{ .MediaType.Type }}" title="{{ $.rssLabel }}" aria-label="{{ $.rssLabel }}">
+                {{- partial "svg.html" (dict "name" "rss") -}}
+            </a>
+            {{- end }}
+        </h2>
         <a class="section-header-link" href="{{ $href | safeURL }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
             {{ $linkLabel }} <span dir="ltr" class="home-arrow" aria-hidden="true">→</span>
         </a>

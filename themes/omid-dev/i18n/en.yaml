@@ -310,6 +310,9 @@
 - id: blog_category_explore
   translation: "Explore section"
 
+- id: articles_rss
+  translation: "Articles feed"
+
 - id: all_posts
   translation: "All Articles"
 
