@@ -46,7 +46,7 @@
       <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{- with $authorEmail }}<author>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</author>{{ end }}
       <guid>{{ .Permalink }}</guid>
-      <description>{{ if $full }}{{ partial "rss_content.html" . }}{{ else }}{{ .Content | plainify | truncate 280 | html }}{{ end }}</description>
+      <description>{{ if $full }}{{ partial "rss_content.html" (dict "page" . "content" .Content) }}{{ else }}{{ partial "rss_note_excerpt.html" . }}{{ end }}</description>
     </item>
     {{- end }}
   </channel>

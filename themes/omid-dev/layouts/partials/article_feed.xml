@@ -34,13 +34,13 @@
 {{- end }}
 
 {{- $pages := .Pages }}
+{{- $notesSection := site.Params.notesSection | default "notes" }}
 {{- if .IsHome }}
-{{- $pages = where site.RegularPages "Section" "in" site.Params.mainSections }}
+{{- $sections := site.Params.mainSections | append $notesSection }}
+{{- $pages = where site.RegularPages "Section" "in" $sections }}
 {{- else if .IsSection }}
 {{- $pages = .RegularPagesRecursive }}
 {{- end }}
-{{- $notesSection := site.Params.notesSection | default "notes" }}
-{{- $pages = where $pages "Section" "ne" $notesSection }}
 {{- $pages = $pages.ByPublishDate.Reverse }}
 {{- $limit := site.Config.Services.RSS.Limit }}
 {{- if ge $limit 1 }}
@@ -72,14 +72,15 @@
     {{- range $pages }}
     {{- if and (ne .Layout `search`) (ne .Layout `archives`) }}
     <item>
-      <title>{{ .Title }}</title>
+      {{- $isNote := eq .Section $notesSection }}
+      <title>{{ if $isNote }}{{ partial "note_display_title.html" . }}{{ else }}{{ .Title }}{{ end }}</title>
       <link>{{ .Permalink }}</link>
       <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{- with $authorEmail }}<author>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</author>{{ end }}
       <guid>{{ .Permalink }}</guid>
-      <description>{{ with .Description | html }}{{ . }}{{ else }}{{ .Summary | html }}{{ end -}}</description>
+      <description>{{ if $isNote }}{{ partial "rss_note_excerpt.html" . }}{{ else if .Description }}{{ .Description | html }}{{ else }}{{ partial "rss_content.html" (dict "page" . "content" .Summary) }}{{ end }}</description>
       {{- if and $full .Content }}
-      <content:encoded>{{ partial "rss_content.html" . }}</content:encoded>
+      <content:encoded>{{ partial "rss_content.html" (dict "page" . "content" .Content) }}</content:encoded>
       {{- end }}
     </item>
     {{- end }}

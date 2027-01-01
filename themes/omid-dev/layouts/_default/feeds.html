@@ -19,13 +19,23 @@
           <th scope="col">{{ $full }}</th>
         </tr>
       </thead>
-      {{- range slice $posts $notes }}
-      {{- if .RegularPagesRecursive }}
+      {{- $roots := slice $posts $notes }}
+      {{- if $notes.RegularPages }}
+      {{- $roots = slice site.Home $posts $notes }}
+      {{- end }}
+      {{- range $roots }}
+      {{- if or .IsHome .RegularPagesRecursive }}
       {{- $root := . }}
       {{- $rootName := cond (eq . $posts) (i18n "all_posts") .Title }}
+      {{- $rows := slice $root }}
+      {{- if .IsHome }}
+      {{- $rootName = $.Params.mixedfeed }}
+      {{- else }}
+      {{- $rows = $rows | append $root.Sections }}
+      {{- end }}
       <tbody aria-label="{{ $rootName }}">
-        {{- range (slice $root | append $root.Sections) }}
-        {{- if .RegularPagesRecursive }}
+        {{- range $rows }}
+        {{- if or .IsHome .RegularPagesRecursive }}
         {{- $isRoot := eq . $root }}
         {{- $name := cond $isRoot $rootName .Title }}
         <tr class="{{ cond $isRoot "feed-root" "feed-category" }}">

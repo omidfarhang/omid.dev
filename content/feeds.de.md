@@ -4,6 +4,7 @@ description: "Folge allen Artikeln oder wähle ein Thema aus. Lies die Zusammenf
 layout: feeds
 hidemeta: true
 feedLabel: "Feed"
+mixedFeed: "Hauptfeed"
 fullText: "Volltext"
 ---
 
@@ -11,4 +12,4 @@ fullText: "Volltext"
 
 Kopiere den Link und füge ihn in deinem Reader unter **Feed hinzufügen** oder **Abonnieren** ein. Wenn du beim Öffnen XML siehst, ist das der Feed selbst. Kopiere dann die Adresse aus dem Browser.
 
-**Alle Artikel** umfasst alle Themen. Wähle pro Feed eine Variante, damit Beiträge nicht doppelt erscheinen.
+Mit **Alle Artikel** folgst du allen Themen auf einmal. Interessiert dich nur ein bestimmtes Thema, wähle den passenden Feed. Damit du jeden Beitrag nur einmal siehst, abonniere entweder die Zusammenfassung oder den Volltext und lass Themen weg, die dein Feed bereits abdeckt.

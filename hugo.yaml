@@ -146,6 +146,7 @@ languages:
       home:
         - HTML
         - RSS
+        - RSSFull
         - Sitemap
       # Language outputs replace root defaults for unspecified kinds —
       # keep section RSS; drop per-tag/category feeds.
@@ -220,6 +221,7 @@ languages:
       home:
         - HTML
         - RSS
+        - RSSFull
       section:
         - HTML
         - RSS
@@ -291,6 +293,7 @@ languages:
       home:
         - HTML
         - RSS
+        - RSSFull
       section:
         - HTML
         - RSS
@@ -420,7 +423,7 @@ params:
   mainSections:
     - posts
 
-  # Short-form notes — own RSS and sitemap; Pagefind scope:notes; excluded from main RSS, date archives, and related posts
+  # Notes have their own RSS and sitemap and also appear in the homepage feeds.
   notesSection: notes
   notesPerPage: 20
   notesIndexMaxChars: 420

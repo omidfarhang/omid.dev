@@ -4,6 +4,7 @@ description: "Follow all posts, pick a topic, or subscribe to short notes. Choos
 layout: feeds
 hidemeta: true
 feedLabel: "Feed"
+mixedFeed: "Main feed"
 fullText: "Full text"
 ---
 
@@ -11,4 +12,4 @@ fullText: "Full text"
 
 Copy the feed link and paste it into your reader’s **Add feed** or **Subscribe** field. If you open a link and see XML, that’s the feed itself. Copy the address from your browser.
 
-**All Articles** includes every topic. If you follow it, you only need to add **Notes** separately. To avoid duplicates, choose one format per feed.
+Start with the **Main feed** to get every article and note in one place. If you prefer longer reads, choose **All Articles** or pick a topic. For short updates, subscribe to **Notes**. To avoid duplicates, choose either summaries or full text and skip feeds that cover the same posts.
