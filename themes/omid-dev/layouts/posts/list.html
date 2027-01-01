@@ -117,7 +117,11 @@
         <section class="posts-home__side-section" aria-labelledby="posts-home-archive">
           <div class="posts-home__side-heading">
             <h2 id="posts-home-archive">{{ i18n "archive_years" }}</h2>
-            {{- with $archivesPage }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+            {{- with $archivesPage }}
+            <a class="btn btn--secondary btn--sm" href="{{ .RelPermalink }}">
+              <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>{{ i18n "archive_view_all_years" }}
+            </a>
+            {{- end }}
           </div>
           <div class="posts-home__archive-range">
             <a href="{{ $oldestYear.href }}"><small>{{ i18n "archive_years" }}</small><strong>{{ $oldestYear.year }}</strong></a>

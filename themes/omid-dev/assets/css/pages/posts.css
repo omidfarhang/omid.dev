@@ -158,6 +158,10 @@
     border-block: 1px solid var(--border);
 }
 
+.posts-home__side-section:has(> .posts-home__category-list) {
+    border-block-end: 0;
+}
+
 .posts-home__side-heading {
     display: flex;
     align-items: baseline;
@@ -173,11 +177,13 @@
     font-weight: var(--font-extrabold);
 }
 
-.posts-home__side-heading a {
-    color: var(--accent);
-    font-size: var(--text-sm);
-    font-weight: var(--font-semibold);
-    text-decoration: none;
+.posts-home__side-heading:has(.btn) {
+    align-items: center;
+    margin-bottom: var(--space-1);
+}
+
+.posts-home__side-heading .btn {
+    padding-inline: var(--space-3);
 }
 
 .posts-home__category-list,

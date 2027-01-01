@@ -814,6 +814,9 @@
 - id: archive_years
   translation: "Years"
 
+- id: archive_view_all_years
+  translation: "View all years"
+
 - id: archive_months
   translation: "Months"
 

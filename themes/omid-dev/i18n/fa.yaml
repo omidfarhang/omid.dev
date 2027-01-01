@@ -811,6 +811,9 @@
 - id: archive_years
   translation: "سال‌ها"
 
+- id: archive_view_all_years
+  translation: "همهٔ سال‌ها"
+
 - id: archive_months
   translation: "ماه‌ها"
 

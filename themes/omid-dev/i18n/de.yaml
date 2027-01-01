@@ -820,6 +820,9 @@
 - id: archive_years
   translation: "Jahre"
 
+- id: archive_view_all_years
+  translation: "Alle Jahre"
+
 - id: archive_months
   translation: "Monate"
 
