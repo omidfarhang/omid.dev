@@ -1,0 +1,63 @@
+{{- define "main" }}
+{{- partial "pagefind_meta.html" . }}
+{{- $posts := site.GetPage "posts" }}
+{{- $notes := site.GetPage (site.Params.notesSection | default "notes") }}
+{{- $summary := i18n "summary" }}
+{{- $full := .Params.fulltext }}
+<div class="profile-page directory-page feeds-page" data-pagefind-body>
+  <header class="profile-page-header" data-hero-pattern="{{ partial "hero_pattern.html" (dict "Page" . "Surface" "page") }}">
+    <p class="section-eyebrow"><bdi>omid.dev</bdi></p>
+    <h1 class="profile-page-title">{{ .Title }}</h1>
+    <p class="profile-page-lead">{{ .Description }}</p>
+  </header>
+  <div class="profile-page-body">
+    <table class="post-content">
+      <thead>
+        <tr>
+          <th scope="col">{{ .Params.feedlabel }}</th>
+          <th scope="col">{{ $summary }}</th>
+          <th scope="col">{{ $full }}</th>
+        </tr>
+      </thead>
+      {{- range slice $posts $notes }}
+      {{- if .RegularPagesRecursive }}
+      {{- $root := . }}
+      {{- $rootName := cond (eq . $posts) (i18n "all_posts") .Title }}
+      <tbody aria-label="{{ $rootName }}">
+        {{- range (slice $root | append $root.Sections) }}
+        {{- if .RegularPagesRecursive }}
+        {{- $isRoot := eq . $root }}
+        {{- $name := cond $isRoot $rootName .Title }}
+        <tr class="{{ cond $isRoot "feed-root" "feed-category" }}">
+          <th scope="row">
+            <span class="feed-name"{{ if not $isRoot }} data-category="{{ partial "post_category.html" . }}"{{ end }}>
+              <a class="feed-label" href="{{ .RelPermalink }}">{{ $name }}</a>
+            </span>
+          </th>
+          {{- $section := . }}
+          {{- range slice "rss" "rssfull" }}
+          {{- $label := cond (eq . "rss") $summary $full }}
+          {{- with $section.OutputFormats.Get . }}
+          <td class="feed-actions">
+            <div class="feed-controls">
+              <a href="{{ .RelPermalink }}" type="{{ .MediaType.Type }}" aria-label="{{ $name }}: {{ $label }}">{{ $label }}</a>
+              <button type="button" class="feed-copy" hidden data-copy-link="{{ .Permalink }}" data-copied="{{ i18n "link_copied" }}" data-copy-manually="{{ i18n "copy_link_manually" }}" title="{{ i18n "copy_link" }}" aria-label="{{ i18n "copy_link" }}: {{ $name }} — {{ $label }}">
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p class="share-feedback" role="status"></p>
+            <input class="share-link" dir="ltr" value="{{ .Permalink }}" aria-label="{{ $name }}: {{ $label }}" readonly hidden>
+          </td>
+          {{- end }}
+          {{- end }}
+        </tr>
+        {{- end }}
+        {{- end }}
+      </tbody>
+      {{- end }}
+      {{- end }}
+    </table>
+    <div class="feed-help post-content">{{ .Content }}</div>
+  </div>
+</div>
+{{- end }}

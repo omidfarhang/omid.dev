@@ -552,7 +552,18 @@ outputs:
   term:
     - HTML
 
+cascade:
+  - target:
+      kind: section
+      path: "/posts{,/**}"
+    outputs: [HTML, RSS, RSSFull]
+
 outputFormats:
+  RSSFull:
+    mediaType: application/rss+xml
+    baseName: index_full
+    isPlainText: true
+    notAlternative: true
   Sitemap:
     mediaType: application/xml
     baseName: sitemap

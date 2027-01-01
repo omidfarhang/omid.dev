@@ -1,0 +1,149 @@
+.feeds-page table.post-content {
+    inline-size: 100%;
+    border-collapse: collapse;
+    text-align: start;
+    font-size: inherit;
+    line-height: var(--leading-medium);
+}
+
+.feeds-page th,
+.feeds-page td {
+    text-align: start;
+    padding-block: var(--space-3);
+    border-block-end: 1px solid var(--border);
+}
+
+.feeds-page thead {
+    color: var(--secondary);
+    font-size: var(--text-sm);
+}
+
+.feeds-page tbody th {
+    inline-size: 40%;
+    padding-inline-end: var(--space-3);
+}
+
+.feeds-page .feed-root {
+    background: var(--entry);
+}
+
+.feed-name {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-inline-start: var(--space-3);
+}
+
+.feed-root .feed-name {
+    font-size: var(--text-lg);
+    font-weight: var(--font-extrabold);
+}
+
+.feed-category .feed-name {
+    margin-inline-start: var(--space-8);
+    font-weight: var(--font-medium);
+}
+
+.feed-category .feed-name::before {
+    content: "";
+    flex: none;
+    inline-size: var(--space-2);
+    block-size: var(--space-2);
+    border-radius: 50%;
+    background: var(--cat-color);
+}
+
+.feed-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.feed-label:is(:hover, :focus-visible) {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+.feed-copy {
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    border-radius: var(--radius);
+    color: var(--secondary);
+    cursor: pointer;
+}
+
+.feed-copy:is(:hover, :focus-visible) {
+    background: var(--quaternary);
+    color: var(--primary);
+}
+
+.feed-actions .share-feedback,
+.feed-actions .share-link {
+    margin: 0;
+    padding-inline: 0;
+    font-size: var(--text-sm);
+}
+
+.feed-actions .share-link {
+    inline-size: 100%;
+}
+
+.feed-help {
+    margin-block-start: var(--space-8);
+    max-inline-size: 70ch;
+}
+
+@media (max-width: 640px) {
+    .feeds-page table.post-content,
+    .feeds-page tbody {
+        display: block;
+    }
+
+    .feeds-page thead {
+        position: absolute;
+        clip-path: inset(50%);
+        inline-size: 1px;
+        block-size: 1px;
+        overflow: hidden;
+    }
+
+    .feeds-page tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-2);
+        padding-block: var(--space-3);
+        border-block-end: 1px solid var(--border);
+    }
+
+    .feeds-page tbody th,
+    .feeds-page td {
+        inline-size: auto;
+        padding: 0;
+        border: 0;
+    }
+
+    .feeds-page tbody th {
+        grid-column: 1 / -1;
+    }
+
+    .feeds-page tbody tr {
+        padding-inline: var(--space-2);
+    }
+
+    .feed-name {
+        margin-inline-start: 0;
+    }
+
+    .feed-category .feed-name {
+        margin-inline-start: var(--space-3);
+    }
+
+    .feed-controls {
+        gap: var(--space-1);
+        font-size: var(--text-sm);
+    }
+
+    .feed-copy {
+        flex-shrink: 0;
+    }
+}

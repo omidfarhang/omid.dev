@@ -4,6 +4,7 @@ description: چیزهایی که دارم سر ازشون درمی‌آرم، آ
 outputs:
   - HTML
   - RSS
+  - RSSFull
 cascade:
   params:
     ShowBreadCrumbs: false

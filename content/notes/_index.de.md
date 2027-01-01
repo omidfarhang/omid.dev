@@ -4,6 +4,7 @@ description: Dinge, denen ich gerade auf den Grund gehe, Songs, die ich immer wi
 outputs:
   - HTML
   - RSS
+  - RSSFull
 cascade:
   params:
     ShowBreadCrumbs: false

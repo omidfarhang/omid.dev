@@ -1,0 +1,1 @@
+{{- partial "notes_feed.xml" (dict "page" . "format" "rssfull") -}}

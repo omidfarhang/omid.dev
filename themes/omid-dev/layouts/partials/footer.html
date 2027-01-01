@@ -44,7 +44,7 @@
                 {{- range site.Menus.main }}
                 <li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
                 {{- end }}
-                {{- with site.Home.OutputFormats.Get "rss" }}
+                {{- with site.GetPage "/feeds" }}
                 <li><a href="{{ .RelPermalink }}">RSS</a></li>
                 {{- end }}
             </ul>

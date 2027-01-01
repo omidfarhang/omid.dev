@@ -57,9 +57,10 @@ document.querySelectorAll(".dropdown").forEach((dropdown) => {
 });
 
 document.querySelectorAll("[data-copy-link]").forEach((button) => {
-  const menu = button.closest(".dropdown__menu");
+  const menu = button.closest(".dropdown__menu, .feed-actions");
   const feedback = menu.querySelector(".share-feedback");
   const input = menu.querySelector(".share-link");
+  if (button.classList.contains("feed-copy")) button.hidden = false;
 
   button.addEventListener("click", async () => {
     feedback.textContent = "";

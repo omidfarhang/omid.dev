@@ -4,6 +4,7 @@ description: Things I’m figuring out, songs I keep playing, and the occasional
 outputs:
   - HTML
   - RSS
+  - RSSFull
 cascade:
   params:
     ShowBreadCrumbs: false
